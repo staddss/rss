@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Pipewire%22</link>
     <description>Latest search results for '"Pipewire"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@kazuRS PipeWire ってのがあったんですね！ 無知で全然知らなかったですw ありがとです！そうなんです、無かったので自分のために作りました😁 一応手持ちのDAC2つ使って動作確認はしました。</title>
+      <link>https://x.com/pcwota/status/2126672383281148270</link>
+      <description>ブリッジさん🍥: @kazuRS PipeWire ってのがあったんですね！ 無知で全然知らなかったですw ありがとです！そうなんです、無かったので自分のために作りました😁 一応手持ちのDAC2つ使って動作確認はしました。</description>
+      <pubDate>Sat, 28 Nov 2026 13:39:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/pcwota/status/2126672383281148270</guid>
+    </item>
+    <item>
+      <title>そして、以下のコマンド実行後に、Bluetoothを再ペアリングすればOK systemctl --user restart wireplumber pipewire pipewire -pulse bluetooth</title>
+      <link>https://x.com/omoi_bit/status/2126610764278772132</link>
+      <description>常識想いビット@限界SE: そして、以下のコマンド実行後に、Bluetoothを再ペアリングすればOK systemctl --user restart wireplumber pipewire pipewire -pulse bluetooth</description>
+      <pubDate>Sat, 28 Nov 2026 09:34:51 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/omoi_bit/status/2126610764278772132</guid>
+    </item>
+    <item>
+      <title>antix機で、zoomの音声やマイクが途切れる現象が発生。慣れているpavucontrolが使いたかったのでALSAからPluseAudioに変えようとしたがうまくいかない。最近は Pipewire とかになってるらしく、仕組みをよくしておらず断念。 もう少し調べないと https://t.co/aFPXapvMEK</title>
+      <link>https://x.com/okinawaubuntyu/status/2126294712961364147</link>
+      <description>沖縄ubun人: antix機で、zoomの音声やマイクが途切れる現象が発生。慣れているpavucontrolが使いたかったのでALSAからPluseAudioに変えようとしたがうまくいかない。最近は Pipewire とかになってるらしく、仕組みをよくしておらず断念。 もう少し調べないと https://t.co/aFPXapvMEK</description>
+      <pubDate>Fri, 27 Nov 2026 12:38:58 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/okinawaubuntyu/status/2126294712961364147</guid>
+    </item>
+    <item>
       <title>Windows のラウドネス均等化を逆解析し、 PipeWire 向けに移植したオープンソースが公開された。 Linux でもアプリごとに音量差をならせる。アプリ別のオン/オフも可能。 （出典: Hacker News）</title>
       <link>https://x.com/kaigaitech_jp/status/2125930270515974388</link>
       <description>海外テック日報 | AI ガジェット: Windows のラウドネス均等化を逆解析し、 PipeWire 向けに移植したオープンソースが公開された。 Linux でもアプリごとに音量差をならせる。アプリ別のオン/オフも可能。 （出典: Hacker News）</description>

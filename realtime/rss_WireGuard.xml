@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>家出る前に wireguard とDNSサーバの設定終わらせたのガチで気持ちいい</title>
+      <link>https://x.com/Super_Tikuwa_/status/2126717705650888732</link>
+      <description>ふくだ🤓: 家出る前に wireguard とDNSサーバの設定終わらせたのガチで気持ちいい</description>
+      <pubDate>Sat, 28 Nov 2026 16:39:48 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Super_Tikuwa_/status/2126717705650888732</guid>
+    </item>
+    <item>
+      <title>Wireguard が速度ビミョい ProtonFree他段階は無理か(ちゃんと垢分けてるけど) https://t.co/nggLKDfIpr</title>
+      <link>https://x.com/L_port53/status/2126666171022016882</link>
+      <description>一樹（DNS）🇳🇿🤯🍁／📸🗝️🚘: Wireguard が速度ビミョい ProtonFree他段階は無理か(ちゃんと垢分けてるけど) https://t.co/nggLKDfIpr</description>
+      <pubDate>Sat, 28 Nov 2026 13:15:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/L_port53/status/2126666171022016882</guid>
+    </item>
+    <item>
+      <title>( ﾉД`) OpenVPNのwindows版最新はclient専用か,対処はLinux VM AccessServer案だけどatom系8GBマシンにhyper-vは厳しいな Wireguard 試行錯誤しpeer2peerなら繋がった,ただ443/udpとなるのよね,443/tcp偽装してないからホテルwifiとか使えない所も出そうじゃのぉ、ぐぬぬ https://t.co/QAA2d4f5VO</title>
+      <link>https://x.com/sq317/status/2126658826053337407</link>
+      <description>SQ31,: ( ﾉД`) OpenVPNのwindows版最新はclient専用か,対処はLinux VM AccessServer案だけどatom系8GBマシンにhyper-vは厳しいな Wireguard 試行錯誤しpeer2peerなら繋がった,ただ443/udpとなるのよね,443/tcp偽装してないからホテルwifiとか使えない所も出そうじゃのぉ、ぐぬぬ https://t.co/QAA2d4f5VO</description>
+      <pubDate>Sat, 28 Nov 2026 12:45:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sq317/status/2126658826053337407</guid>
+    </item>
+    <item>
+      <title>Wireguard の接続情報が漏れて悪用された際に気がつけるようにDisocrdに接続の通知や、新規のIPアドレスから接続が来た場合に無効化を促すBot用意した https://t.co/C8kPzXTPzW</title>
+      <link>https://x.com/Tayutafu_VRC/status/2126642496654700746</link>
+      <description>Tayu: Wireguard の接続情報が漏れて悪用された際に気がつけるようにDisocrdに接続の通知や、新規のIPアドレスから接続が来た場合に無効化を促すBot用意した https://t.co/C8kPzXTPzW</description>
+      <pubDate>Sat, 28 Nov 2026 11:40:56 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Tayutafu_VRC/status/2126642496654700746</guid>
+    </item>
+    <item>
       <title>Wireguard で自作VPN作ってるけどMAC1の計算あたりの理解にとても時間がかかった</title>
       <link>https://x.com/UJGTNQEM/status/2126597558273470551</link>
       <description>なつき@ITインフラ1年生: Wireguard で自作VPN作ってるけどMAC1の計算あたりの理解にとても時間がかかった</description>
@@ -24,6 +52,13 @@
       <description>ゆんぞ/Yunzo: いまスマホに ・電気メガネ（Xreal One pro） ・Bluetooth キーボードとマウス（keys-to-go2 と Rapoo M600 mini) を繋いで WireGuard +Moonlight で家のPCを操作してるんだけど、電池がゴリゴリ減る。もう15%切ってるよヤベぇｗ</description>
       <pubDate>Sat, 28 Nov 2026 08:25:05 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/yunzojm_open/status/2126593206871810296</guid>
+    </item>
+    <item>
+      <title>これでAndroid上のArtemis (Moonlight互換アプリ）からWindows上の sunshine サーバに繋いで操作できる（ WireGuard 経由）。Ctrl+Altのアプリ起動も可能で操作感ﾖｼ。 FireOS搭載のFireTV Stick でも多分同じことができるので、出張先のTVからPCを操作できる。 ぬふーん。</title>
+      <link>https://x.com/yunzojm_open/status/2126586975767625967</link>
+      <description>ゆんぞ/Yunzo: これでAndroid上のArtemis (Moonlight互換アプリ）からWindows上の sunshine サーバに繋いで操作できる（ WireGuard 経由）。Ctrl+Altのアプリ起動も可能で操作感ﾖｼ。 FireOS搭載のFireTV Stick でも多分同じことができるので、出張先のTVからPCを操作できる。 ぬふーん。</description>
+      <pubDate>Sat, 28 Nov 2026 08:00:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yunzojm_open/status/2126586975767625967</guid>
     </item>
     <item>
       <title>ずーと寝かしてあった Wireguard 構築を終わらせた！ わざわざ専用にMiniPC買ってたのに1年ぐらい寝かしてました... ついでに自宅内向けキャッシュDNSとNTP、それらの死活監視も入れた！！</title>
@@ -241,41 +276,6 @@
       <description>及川七瀬🦊ネットワーク基礎系Vtuber準備中: @miyayu_jp 初期に wireguard (not tailscale)で進めようとしたらダメといわれてclaudflare使えない？といったらイロイロできるようになりました。</description>
       <pubDate>Sun, 22 Nov 2026 02:27:12 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/nanase_oikawa/status/2124328817766633478</guid>
-    </item>
-    <item>
-      <title>@Jerry_Galaxy 用火箭里的 wireguard ，自主可控。</title>
-      <link>https://x.com/idevnul/status/2124110696631935476</link>
-      <description>/dev/null: @Jerry_Galaxy 用火箭里的 wireguard ，自主可控。</description>
-      <pubDate>Sat, 21 Nov 2026 12:00:28 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/idevnul/status/2124110696631935476</guid>
-    </item>
-    <item>
-      <title>@markun_Dh そのあ同じショートカットでTailscaleに戻せばいいんじゃない？うちも Wireguard のProtonに直してる</title>
-      <link>https://x.com/L_port8080/status/2124083488152498182</link>
-      <description>一樹（第二拠点）: @markun_Dh そのあ同じショートカットでTailscaleに戻せばいいんじゃない？うちも Wireguard のProtonに直してる</description>
-      <pubDate>Sat, 21 Nov 2026 10:12:21 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/L_port8080/status/2124083488152498182</guid>
-    </item>
-    <item>
-      <title>VPN通信に使う WireGuard やOpenVPNをターミナルUIの1画面で管理できる「Vortix」、マルチトンネル制御・リアルタイムテレメトリ・リークガード機能を搭載 - GIGAZINE https://t.co/ruNEpZxuTv</title>
-      <link>https://x.com/eyesmemorize/status/2124065549160521815</link>
-      <description>寧桜: VPN通信に使う WireGuard やOpenVPNをターミナルUIの1画面で管理できる「Vortix」、マルチトンネル制御・リアルタイムテレメトリ・リークガード機能を搭載 - GIGAZINE https://t.co/ruNEpZxuTv</description>
-      <pubDate>Sat, 21 Nov 2026 09:01:04 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/eyesmemorize/status/2124065549160521815</guid>
-    </item>
-    <item>
-      <title>"VPN通信に使う WireGuard やOpenVPNをターミナルUIの1画面で管理できる「Vortix」、マルチトンネル制御・リアルタイムテレメトリ・リークガード機能を搭載" https://t.co/Z6VxFlBe1n</title>
-      <link>https://x.com/anchortag_topic/status/2124001930783625227</link>
-      <description>anchortagTopic: "VPN通信に使う WireGuard やOpenVPNをターミナルUIの1画面で管理できる「Vortix」、マルチトンネル制御・リアルタイムテレメトリ・リークガード機能を搭載" https://t.co/Z6VxFlBe1n</description>
-      <pubDate>Sat, 21 Nov 2026 04:48:17 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/anchortag_topic/status/2124001930783625227</guid>
-    </item>
-    <item>
-      <title>WireGuard やOpenVPNを1画面でまとめて管理できる「Vortix」ってツールがあるみたい。速度や遅延の監視、漏えい検出、切断時の通信遮断まで無料でできるっぽい https://t.co/bGg10GcztC</title>
-      <link>https://x.com/NikotamaDsPapa/status/2123922599717564737</link>
-      <description>二子玉川のデータサイエンティスト: WireGuard やOpenVPNを1画面でまとめて管理できる「Vortix」ってツールがあるみたい。速度や遅延の監視、漏えい検出、切断時の通信遮断まで無料でできるっぽい https://t.co/bGg10GcztC</description>
-      <pubDate>Fri, 20 Nov 2026 23:33:03 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NikotamaDsPapa/status/2123922599717564737</guid>
     </item>
   </channel>
 </rss>
