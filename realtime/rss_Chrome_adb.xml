@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Chrome%22%20%22adb%22</link>
     <description>Latest search results for '"Chrome" "adb"' on Yahoo! Realtime Search</description>
     <item>
+      <title>これは Chrome のアドオンかな？ 他のアプリ起動中にジェスチャー取得はできない( adb 使えば一応...)はずだから、こういうジェスチャーの拡張作れないんだよなぁ。 https://t.co/pO1E6b9B8j</title>
+      <link>https://x.com/kyuphd/status/2127001389511643623</link>
+      <description>KYU (ポケモン管理アプリ『れぽっけ』、『らくがきスーパーカー』開発者): これは Chrome のアドオンかな？ 他のアプリ起動中にジェスチャー取得はできない( adb 使えば一応...)はずだから、こういうジェスチャーの拡張作れないんだよなぁ。 https://t.co/pO1E6b9B8j</description>
+      <pubDate>Sun, 29 Nov 2026 11:27:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kyuphd/status/2127001389511643623</guid>
+    </item>
+    <item>
       <title>chrome ://inspect に Android の端末が出ないときは、この順に見る。 1. ハブなしで直接つなぎ、ロックを外して抜き差し 2. Windows ならメーカーの USB ドライバ 3. スマホに許可のダイアログが待っていないか 4. adb devices -l で device なら PC とはつながっている #Android #ChromeDevTools https://t.co/XeG6DYuTzn</title>
       <link>https://x.com/HoukagoEngineer/status/2125167555337953630</link>
       <description>放課後IT部: chrome ://inspect に Android の端末が出ないときは、この順に見る。 1. ハブなしで直接つなぎ、ロックを外して抜き差し 2. Windows ならメーカーの USB ドライバ 3. スマホに許可のダイアログが待っていないか 4. adb devices -l で device なら PC とはつながっている #Android #ChromeDevTools https://t.co/XeG6DYuTzn</description>
