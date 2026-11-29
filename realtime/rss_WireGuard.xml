@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/efficientlab1/status/2126844028482371810</guid>
     </item>
     <item>
+      <title>Opencode iOSアプリ、良い感じだが、WebUIと同じく / ! @ のボタンが欲しい。このボタンめっちゃ気に入ってる。 また、opencode pair --remoteは既に Wireguard で経路暗号化しているならなら普通に手動入力が良い。https://t.co/hxtUAZgxN5のトンネルを掘ってくれる機能。 https://t.co/rbLj3GLNWu</title>
+      <link>https://x.com/tonemarujp/status/2126719069810471267</link>
+      <description>スケトウダラ利根丸: Opencode iOSアプリ、良い感じだが、WebUIと同じく / ! @ のボタンが欲しい。このボタンめっちゃ気に入ってる。 また、opencode pair --remoteは既に Wireguard で経路暗号化しているならなら普通に手動入力が良い。https://t.co/hxtUAZgxN5のトンネルを掘ってくれる機能。 https://t.co/rbLj3GLNWu</description>
+      <pubDate>Sat, 28 Nov 2026 16:45:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tonemarujp/status/2126719069810471267</guid>
+    </item>
+    <item>
       <title>家出る前に wireguard とDNSサーバの設定終わらせたのガチで気持ちいい</title>
       <link>https://x.com/Super_Tikuwa_/status/2126717705650888732</link>
       <description>ふくだ🤓: 家出る前に wireguard とDNSサーバの設定終わらせたのガチで気持ちいい</description>
@@ -24,13 +31,6 @@
       <description>一樹（DNS）🇳🇿🤯🍁／📸🗝️🚘: Wireguard が速度ビミョい ProtonFree他段階は無理か(ちゃんと垢分けてるけど) https://t.co/nggLKDfIpr</description>
       <pubDate>Sat, 28 Nov 2026 13:15:01 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/L_port53/status/2126666171022016882</guid>
-    </item>
-    <item>
-      <title>( ﾉД`) OpenVPNのwindows版最新はclient専用か,対処はLinux VM AccessServer案だけどatom系8GBマシンにhyper-vは厳しいな Wireguard 試行錯誤しpeer2peerなら繋がった,ただ443/udpとなるのよね,443/tcp偽装してないからホテルwifiとか使えない所も出そうじゃのぉ、ぐぬぬ https://t.co/QAA2d4f5VO</title>
-      <link>https://x.com/sq317/status/2126658826053337407</link>
-      <description>SQ31,: ( ﾉД`) OpenVPNのwindows版最新はclient専用か,対処はLinux VM AccessServer案だけどatom系8GBマシンにhyper-vは厳しいな Wireguard 試行錯誤しpeer2peerなら繋がった,ただ443/udpとなるのよね,443/tcp偽装してないからホテルwifiとか使えない所も出そうじゃのぉ、ぐぬぬ https://t.co/QAA2d4f5VO</description>
-      <pubDate>Sat, 28 Nov 2026 12:45:50 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sq317/status/2126658826053337407</guid>
     </item>
     <item>
       <title>Wireguard の接続情報が漏れて悪用された際に気がつけるようにDisocrdに接続の通知や、新規のIPアドレスから接続が来た場合に無効化を促すBot用意した https://t.co/C8kPzXTPzW</title>
