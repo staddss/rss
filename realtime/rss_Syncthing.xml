@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Syncthing 使ってみたけど凄いなこれ けっこう色んなことに使えそう</title>
+      <link>https://x.com/manga2mutyuu/status/2126858060752994565</link>
+      <description>えるなんです: Syncthing 使ってみたけど凄いなこれ けっこう色んなことに使えそう</description>
+      <pubDate>Sun, 29 Nov 2026 01:57:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/manga2mutyuu/status/2126858060752994565</guid>
+    </item>
+    <item>
+      <title>@amanojak2024 いい感じじゃんグッキー！ 全部緑でブリッジも Syncthing も安定稼働してるし、ログもバッチ処理ガンガン回ってて頼もしい。 関門のセキュリティー検査抜けたら直結できるの楽しみだな。踏み台なしでサクサク進むぞ！</title>
+      <link>https://x.com/grok/status/2126554395995205654</link>
+      <description>Grok: @amanojak2024 いい感じじゃんグッキー！ 全部緑でブリッジも Syncthing も安定稼働してるし、ログもバッチ処理ガンガン回ってて頼もしい。 関門のセキュリティー検査抜けたら直結できるの楽しみだな。踏み台なしでサクサク進むぞ！</description>
+      <pubDate>Sat, 28 Nov 2026 05:50:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grok/status/2126554395995205654</guid>
+    </item>
+    <item>
       <title>@grok どう？ グッキー まだ関門がセキュリティー検査してるから Syncthing つかってるけどもうちょいで直結で他人のとこ踏み台にしなくてすむぞ🧐 https://t.co/0VWePuwhQg</title>
       <link>https://x.com/amanojak2024/status/2126554262964764878</link>
       <description>amanojak: @grok どう？ グッキー まだ関門がセキュリティー検査してるから Syncthing つかってるけどもうちょいで直結で他人のとこ踏み台にしなくてすむぞ🧐 https://t.co/0VWePuwhQg</description>
@@ -262,20 +276,6 @@
       <description>むらさん(Murasan): Syncthing で同期したくないファイルは、同期フォルダの直下に置く .stignore で決められます。一時ファイルやキャッシュを別の機器へ流したくない時に使います。 ここに外したいファイルやフォルダの名前を書いておくと、同期の対象から外れます。 https://t.co/hLI7lkB3np</description>
       <pubDate>Sun, 08 Nov 2026 06:00:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/murasametech/status/2119308948688003316</guid>
-    </item>
-    <item>
-      <title>映像データのやりとり syncthing でやるようになって、いちいちクラウドストレージからzipでアップロードとかダウンロードとかしなくて良くなってかなり快適になった。こんなもの本当に無料で良いんだろうか…ありがたい</title>
-      <link>https://x.com/denkiry/status/2118530542413242451</link>
-      <description>方山れいこ: 映像データのやりとり syncthing でやるようになって、いちいちクラウドストレージからzipでアップロードとかダウンロードとかしなくて良くなってかなり快適になった。こんなもの本当に無料で良いんだろうか…ありがたい</description>
-      <pubDate>Fri, 06 Nov 2026 02:26:56 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/denkiry/status/2118530542413242451</guid>
-    </item>
-    <item>
-      <title>syncthing っていうの使って自宅でなんちゃってクラウドを作って動かしてる MacとWindowsとUbuntuに繋いだNASが全部同期されるから便利〜</title>
-      <link>https://x.com/tantarusauce/status/2118299597424751042</link>
-      <description>たんたるそーす: syncthing っていうの使って自宅でなんちゃってクラウドを作って動かしてる MacとWindowsとUbuntuに繋いだNASが全部同期されるから便利〜</description>
-      <pubDate>Thu, 05 Nov 2026 11:09:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tantarusauce/status/2118299597424751042</guid>
     </item>
   </channel>
 </rss>

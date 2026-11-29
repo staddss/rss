@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>FLAC や DSD の曲庫を、ずっと自分の Mac / Windows の中に置いたまま——クラウドには預けない。そんなプライベート音楽サーバーを開発中です。6 桁の PIN で PurePlayer とペアリング、 WireGuard の直接トンネルで外出先からも再生できる予定。グローバル IP</title>
+      <link>https://x.com/efficientlab1/status/2126844028482371810</link>
+      <description>efflab: FLAC や DSD の曲庫を、ずっと自分の Mac / Windows の中に置いたまま——クラウドには預けない。そんなプライベート音楽サーバーを開発中です。6 桁の PIN で PurePlayer とペアリング、 WireGuard の直接トンネルで外出先からも再生できる予定。グローバル IP</description>
+      <pubDate>Sun, 29 Nov 2026 01:01:45 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/efficientlab1/status/2126844028482371810</guid>
+    </item>
+    <item>
       <title>家出る前に wireguard とDNSサーバの設定終わらせたのガチで気持ちいい</title>
       <link>https://x.com/Super_Tikuwa_/status/2126717705650888732</link>
       <description>ふくだ🤓: 家出る前に wireguard とDNSサーバの設定終わらせたのガチで気持ちいい</description>
@@ -269,13 +276,6 @@
       <description>ひもなし: 中華圏て WireGuard は普通にブロックされがちなので難読化必須なんか。たぶんあの国はそこまで検閲厳しくないが、、、 Starlink 側でブロックしようと思えば簡単にできるだろうなあ。</description>
       <pubDate>Sun, 22 Nov 2026 03:05:16 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/roaminflow/status/2124338396978196849</guid>
-    </item>
-    <item>
-      <title>@miyayu_jp 初期に wireguard (not tailscale)で進めようとしたらダメといわれてclaudflare使えない？といったらイロイロできるようになりました。</title>
-      <link>https://x.com/nanase_oikawa/status/2124328817766633478</link>
-      <description>及川七瀬🦊ネットワーク基礎系Vtuber準備中: @miyayu_jp 初期に wireguard (not tailscale)で進めようとしたらダメといわれてclaudflare使えない？といったらイロイロできるようになりました。</description>
-      <pubDate>Sun, 22 Nov 2026 02:27:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/nanase_oikawa/status/2124328817766633478</guid>
     </item>
   </channel>
 </rss>

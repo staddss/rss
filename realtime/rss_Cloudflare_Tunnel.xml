@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Cloudflare Tunnel 使ってるという情報から、無料プランだとファイルサイズの上限があるよって教えてくれて、チャンク分割アップロードまでやってくれた。</title>
+      <link>https://x.com/pieroid/status/2126834968143995229</link>
+      <description>kehra(ピエロ): Cloudflare Tunnel 使ってるという情報から、無料プランだとファイルサイズの上限があるよって教えてくれて、チャンク分割アップロードまでやってくれた。</description>
+      <pubDate>Sun, 29 Nov 2026 00:25:45 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/pieroid/status/2126834968143995229</guid>
+    </item>
+    <item>
+      <title>サーバー監視用にBeszelってのを入れてみたけど、かなりいい感じ。ワンライナーで導入も簡単だし、サーバーとの通信は公開鍵認証でやってくれるから、外部の公開サーバとも安心して通信できる。 おうちのルーターLinuxを Cloudflare Tunnel 経由で公開して自分専用のダッシュボードを作っちゃった。 https://t.co/RSbuKx12Ua</title>
+      <link>https://x.com/visvirial/status/2126540305084432786</link>
+      <description>びりある#全財産DeFi@𝐜𝐫𝐲𝐩𝐭𝐨𝐠𝐫𝐚𝐩𝐡𝐞𝐫: サーバー監視用にBeszelってのを入れてみたけど、かなりいい感じ。ワンライナーで導入も簡単だし、サーバーとの通信は公開鍵認証でやってくれるから、外部の公開サーバとも安心して通信できる。 おうちのルーターLinuxを Cloudflare Tunnel 経由で公開して自分専用のダッシュボードを作っちゃった。 https://t.co/RSbuKx12Ua</description>
+      <pubDate>Sat, 28 Nov 2026 04:54:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/visvirial/status/2126540305084432786</guid>
+    </item>
+    <item>
       <title>【支援士R5のPコネクター、実体は Cloudflare Tunnel 】 社内FWのインバウンドポートを全閉にしたまま、社内から外向きのトンネルを張ってリモートアクセスを通す仕組み。試験の丸暗記で止めるのは惜しいので、通信構造とゼロトラスト実務の対応を図解で整理しました。 https://t.co/dVexBZjEnd https://t.co/RNidxaCmtd</title>
       <link>https://x.com/ai_biz_office/status/2126164012182434238</link>
       <description>有紗｜Antigravity×Gemini4個人開発工房 Jet Studio: 【支援士R5のPコネクター、実体は Cloudflare Tunnel 】 社内FWのインバウンドポートを全閉にしたまま、社内から外向きのトンネルを張ってリモートアクセスを通す仕組み。試験の丸暗記で止めるのは惜しいので、通信構造とゼロトラスト実務の対応を図解で整理しました。 https://t.co/dVexBZjEnd https://t.co/RNidxaCmtd</description>
@@ -262,20 +276,6 @@
       <description>Kazuhide Senda (^-^ゞ: メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた - GIGAZINE https://t.co/1cMqKgzzZp #kzm</description>
       <pubDate>Wed, 18 Nov 2026 22:59:59 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kzbrain/status/2123189506513965074</guid>
-    </item>
-    <item>
-      <title>freeeさんの「情シスAI#2」に参加したのをきっかけに、AI社員の構築を始めました🙋 Slackなら楽だったけど、うちはChatworkメインなのでWebhookで受ける形に Cloudflare Tunnel も考えたけど、Notion連携ですでにGoogle Cloudを使っていて、その中でClaudeも使えて請求もまとめられるらしい Chatwork</title>
-      <link>https://x.com/5271AiLab/status/2123178245956960425</link>
-      <description>ishiguro_k: freeeさんの「情シスAI#2」に参加したのをきっかけに、AI社員の構築を始めました🙋 Slackなら楽だったけど、うちはChatworkメインなのでWebhookで受ける形に Cloudflare Tunnel も考えたけど、Notion連携ですでにGoogle Cloudを使っていて、その中でClaudeも使えて請求もまとめられるらしい Chatwork</description>
-      <pubDate>Wed, 18 Nov 2026 22:15:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/5271AiLab/status/2123178245956960425</guid>
-    </item>
-    <item>
-      <title>メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた https://t.co/xSx9WQ75zK</title>
-      <link>https://x.com/industryJapan/status/2123170009275072697</link>
-      <description>製造業24時: メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた https://t.co/xSx9WQ75zK</description>
-      <pubDate>Wed, 18 Nov 2026 21:42:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/industryJapan/status/2123170009275072697</guid>
     </item>
   </channel>
 </rss>
