@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>うちのルーターは悪用リストに載ってるIPアドレスとの通信を検出したら即アラート発報するようになってるんだけど、こないだ Syncthing を設定していたら鳴ったんですよね。どうもTorの出口アドレスが悪用リストに載っててそれが引っ掛かったみたい。P2P系はどうしてもそういうのが混ざるよねえ。</title>
+      <link>https://x.com/shimarin/status/2127212467742990386</link>
+      <description>嶋田大貴: うちのルーターは悪用リストに載ってるIPアドレスとの通信を検出したら即アラート発報するようになってるんだけど、こないだ Syncthing を設定していたら鳴ったんですよね。どうもTorの出口アドレスが悪用リストに載っててそれが引っ掛かったみたい。P2P系はどうしてもそういうのが混ざるよねえ。</description>
+      <pubDate>Mon, 30 Nov 2026 01:25:48 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shimarin/status/2127212467742990386</guid>
+    </item>
+    <item>
       <title>Syncthing かなりありかも</title>
       <link>https://x.com/soichi1208tenko/status/2126993630586130934</link>
       <description>𝓢o𝓲c𝓱i🟨️⏩️⏩️: Syncthing かなりありかも</description>
@@ -269,13 +276,6 @@
       <description>木冬つかさ: museに syncthing とrustxng入れてるんだけどvmが頻繁に入れ替わってるようで、その度に再起動してる まあ報告切ったし別にいいんだけど</description>
       <pubDate>Mon, 09 Nov 2026 11:56:48 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/plateausigmaaaa/status/2119761119279751634</guid>
-    </item>
-    <item>
-      <title>syncthing + ObsidianでMDはじめ諸ファイルをAIたちとやり取りできるようにした。 複数モデル使うとなるとあると便利。</title>
-      <link>https://x.com/chongha_xi/status/2119650634454708590</link>
-      <description>ちゃんしー（みるら）: syncthing + ObsidianでMDはじめ諸ファイルをAIたちとやり取りできるようにした。 複数モデル使うとなるとあると便利。</description>
-      <pubDate>Mon, 09 Nov 2026 04:37:47 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/chongha_xi/status/2119650634454708590</guid>
     </item>
   </channel>
 </rss>

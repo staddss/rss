@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>「 Cloudflare Tunnel あれば固定IPいらんやん！」と思って調べたら、SSHは手元のPCにもcloudflared入れる必要あった。 でも一回設定すれば終わりだし、ポートを世界に晒さなくていい安心感の方がでかい。 固定IP代を払い続ける理由、なくなりました🥲</title>
+      <link>https://x.com/dT________Tb/status/2126976009157374334</link>
+      <description>あきゆき: 「 Cloudflare Tunnel あれば固定IPいらんやん！」と思って調べたら、SSHは手元のPCにもcloudflared入れる必要あった。 でも一回設定すれば終わりだし、ポートを世界に晒さなくていい安心感の方がでかい。 固定IP代を払い続ける理由、なくなりました🥲</description>
+      <pubDate>Sun, 29 Nov 2026 09:46:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/dT________Tb/status/2126976009157374334</guid>
+    </item>
+    <item>
       <title>自宅LLM（DSH）に外から繋ぐのにTailscaleや Cloudflare Tunnel , Accessが人気だけど、前者はVPNなので、本来Web完結する技術スタックには入れたくない。 後者は暗号化をCFが終端するためCFに平文見えちゃうのが嫌だったので、純粋なWebのエンドツーエンド暗号化をVPSが中継する感じにしてる</title>
       <link>https://x.com/hir0ctave/status/2126874321314599173</link>
       <description>ひろ / hir0ctave: 自宅LLM（DSH）に外から繋ぐのにTailscaleや Cloudflare Tunnel , Accessが人気だけど、前者はVPNなので、本来Web完結する技術スタックには入れたくない。 後者は暗号化をCFが終端するためCFに平文見えちゃうのが嫌だったので、純粋なWebのエンドツーエンド暗号化をVPSが中継する感じにしてる</description>
@@ -269,13 +276,6 @@
       <description>anchortagTopic: "メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた" https://t.co/KZrN2uvk0g</description>
       <pubDate>Thu, 19 Nov 2026 00:27:06 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/anchortag_topic/status/2123211426487791824</guid>
-    </item>
-    <item>
-      <title>“メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた” https://t.co/XaZHbqjxmH</title>
-      <link>https://x.com/yuumediatown/status/2123202978903675274</link>
-      <description>封神龍（新型コロナワクチン5回目接種仕様）: “メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた” https://t.co/XaZHbqjxmH</description>
-      <pubDate>Wed, 18 Nov 2026 23:53:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yuumediatown/status/2123202978903675274</guid>
     </item>
   </channel>
 </rss>
