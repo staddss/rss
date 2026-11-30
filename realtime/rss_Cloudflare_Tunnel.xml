@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>自宅写真サーバーを家族と共有するならVPNより Cloudflare Tunnel が現実的だった話 https://t.co/eHpuT9Iwqm https://t.co/kqFZLdjKJ0</title>
+      <link>https://x.com/digital_sbest/status/2127360382570557591</link>
+      <description>デジタルライフナビ: 自宅写真サーバーを家族と共有するならVPNより Cloudflare Tunnel が現実的だった話 https://t.co/eHpuT9Iwqm https://t.co/kqFZLdjKJ0</description>
+      <pubDate>Mon, 30 Nov 2026 11:13:34 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/digital_sbest/status/2127360382570557591</guid>
+    </item>
+    <item>
+      <title>自宅PCのローカルAIを、VPNもポート開放もなしで外出先から使う設定の記事。OllamaとOpen WebUIに Cloudflare Tunnel を足すだけで、無料枠で済むらしい。 手元のAIに外から話しかけられる、は地味に効きそう🐿️ https://t.co/VUrICKUcqT</title>
+      <link>https://x.com/minta_aero/status/2127343712397304255</link>
+      <description>Minta Aero: 自宅PCのローカルAIを、VPNもポート開放もなしで外出先から使う設定の記事。OllamaとOpen WebUIに Cloudflare Tunnel を足すだけで、無料枠で済むらしい。 手元のAIに外から話しかけられる、は地味に効きそう🐿️ https://t.co/VUrICKUcqT</description>
+      <pubDate>Mon, 30 Nov 2026 10:07:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/minta_aero/status/2127343712397304255</guid>
+    </item>
+    <item>
+      <title>@SeahalJa Cloudflare Tunnel が好きです。でも世間的にはTailscaleなのかも。</title>
+      <link>https://x.com/awe_morris/status/2127180685194784916</link>
+      <description>Awe Morris: @SeahalJa Cloudflare Tunnel が好きです。でも世間的にはTailscaleなのかも。</description>
+      <pubDate>Sun, 29 Nov 2026 23:19:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/awe_morris/status/2127180685194784916</guid>
+    </item>
+    <item>
       <title>「 Cloudflare Tunnel あれば固定IPいらんやん！」と思って調べたら、SSHは手元のPCにもcloudflared入れる必要あった。 でも一回設定すれば終わりだし、ポートを世界に晒さなくていい安心感の方がでかい。 固定IP代を払い続ける理由、なくなりました🥲</title>
       <link>https://x.com/dT________Tb/status/2126976009157374334</link>
       <description>あきゆき: 「 Cloudflare Tunnel あれば固定IPいらんやん！」と思って調べたら、SSHは手元のPCにもcloudflared入れる必要あった。 でも一回設定すれば終わりだし、ポートを世界に晒さなくていい安心感の方がでかい。 固定IP代を払い続ける理由、なくなりました🥲</description>
@@ -255,27 +276,6 @@
       <description>玖堂恵: 自宅でWebサーバー公開は完全に無理な時代が来た感 やるなら Cloudflare tunnel みたいなのを使わないと、リスクがありすぎる</description>
       <pubDate>Thu, 19 Nov 2026 02:28:34 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/tjlDotEsB26uXTr/status/2123241995040932232</guid>
-    </item>
-    <item>
-      <title>記事を投稿しました！ ローカルPCのWebアプリ・APIを外部公開する方法を比較する ― ngrok、 Cloudflare Tunnel 、Tailsca... [Network] on #Qiita https://t.co/YG8vPpdxna</title>
-      <link>https://x.com/godotys01/status/2123228508562522126</link>
-      <description>Tetsuya godo: 記事を投稿しました！ ローカルPCのWebアプリ・APIを外部公開する方法を比較する ― ngrok、 Cloudflare Tunnel 、Tailsca... [Network] on #Qiita https://t.co/YG8vPpdxna</description>
-      <pubDate>Thu, 19 Nov 2026 01:34:58 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/godotys01/status/2123228508562522126</guid>
-    </item>
-    <item>
-      <title>VPNもポート開放もなしで、外出先からローカルAIにアクセスできるようにする方法みたい。 Cloudflare Tunnel とAccessを組み合わせて設定してるっぽい https://t.co/kje2KWgBH0</title>
-      <link>https://x.com/NikotamaDsPapa/status/2123217444286136529</link>
-      <description>二子玉川のデータサイエンティスト: VPNもポート開放もなしで、外出先からローカルAIにアクセスできるようにする方法みたい。 Cloudflare Tunnel とAccessを組み合わせて設定してるっぽい https://t.co/kje2KWgBH0</description>
-      <pubDate>Thu, 19 Nov 2026 00:51:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NikotamaDsPapa/status/2123217444286136529</guid>
-    </item>
-    <item>
-      <title>"メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた" https://t.co/KZrN2uvk0g</title>
-      <link>https://x.com/anchortag_topic/status/2123211426487791824</link>
-      <description>anchortagTopic: "メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた" https://t.co/KZrN2uvk0g</description>
-      <pubDate>Thu, 19 Nov 2026 00:27:06 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/anchortag_topic/status/2123211426487791824</guid>
     </item>
   </channel>
 </rss>

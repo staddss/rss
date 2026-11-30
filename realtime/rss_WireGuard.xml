@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>←なんか wireguard 使えんと思ったら、カーネルコンパイルの段階で自分で無効にしてたバカ</title>
+      <link>https://x.com/gigaonion/status/2127255875987587451</link>
+      <description>ぎがおにおん@インフラごっこ: ←なんか wireguard 使えんと思ったら、カーネルコンパイルの段階で自分で無効にしてたバカ</description>
+      <pubDate>Mon, 30 Nov 2026 04:18:17 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gigaonion/status/2127255875987587451</guid>
+    </item>
+    <item>
       <title>@gogotea3 Tailscaleは知らないですが、 WireGuard の技術が使われてるということでVPNだと思ってます</title>
       <link>https://x.com/Aomaru_S/status/2127007326053998629</link>
       <description>Aomaru.S: @gogotea3 Tailscaleは知らないですが、 WireGuard の技術が使われてるということでVPNだと思ってます</description>
@@ -269,13 +276,6 @@
       <description>たっけん@あすた🍃🌸🦊: @mikoto2000 そうです！ 携帯側にもアプリ導入して WireGuard 経由でアクセスさせて操作できるようにしております。</description>
       <pubDate>Sun, 22 Nov 2026 11:30:55 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Astrisk_/status/2124465647736557806</guid>
-    </item>
-    <item>
-      <title>久々にサーバー触る VPSと繋がらんくなってたから調べたらVPS側の wireguard が死んでた 無事復旧！</title>
-      <link>https://x.com/shiramines/status/2124419831000977653</link>
-      <description>しらみね: 久々にサーバー触る VPSと繋がらんくなってたから調べたらVPS側の wireguard が死んでた 無事復旧！</description>
-      <pubDate>Sun, 22 Nov 2026 08:28:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shiramines/status/2124419831000977653</guid>
     </item>
   </channel>
 </rss>

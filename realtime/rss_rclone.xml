@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>まあそもそもGoogle driveって速度がめちゃくちゃ遅いんだけど。 rclone で共有トークン使うと当然遅い。</title>
+      <link>https://x.com/NolmerPortion/status/2127372096443662556</link>
+      <description>ノメル: まあそもそもGoogle driveって速度がめちゃくちゃ遅いんだけど。 rclone で共有トークン使うと当然遅い。</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:07 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/NolmerPortion/status/2127372096443662556</guid>
+    </item>
+    <item>
+      <title>pCloudは公式アプリが**なのでResticと Rclone から使う（お約束</title>
+      <link>https://x.com/esumii/status/2127216651930403069</link>
+      <description>S (投稿はﾂﾘｰ全体をご確認ください): pCloudは公式アプリが**なのでResticと Rclone から使う（お約束</description>
+      <pubDate>Mon, 30 Nov 2026 01:42:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/esumii/status/2127216651930403069</guid>
+    </item>
+    <item>
       <title>rclone の crypt で暗号化したファイルは、password / password2 が暗号化時と1つでも違うと復号できない – ラボラジアン https://t.co/ZYHbaoL7Wm</title>
       <link>https://x.com/laboradian/status/2126319739442270369</link>
       <description>Takase@laboradian (IT/Linux/Web): rclone の crypt で暗号化したファイルは、password / password2 が暗号化時と1つでも違うと復号できない – ラボラジアン https://t.co/ZYHbaoL7Wm</description>
@@ -262,20 +276,6 @@
       <description>MF235: つまり #Gemini が RClone の仕様をバグと言って責任逃れしてる可能性がｗｗｗ #AI</description>
       <pubDate>Tue, 03 Nov 2026 23:41:42 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/MF235XBR/status/2117764183764988132</guid>
-    </item>
-    <item>
-      <title>ひとつのCLIツールを使っているだけでPCの全権限を与えていたとかでもないし、隔離環境だろうと rclone を使わせている以上この事故は防げなかった。ID指定で削除したならDeepSeek Hernessとかなら防げたかもしれないけど rclone が完璧に動いているなら問題ない操作だから止めてくれないかも</title>
-      <link>https://x.com/daizu_007/status/2117763616963473766</link>
-      <description>Daizu: ひとつのCLIツールを使っているだけでPCの全権限を与えていたとかでもないし、隔離環境だろうと rclone を使わせている以上この事故は防げなかった。ID指定で削除したならDeepSeek Hernessとかなら防げたかもしれないけど rclone が完璧に動いているなら問題ない操作だから止めてくれないかも</description>
-      <pubDate>Tue, 03 Nov 2026 23:39:27 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/daizu_007/status/2117763616963473766</guid>
-    </item>
-    <item>
-      <title>反応見る限りあまり理解してない人が多そう。 rclone という外部ツールでGoogle Driveを操作させてたら rclone のバグを踏んで全データを削除しちゃったということでしょう。 https://t.co/iUIbi2CZ11 非公式ツールなのでGoogle側の対応は期待できないしバックアップとかの問題でもない。 https://t.co/dQRV80usx0</title>
-      <link>https://x.com/daizu_007/status/2117763614685991264</link>
-      <description>Daizu: 反応見る限りあまり理解してない人が多そう。 rclone という外部ツールでGoogle Driveを操作させてたら rclone のバグを踏んで全データを削除しちゃったということでしょう。 https://t.co/iUIbi2CZ11 非公式ツールなのでGoogle側の対応は期待できないしバックアップとかの問題でもない。 https://t.co/dQRV80usx0</description>
-      <pubDate>Tue, 03 Nov 2026 23:39:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/daizu_007/status/2117763614685991264</guid>
     </item>
   </channel>
 </rss>
