@@ -75,6 +75,13 @@
       <guid isPermaLink="true">https://x.com/katabou2/status/2127145585941881023</guid>
     </item>
     <item>
+      <title>更新：300B LLMが動くGMKtecの Ryzen AI Max + PRO搭載AIミニPCが入荷、価格は125万円 https://t.co/D9XgBksI8o https://t.co/UFo2pLgjT7</title>
+      <link>https://x.com/watch_akiba/status/2127055013235306788</link>
+      <description>AKIBA PC Hotline! （秋葉原）: 更新：300B LLMが動くGMKtecの Ryzen AI Max + PRO搭載AIミニPCが入荷、価格は125万円 https://t.co/D9XgBksI8o https://t.co/UFo2pLgjT7</description>
+      <pubDate>Sun, 29 Nov 2026 15:00:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/watch_akiba/status/2127055013235306788</guid>
+    </item>
+    <item>
       <title>日本発の独立AIリサーチ＆エンジニアリングラボ Cold-Serve Labs です。 コンシューマ向けハードウェア（32GB Ryzen AI Max ノートなど）でのオープンウェイト推論エンジン最適化、検証可能なRL・ファインチューニング、実機ファーストの監査・データセット公開を行っています。 https://t.co/qXyMKydCaj https://t.co/9IhUfZlJMR</title>
       <link>https://x.com/Coldservelabs/status/2127016778828304485</link>
       <description>Cold-Serve Labs: 日本発の独立AIリサーチ＆エンジニアリングラボ Cold-Serve Labs です。 コンシューマ向けハードウェア（32GB Ryzen AI Max ノートなど）でのオープンウェイト推論エンジン最適化、検証可能なRL・ファインチューニング、実機ファーストの監査・データセット公開を行っています。 https://t.co/qXyMKydCaj https://t.co/9IhUfZlJMR</description>
@@ -269,13 +276,6 @@
       <description>TORA｜今日のAIニュース3選: 詳しく(Unslothのガイド) ・測り方: UD-Q4_K_XL、KVキャッシュF16、1024トークン生成。相手は本家b12649 ・1.87倍はWindowsの Ryzen AI Max で一つ前の版の値(新版は未測定) ・B200は68.00→110.77(1.63倍) ・Strata比: B200でUnsloth111.8、Strata105.2。逆転する条件もあり 数字は全て開発元の発表</description>
       <pubDate>Mon, 23 Nov 2026 22:57:32 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/TORA276990/status/2125000827245056001</guid>
-    </item>
-    <item>
-      <title>【速報】Unsloth、Inkling 2 Miniの生成を本家llama.cppより最大1.87倍速く(同社の測り) ・RTX PRO 6000で毎秒81.35→125.24トークン(1.54倍) ・ Ryzen AI Max (Linux)は24.15→32.78 ・量子化ファイルも更新。本家llama.cppでも読めるように 図: Unsloth公式 いま手元のLLM、何で動かしてる？ https://t.co/A4b5XpO5iX</title>
-      <link>https://x.com/TORA276990/status/2125000812275671049</link>
-      <description>TORA｜今日のAIニュース3選: 【速報】Unsloth、Inkling 2 Miniの生成を本家llama.cppより最大1.87倍速く(同社の測り) ・RTX PRO 6000で毎秒81.35→125.24トークン(1.54倍) ・ Ryzen AI Max (Linux)は24.15→32.78 ・量子化ファイルも更新。本家llama.cppでも読めるように 図: Unsloth公式 いま手元のLLM、何で動かしてる？ https://t.co/A4b5XpO5iX</description>
-      <pubDate>Mon, 23 Nov 2026 22:57:28 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/TORA276990/status/2125000812275671049</guid>
     </item>
   </channel>
 </rss>

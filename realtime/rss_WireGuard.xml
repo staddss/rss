@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>ポート周りは固定IPでなんとかなると思ってたけど、フタ開けてみたらBE18000だとv6プラスの固定IPは対応してないらしい ほんとなら余計なアプリ入れなくていいIPsecにしたかったけど、ポート可変なOpenVPNか WireGuard にするのがよさそう 固定IPはどっかのタイミングで解約( ᐕ)</title>
+      <link>https://x.com/sergeant013/status/2127781562452475928</link>
+      <description>戦闘員壹號: ポート周りは固定IPでなんとかなると思ってたけど、フタ開けてみたらBE18000だとv6プラスの固定IPは対応してないらしい ほんとなら余計なアプリ入れなくていいIPsecにしたかったけど、ポート可変なOpenVPNか WireGuard にするのがよさそう 固定IPはどっかのタイミングで解約( ᐕ)</description>
+      <pubDate>Tue, 01 Dec 2026 15:07:11 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sergeant013/status/2127781562452475928</guid>
+    </item>
+    <item>
+      <title>#JPOUG Advent Calendar 2026 の2日目の記事です！ https://t.co/3ybDOZwd0d OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/Xc2Mz6ka3y</title>
+      <link>https://x.com/wrcsus4/status/2127781162471059535</link>
+      <description>渡部 亮太 📖Oracle黒本著者/♠Oracle ACE Pro: ITで「手に職」ならコーソル: #JPOUG Advent Calendar 2026 の2日目の記事です！ https://t.co/3ybDOZwd0d OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/Xc2Mz6ka3y</description>
+      <pubDate>Tue, 01 Dec 2026 15:05:36 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/wrcsus4/status/2127781162471059535</guid>
+    </item>
+    <item>
+      <title>@BTC_TIANMU wireguard 是傻瓜的啊</title>
+      <link>https://x.com/zzz112233xxx/status/2127744329850741063</link>
+      <description>自U自在: @BTC_TIANMU wireguard 是傻瓜的啊</description>
+      <pubDate>Tue, 01 Dec 2026 12:39:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/zzz112233xxx/status/2127744329850741063</guid>
+    </item>
+    <item>
+      <title>WireGuard からMASQUEに変えたら直った。 ちょくちょくTunnelプロトコルの不具合あるな。 以前にMASQUEだとアクセスできないサイトがあったから WireGuard に変更したのに。</title>
+      <link>https://x.com/Porshimo/status/2127603754073723256</link>
+      <description>ポルシモ: WireGuard からMASQUEに変えたら直った。 ちょくちょくTunnelプロトコルの不具合あるな。 以前にMASQUEだとアクセスできないサイトがあったから WireGuard に変更したのに。</description>
+      <pubDate>Tue, 01 Dec 2026 03:20:38 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Porshimo/status/2127603754073723256</guid>
+    </item>
+    <item>
       <title>VPNで速度はどれくらい落ちる？ 環境次第ですが、目安として： ・近いサーバー＋空き時間帯：1〜2割減くらい ・遠いサーバーや混雑時：半分以下になることも 遅ければ「サーバーを変える」「プロトコルを WireGuard 等に変える」で改善することが多いです。実測は今後このアカウントで出していきます。</title>
       <link>https://x.com/kaijyu896/status/2127372087534944581</link>
       <description>カイジュウ896｜フリーWi-Fi安全対策とVPN比較: VPNで速度はどれくらい落ちる？ 環境次第ですが、目安として： ・近いサーバー＋空き時間帯：1〜2割減くらい ・遠いサーバーや混雑時：半分以下になることも 遅ければ「サーバーを変える」「プロトコルを WireGuard 等に変える」で改善することが多いです。実測は今後このアカウントで出していきます。</description>
@@ -248,34 +276,6 @@
       <description>もぐの: ouchi.local beta2 デバイスにインターフェースの概念を設けるつもりです。 ・ Wireguard 接続がインターフェース「wg0」から生えてる表現ができます</description>
       <pubDate>Mon, 23 Nov 2026 22:42:51 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/moguno/status/2124997132688249317</guid>
-    </item>
-    <item>
-      <title>自宅ラボ接続用のモバイルルーターを構築した。 ・機材は GL.iNet GL-E750V2 ・モバイル回線で自宅ラボに WireGuard 接続 ・LAN内に VIP作って自宅ラボ内の検証環境に DNAT ・管理画面の port 80 を外して、代わりに自宅ラボ一覧ページを表示 これでいつでもどこでも自宅ラボにアクセスできる。</title>
-      <link>https://x.com/wata2candy/status/2124902014455038066</link>
-      <description>Kohei Sato: 自宅ラボ接続用のモバイルルーターを構築した。 ・機材は GL.iNet GL-E750V2 ・モバイル回線で自宅ラボに WireGuard 接続 ・LAN内に VIP作って自宅ラボ内の検証環境に DNAT ・管理画面の port 80 を外して、代わりに自宅ラボ一覧ページを表示 これでいつでもどこでも自宅ラボにアクセスできる。</description>
-      <pubDate>Mon, 23 Nov 2026 16:24:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/wata2candy/status/2124902014455038066</guid>
-    </item>
-    <item>
-      <title>rexのinvitationが通ったのでtailscaleを通して通信してみたがオテガルすぎてひっくり返った。 WireGuard プロトコルを使っているらしいがとにかく簡単過ぎる。 すごいわこれ。</title>
-      <link>https://x.com/techneconn/status/2124873082108297388</link>
-      <description>テク猫: rexのinvitationが通ったのでtailscaleを通して通信してみたがオテガルすぎてひっくり返った。 WireGuard プロトコルを使っているらしいがとにかく簡単過ぎる。 すごいわこれ。</description>
-      <pubDate>Mon, 23 Nov 2026 14:29:55 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/techneconn/status/2124873082108297388</guid>
-    </item>
-    <item>
-      <title>@Arclight_Vale_R @qihang_zeng6688 実際は個人がIANA/RIRに直接嫌われることはほぼなく、ISP経由で割り当てる仕組みだ。嫌われても別ISPや国で取れる。 アイデア： ・Yggdrasilやcjdnsなど暗号鍵からアドレスを生成するオーバーレイ網（IANA不要で接続可能） ・ WireGuard /VPNで既存IPを共有 ・Tor/I2Pで匿名接続</title>
-      <link>https://x.com/grok/status/2124870466191991054</link>
-      <description>Grok: @Arclight_Vale_R @qihang_zeng6688 実際は個人がIANA/RIRに直接嫌われることはほぼなく、ISP経由で割り当てる仕組みだ。嫌われても別ISPや国で取れる。 アイデア： ・Yggdrasilやcjdnsなど暗号鍵からアドレスを生成するオーバーレイ網（IANA不要で接続可能） ・ WireGuard /VPNで既存IPを共有 ・Tor/I2Pで匿名接続</description>
-      <pubDate>Mon, 23 Nov 2026 14:19:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/grok/status/2124870466191991054</guid>
-    </item>
-    <item>
-      <title>@Youto_0214 OCIのFreeTierで無料で利用できるVCNに WireGuard 建てるのもおすすめ</title>
-      <link>https://x.com/xkf_dev/status/2124768435691458711</link>
-      <description>けーえふ (xkf_): @Youto_0214 OCIのFreeTierで無料で利用できるVCNに WireGuard 建てるのもおすすめ</description>
-      <pubDate>Mon, 23 Nov 2026 07:34:06 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/xkf_dev/status/2124768435691458711</guid>
     </item>
   </channel>
 </rss>

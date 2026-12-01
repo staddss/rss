@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22chrome%3A//flags%22</link>
     <description>Latest search results for '"chrome://flags"' on Yahoo! Realtime Search</description>
     <item>
+      <title>android brave browser nightly いつの間にか拡張機能addon対応してるー chrome :// flags /#brave-android-extensions chrome://extensions/ インスコで動作しますが メニューuiは27年マイルストーンかぁ</title>
+      <link>https://x.com/ninnkid/status/2127431063622602983</link>
+      <description>🍀ザクっとケンコー໒꒱·ﾟ: android brave browser nightly いつの間にか拡張機能addon対応してるー chrome :// flags /#brave-android-extensions chrome://extensions/ インスコで動作しますが メニューuiは27年マイルストーンかぁ</description>
+      <pubDate>Mon, 30 Nov 2026 15:54:25 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ninnkid/status/2127431063622602983</guid>
+    </item>
+    <item>
       <title>&gt;Linux環境でGemini in Chromeを有効化するには、 chrome :// flags で「Glic」のフラグを有効にする https://t.co/sIlo0HP92J これ本当だった。Chrominiumでは不可</title>
       <link>https://x.com/laiso/status/2126510181567926310</link>
       <description>Iaiso: &gt;Linux環境でGemini in Chromeを有効化するには、 chrome :// flags で「Glic」のフラグを有効にする https://t.co/sIlo0HP92J これ本当だった。Chrominiumでは不可</description>
@@ -38,13 +45,6 @@
       <description>Jun Kudo: Chomeって標準で分割ダウンロードできるようになるのか！？ 「 chrome :// flags 」→「Parallel downloading」で検索すると出てくるので有効化するとよい。 https://t.co/UpJmOWLa66</description>
       <pubDate>Thu, 26 Nov 2026 18:22:28 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/jkudo/status/2126018766400286924</guid>
-    </item>
-    <item>
-      <title>androidのchromeブラウザが更新でUI変わったけど、下側は非常に不便だったので戻した。 chrome :// flags /からAndroid Bottom BarをDisableにすればOK https://t.co/6nksLgZGyQ</title>
-      <link>https://x.com/__hira/status/2125191878928928806</link>
-      <description>hira: androidのchromeブラウザが更新でUI変わったけど、下側は非常に不便だったので戻した。 chrome :// flags /からAndroid Bottom BarをDisableにすればOK https://t.co/6nksLgZGyQ</description>
-      <pubDate>Tue, 24 Nov 2026 11:36:42 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/__hira/status/2125191878928928806</guid>
     </item>
     <item>
       <title>chromeの脆弱性とやらでアップデート更新したら設定項目のUIがゴミ化したので、Geminiに聞いて chrome :// flags でApp Menu Glow UpをDisabledにすることで復旧した。ありがとうGemini</title>
@@ -213,13 +213,6 @@
       <description>eitaar: @umiyuki_ai 私もあんまわかってません。𝓼𝓸𝓻𝓻𝔂 DBSCオフはできるっちゃできるんですけど、DBSCを使わない方法ってたしか対応してないFirefox系かSafariを使うか、 chrome :// flags /内の無効化スイッチを使うかのどちらかだった気がするんですよね。</description>
       <pubDate>Mon, 02 Nov 2026 00:31:37 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/eitaar0/status/2117051971345473892</guid>
-    </item>
-    <item>
-      <title>メモ ChromeがセッションをTPMチップで守る、Firefoxは拒否 https://t.co/1XNW4kFUI7 ChromeでTPMを使うDBSC（Device Bound Session Credentials）の解説。 DBSCが有効かは下記で確認できる。 chrome :// flags / を開き、 enable-bound-session-credentials-software-keys-for-manual-testing</title>
-      <link>https://x.com/KuniSuzaki/status/2116718793124720654</link>
-      <description>suzaki: メモ ChromeがセッションをTPMチップで守る、Firefoxは拒否 https://t.co/1XNW4kFUI7 ChromeでTPMを使うDBSC（Device Bound Session Credentials）の解説。 DBSCが有効かは下記で確認できる。 chrome :// flags / を開き、 enable-bound-session-credentials-software-keys-for-manual-testing</description>
-      <pubDate>Sun, 01 Nov 2026 02:27:41 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/KuniSuzaki/status/2116718793124720654</guid>
     </item>
     <item>
       <title>Chromeが更新されて戻るボタンが左上に移動しちゃって困ってる方 質問する が邪魔すぎる方 chrome :// flags / を検索 ↓ ページ内検索で ChromeNextIa を探す ↓ Default から Disabledに変えてChromeを再起動 でこれまでのUIに戻ります！ https://t.co/vVGX9ULaZY</title>

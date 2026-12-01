@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/_TK_YM_/status/2127550753954795925</guid>
     </item>
     <item>
+      <title>生成AIでどういうことができるのかな～と思って鯖のログファイルを rclone でGoogle DriveにぶんなげてChat GPT先生にレポート出してもらうのを実験してみる。実際にやってみると結構使い勝手が良かった。 https://t.co/HwHmmC4ojD</title>
+      <link>https://x.com/griffonworks/status/2127400550769799474</link>
+      <description>Ｇ兄＠ふるみらあき: 生成AIでどういうことができるのかな～と思って鯖のログファイルを rclone でGoogle DriveにぶんなげてChat GPT先生にレポート出してもらうのを実験してみる。実際にやってみると結構使い勝手が良かった。 https://t.co/HwHmmC4ojD</description>
+      <pubDate>Mon, 30 Nov 2026 13:53:11 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/griffonworks/status/2127400550769799474</guid>
+    </item>
+    <item>
       <title>まあそもそもGoogle driveって速度がめちゃくちゃ遅いんだけど。 rclone で共有トークン使うと当然遅い。</title>
       <link>https://x.com/NolmerPortion/status/2127372096443662556</link>
       <description>ノメル: まあそもそもGoogle driveって速度がめちゃくちゃ遅いんだけど。 rclone で共有トークン使うと当然遅い。</description>
@@ -269,13 +276,6 @@
       <description>MF235: うちのちゃっぴーの見立て。 GeminiのGoogleドライブ全削除騒動を検証： rclone の「ゴミ箱だけ表示」はバグだったのか？ https://t.co/SGZLggBNar #ChatGPT #Gemini #AI</description>
       <pubDate>Tue, 03 Nov 2026 23:47:32 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/MF235XBR/status/2117765651775549858</guid>
-    </item>
-    <item>
-      <title>バグというより不可解な仕様って言う方が正確かも rclone による誤削除事故は既に報告されてるし、purgeとかと組み合わせるときはエラーが出るようになってるらしい</title>
-      <link>https://x.com/daizu_007/status/2117764501588341040</link>
-      <description>Daizu: バグというより不可解な仕様って言う方が正確かも rclone による誤削除事故は既に報告されてるし、purgeとかと組み合わせるときはエラーが出るようになってるらしい</description>
-      <pubDate>Tue, 03 Nov 2026 23:42:57 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/daizu_007/status/2117764501588341040</guid>
     </item>
   </channel>
 </rss>
