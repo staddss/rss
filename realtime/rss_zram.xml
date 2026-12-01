@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>メモリ圧縮系技術はメモリー搭載量が少ないPCやデバイスでは恩恵が大きい技術ですね。 LinuxやAndroidでは「 zram /zswap」と呼ばれる同様の技術が存在していて、スマホの中では既に活躍してたりします。 Webブラウザのメモリ側キャッシュとかに効果が高いですね。 https://t.co/dWW4benc6L</title>
+      <link>https://x.com/plutoj1975/status/2127274661444751788</link>
+      <description>ぷーさん＿元エンジ: メモリ圧縮系技術はメモリー搭載量が少ないPCやデバイスでは恩恵が大きい技術ですね。 LinuxやAndroidでは「 zram /zswap」と呼ばれる同様の技術が存在していて、スマホの中では既に活躍してたりします。 Webブラウザのメモリ側キャッシュとかに効果が高いですね。 https://t.co/dWW4benc6L</description>
+      <pubDate>Mon, 30 Nov 2026 05:32:56 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/plutoj1975/status/2127274661444751788</guid>
+    </item>
+    <item>
       <title>メモリ8GBのLinuxを使う人へ Omarchyが8GB以下の機種で、 zram （RAM上の圧縮スワップ）をRAMと同じ大きさ・zstdにし、swappinessを100に。使っていないタブを圧縮して逃がす狙い。 確認：cat /proc/swaps と sysctl vm.swappiness https://t.co/Xv1OS7webC</title>
       <link>https://x.com/rMATLAB_x/status/2126924302427828656</link>
       <description>merci :D: メモリ8GBのLinuxを使う人へ Omarchyが8GB以下の機種で、 zram （RAM上の圧縮スワップ）をRAMと同じ大きさ・zstdにし、swappinessを100に。使っていないタブを圧縮して逃がす狙い。 確認：cat /proc/swaps と sysctl vm.swappiness https://t.co/Xv1OS7webC</description>
