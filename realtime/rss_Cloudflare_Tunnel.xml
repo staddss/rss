@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Cloudflare Tunnel で VM のマシンを外部に公開しているのだが、これにたいして K6 で負荷テストかけたいなぁ。なにか考慮すべきことあるかな。法律系の問題とかからむから、気をつけないといけないんだよな。</title>
+      <link>https://x.com/SeahalJa/status/2127550688662364343</link>
+      <description>SEAHAL(Ja): Cloudflare Tunnel で VM のマシンを外部に公開しているのだが、これにたいして K6 で負荷テストかけたいなぁ。なにか考慮すべきことあるかな。法律系の問題とかからむから、気をつけないといけないんだよな。</description>
+      <pubDate>Mon, 30 Nov 2026 23:49:46 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/SeahalJa/status/2127550688662364343</guid>
+    </item>
+    <item>
+      <title>Cloudflare Tunnel の勉強を始めました📖 時間はなんぼあってもいいですからね〜。 #FrameDiff https://t.co/wgXNZdzSH6</title>
+      <link>https://x.com/urbansoul/status/2127457162716905725</link>
+      <description>urbansoul: Cloudflare Tunnel の勉強を始めました📖 時間はなんぼあってもいいですからね〜。 #FrameDiff https://t.co/wgXNZdzSH6</description>
+      <pubDate>Mon, 30 Nov 2026 17:38:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/urbansoul/status/2127457162716905725</guid>
+    </item>
+    <item>
       <title>自宅写真サーバーを家族と共有するならVPNより Cloudflare Tunnel が現実的だった話 https://t.co/eHpuT9Iwqm https://t.co/kqFZLdjKJ0</title>
       <link>https://x.com/digital_sbest/status/2127360382570557591</link>
       <description>デジタルライフナビ: 自宅写真サーバーを家族と共有するならVPNより Cloudflare Tunnel が現実的だった話 https://t.co/eHpuT9Iwqm https://t.co/kqFZLdjKJ0</description>
@@ -262,20 +276,6 @@
       <description>ucchy / Yuki Uchida: T3 Codeはいいぞ Codex / Claude / Antigravity / OpenCodeに対応しているのもそうだけど、 Cloudflare Tunnel 相当の機能が無料で使えるのでスマホからデスクトップPCに繋げて実装させるとかも簡単。 最近はデスクトップPCは一才スリープモードにさせてない</description>
       <pubDate>Fri, 20 Nov 2026 00:57:08 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/yuki_wtz/status/2123581375433638158</guid>
-    </item>
-    <item>
-      <title>いつの間にnginx首位になったんだ・・・？ フルスタックエンジニアをしていた2017年ぐらいまでは、まだApacheが多かったが。 ちなみに、プライベートでは設定ファイルが書きやすいという理由で、2012年から去年まで使っていました。 今？Dockerコンテナを Cloudflare Tunnel で直結ですよ。 https://t.co/1JWikKkMjQ</title>
-      <link>https://x.com/logue256/status/2123394831238279445</link>
-      <description>Logue the Elven Architect P／天城　悠: いつの間にnginx首位になったんだ・・・？ フルスタックエンジニアをしていた2017年ぐらいまでは、まだApacheが多かったが。 ちなみに、プライベートでは設定ファイルが書きやすいという理由で、2012年から去年まで使っていました。 今？Dockerコンテナを Cloudflare Tunnel で直結ですよ。 https://t.co/1JWikKkMjQ</description>
-      <pubDate>Thu, 19 Nov 2026 12:35:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/logue256/status/2123394831238279445</guid>
-    </item>
-    <item>
-      <title>自宅でWebサーバー公開は完全に無理な時代が来た感 やるなら Cloudflare tunnel みたいなのを使わないと、リスクがありすぎる</title>
-      <link>https://x.com/tjlDotEsB26uXTr/status/2123241995040932232</link>
-      <description>玖堂恵: 自宅でWebサーバー公開は完全に無理な時代が来た感 やるなら Cloudflare tunnel みたいなのを使わないと、リスクがありすぎる</description>
-      <pubDate>Thu, 19 Nov 2026 02:28:34 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tjlDotEsB26uXTr/status/2123241995040932232</guid>
     </item>
   </channel>
 </rss>

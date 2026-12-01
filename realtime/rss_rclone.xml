@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>クラウドへのコピーは rclone に任せる場面がある rclone copy 元 先で差分だけ送る rclone sync 元 先だと先の余分なファイルまで消える ミラーしたいときだけsync まずは--dry-runで何が起きるか見る 本番の前に試す癖がつくと事故が減る</title>
+      <link>https://x.com/_TK_YM_/status/2127550753954795925</link>
+      <description>TKYM: クラウドへのコピーは rclone に任せる場面がある rclone copy 元 先で差分だけ送る rclone sync 元 先だと先の余分なファイルまで消える ミラーしたいときだけsync まずは--dry-runで何が起きるか見る 本番の前に試す癖がつくと事故が減る</description>
+      <pubDate>Mon, 30 Nov 2026 23:50:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_TK_YM_/status/2127550753954795925</guid>
+    </item>
+    <item>
       <title>まあそもそもGoogle driveって速度がめちゃくちゃ遅いんだけど。 rclone で共有トークン使うと当然遅い。</title>
       <link>https://x.com/NolmerPortion/status/2127372096443662556</link>
       <description>ノメル: まあそもそもGoogle driveって速度がめちゃくちゃ遅いんだけど。 rclone で共有トークン使うと当然遅い。</description>
@@ -269,13 +276,6 @@
       <description>Daizu: バグというより不可解な仕様って言う方が正確かも rclone による誤削除事故は既に報告されてるし、purgeとかと組み合わせるときはエラーが出るようになってるらしい</description>
       <pubDate>Tue, 03 Nov 2026 23:42:57 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/daizu_007/status/2117764501588341040</guid>
-    </item>
-    <item>
-      <title>つまり #Gemini が RClone の仕様をバグと言って責任逃れしてる可能性がｗｗｗ #AI</title>
-      <link>https://x.com/MF235XBR/status/2117764183764988132</link>
-      <description>MF235: つまり #Gemini が RClone の仕様をバグと言って責任逃れしてる可能性がｗｗｗ #AI</description>
-      <pubDate>Tue, 03 Nov 2026 23:41:42 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/MF235XBR/status/2117764183764988132</guid>
     </item>
   </channel>
 </rss>

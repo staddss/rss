@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>VPNで速度はどれくらい落ちる？ 環境次第ですが、目安として： ・近いサーバー＋空き時間帯：1〜2割減くらい ・遠いサーバーや混雑時：半分以下になることも 遅ければ「サーバーを変える」「プロトコルを WireGuard 等に変える」で改善することが多いです。実測は今後このアカウントで出していきます。</title>
+      <link>https://x.com/kaijyu896/status/2127372087534944581</link>
+      <description>カイジュウ896｜フリーWi-Fi安全対策とVPN比較: VPNで速度はどれくらい落ちる？ 環境次第ですが、目安として： ・近いサーバー＋空き時間帯：1〜2割減くらい ・遠いサーバーや混雑時：半分以下になることも 遅ければ「サーバーを変える」「プロトコルを WireGuard 等に変える」で改善することが多いです。実測は今後このアカウントで出していきます。</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kaijyu896/status/2127372087534944581</guid>
+    </item>
+    <item>
       <title>←なんか wireguard 使えんと思ったら、カーネルコンパイルの段階で自分で無効にしてたバカ</title>
       <link>https://x.com/gigaonion/status/2127255875987587451</link>
       <description>ぎがおにおん@インフラごっこ: ←なんか wireguard 使えんと思ったら、カーネルコンパイルの段階で自分で無効にしてたバカ</description>
@@ -269,13 +276,6 @@
       <description>けーえふ (xkf_): @Youto_0214 OCIのFreeTierで無料で利用できるVCNに WireGuard 建てるのもおすすめ</description>
       <pubDate>Mon, 23 Nov 2026 07:34:06 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/xkf_dev/status/2124768435691458711</guid>
-    </item>
-    <item>
-      <title>@mikoto2000 そうです！ 携帯側にもアプリ導入して WireGuard 経由でアクセスさせて操作できるようにしております。</title>
-      <link>https://x.com/Astrisk_/status/2124465647736557806</link>
-      <description>たっけん@あすた🍃🌸🦊: @mikoto2000 そうです！ 携帯側にもアプリ導入して WireGuard 経由でアクセスさせて操作できるようにしております。</description>
-      <pubDate>Sun, 22 Nov 2026 11:30:55 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Astrisk_/status/2124465647736557806</guid>
     </item>
   </channel>
 </rss>
