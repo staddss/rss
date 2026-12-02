@@ -5,13 +5,6 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22chrome%3A//flags%22</link>
     <description>Latest search results for '"chrome://flags"' on Yahoo! Realtime Search</description>
     <item>
-      <title>android brave browser nightly いつの間にか拡張機能addon対応してるー chrome :// flags /#brave-android-extensions chrome://extensions/ インスコで動作しますが メニューuiは27年マイルストーンかぁ</title>
-      <link>https://x.com/ninnkid/status/2127431063622602983</link>
-      <description>🍀ザクっとケンコー໒꒱·ﾟ: android brave browser nightly いつの間にか拡張機能addon対応してるー chrome :// flags /#brave-android-extensions chrome://extensions/ インスコで動作しますが メニューuiは27年マイルストーンかぁ</description>
-      <pubDate>Mon, 30 Nov 2026 15:54:25 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ninnkid/status/2127431063622602983</guid>
-    </item>
-    <item>
       <title>&gt;Linux環境でGemini in Chromeを有効化するには、 chrome :// flags で「Glic」のフラグを有効にする https://t.co/sIlo0HP92J これ本当だった。Chrominiumでは不可</title>
       <link>https://x.com/laiso/status/2126510181567926310</link>
       <description>Iaiso: &gt;Linux環境でGemini in Chromeを有効化するには、 chrome :// flags で「Glic」のフラグを有効にする https://t.co/sIlo0HP92J これ本当だった。Chrominiumでは不可</description>
@@ -45,6 +38,13 @@
       <description>Jun Kudo: Chomeって標準で分割ダウンロードできるようになるのか！？ 「 chrome :// flags 」→「Parallel downloading」で検索すると出てくるので有効化するとよい。 https://t.co/UpJmOWLa66</description>
       <pubDate>Thu, 26 Nov 2026 18:22:28 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/jkudo/status/2126018766400286924</guid>
+    </item>
+    <item>
+      <title>androidのchromeブラウザが更新でUI変わったけど、下側は非常に不便だったので戻した。 chrome :// flags /からAndroid Bottom BarをDisableにすればOK https://t.co/6nksLgZGyQ</title>
+      <link>https://x.com/__hira/status/2125191878928928806</link>
+      <description>hira: androidのchromeブラウザが更新でUI変わったけど、下側は非常に不便だったので戻した。 chrome :// flags /からAndroid Bottom BarをDisableにすればOK https://t.co/6nksLgZGyQ</description>
+      <pubDate>Tue, 24 Nov 2026 11:36:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/__hira/status/2125191878928928806</guid>
     </item>
     <item>
       <title>chromeの脆弱性とやらでアップデート更新したら設定項目のUIがゴミ化したので、Geminiに聞いて chrome :// flags でApp Menu Glow UpをDisabledにすることで復旧した。ありがとうGemini</title>
@@ -220,13 +220,6 @@
       <description>しん: iPhoneのChrome の画面下部に質問のアイコンが表示され使いにくくなった件。元のデザインに戻すには アドレスバーに chrome :// flags / を入力 chrome-next-ia を検索 Disableに変更 で慣れ親しんだインタフェースに戻ります。 https://t.co/sR8rm44lNM</description>
       <pubDate>Fri, 11 Sep 2026 01:58:49 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/shin_f/status/2098229746350100541</guid>
-    </item>
-    <item>
-      <title>Google Chromeの右クリックから「Geminiに相談」をOFFにする方法 1. chrome :// flags にアクセス 2.「glic」を探して無効(Disabled) ブラウザ再起動 3. 右クリックメニューから[Geminiに相談]が削除される https://t.co/sbbAhuHqG8</title>
-      <link>https://x.com/cotodaman/status/2065536945976140248</link>
-      <description>ことだま: Google Chromeの右クリックから「Geminiに相談」をOFFにする方法 1. chrome :// flags にアクセス 2.「glic」を探して無効(Disabled) ブラウザ再起動 3. 右クリックメニューから[Geminiに相談]が削除される https://t.co/sbbAhuHqG8</description>
-      <pubDate>Fri, 12 Jun 2026 20:49:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/cotodaman/status/2065536945976140248</guid>
     </item>
   </channel>
 </rss>

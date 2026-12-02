@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/ttmtko/status/2127917420321087755</guid>
     </item>
     <item>
+      <title>あと、画像系とかは大手は基本検閲されてるしスイスとかのヨーロッパのアレで検閲してないとこならいいけど基本は暗号化しておいとかないとね🐷 ワイはクラウドには全部cryptomatorとか Rclone で暗号化して放り込んでるわ🐷 このへんやろうとすると割とAPI経由とかでやらないといけなかったり文字数</title>
+      <link>https://x.com/ragu_gura_/status/2127709351788061015</link>
+      <description>ragu: あと、画像系とかは大手は基本検閲されてるしスイスとかのヨーロッパのアレで検閲してないとこならいいけど基本は暗号化しておいとかないとね🐷 ワイはクラウドには全部cryptomatorとか Rclone で暗号化して放り込んでるわ🐷 このへんやろうとすると割とAPI経由とかでやらないといけなかったり文字数</description>
+      <pubDate>Tue, 01 Dec 2026 10:20:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ragu_gura_/status/2127709351788061015</guid>
+    </item>
+    <item>
       <title>クラウドへのコピーは rclone に任せる場面がある rclone copy 元 先で差分だけ送る rclone sync 元 先だと先の余分なファイルまで消える ミラーしたいときだけsync まずは--dry-runで何が起きるか見る 本番の前に試す癖がつくと事故が減る</title>
       <link>https://x.com/_TK_YM_/status/2127550753954795925</link>
       <description>TKYM: クラウドへのコピーは rclone に任せる場面がある rclone copy 元 先で差分だけ送る rclone sync 元 先だと先の余分なファイルまで消える ミラーしたいときだけsync まずは--dry-runで何が起きるか見る 本番の前に試す癖がつくと事故が減る</description>
@@ -269,13 +276,6 @@
       <description>僅かに: @foon_ ある意味、物理鍵なYubiKeyかな。実装にキーホルダー予備鍵だらけ。もう rclone してスッキリ、入っても何もない世界にようこそ。</description>
       <pubDate>Wed, 04 Nov 2026 01:26:12 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kani5g/status/2117790484441813435</guid>
-    </item>
-    <item>
-      <title>というか、何のためにゴミ箱があるのかという rclone でゴミ箱に放り込むスクリプトにして、自分で完全削除ボタンだけwebから押しに行けば済んだんだよ https://t.co/C4tA9XnYp5</title>
-      <link>https://x.com/lithium_03/status/2117776106770354623</link>
-      <description>なかはらいちろう: というか、何のためにゴミ箱があるのかという rclone でゴミ箱に放り込むスクリプトにして、自分で完全削除ボタンだけwebから押しに行けば済んだんだよ https://t.co/C4tA9XnYp5</description>
-      <pubDate>Wed, 04 Nov 2026 00:29:04 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/lithium_03/status/2117776106770354623</guid>
     </item>
   </channel>
 </rss>
