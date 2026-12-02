@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>★古いiMacをサーバとして使う手順 上記で設定した iMac は、サーバとしても使うことができる。僕の場合は、docker, apache2, letsencrypt, postfix, moodle, rclone などを入れた。メインで使うmoodleは VPS 上にあるので、それのクローンを作り、バージョンアップの試験機にすることができる。</title>
+      <link>https://x.com/ttmtko/status/2127917420321087755</link>
+      <description>TATSUMI, Takeo 辰己 丈夫: ★古いiMacをサーバとして使う手順 上記で設定した iMac は、サーバとしても使うことができる。僕の場合は、docker, apache2, letsencrypt, postfix, moodle, rclone などを入れた。メインで使うmoodleは VPS 上にあるので、それのクローンを作り、バージョンアップの試験機にすることができる。</description>
+      <pubDate>Wed, 02 Dec 2026 00:07:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ttmtko/status/2127917420321087755</guid>
+    </item>
+    <item>
       <title>クラウドへのコピーは rclone に任せる場面がある rclone copy 元 先で差分だけ送る rclone sync 元 先だと先の余分なファイルまで消える ミラーしたいときだけsync まずは--dry-runで何が起きるか見る 本番の前に試す癖がつくと事故が減る</title>
       <link>https://x.com/_TK_YM_/status/2127550753954795925</link>
       <description>TKYM: クラウドへのコピーは rclone に任せる場面がある rclone copy 元 先で差分だけ送る rclone sync 元 先だと先の余分なファイルまで消える ミラーしたいときだけsync まずは--dry-runで何が起きるか見る 本番の前に試す癖がつくと事故が減る</description>
@@ -269,13 +276,6 @@
       <description>なかはらいちろう: というか、何のためにゴミ箱があるのかという rclone でゴミ箱に放り込むスクリプトにして、自分で完全削除ボタンだけwebから押しに行けば済んだんだよ https://t.co/C4tA9XnYp5</description>
       <pubDate>Wed, 04 Nov 2026 00:29:04 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/lithium_03/status/2117776106770354623</guid>
-    </item>
-    <item>
-      <title>うちのちゃっぴーの見立て。 GeminiのGoogleドライブ全削除騒動を検証： rclone の「ゴミ箱だけ表示」はバグだったのか？ https://t.co/SGZLggBNar #ChatGPT #Gemini #AI</title>
-      <link>https://x.com/MF235XBR/status/2117765651775549858</link>
-      <description>MF235: うちのちゃっぴーの見立て。 GeminiのGoogleドライブ全削除騒動を検証： rclone の「ゴミ箱だけ表示」はバグだったのか？ https://t.co/SGZLggBNar #ChatGPT #Gemini #AI</description>
-      <pubDate>Tue, 03 Nov 2026 23:47:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/MF235XBR/status/2117765651775549858</guid>
     </item>
   </channel>
 </rss>

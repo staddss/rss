@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/tW0YKYmfNN #アドカレ #JPOUG Day 2</title>
+      <link>https://x.com/discus_hamburg/status/2127891191169798537</link>
+      <description>Hiroshi Sekiguchi 🍥 / 藁にもすがる思いですがられた、藁です: OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/tW0YKYmfNN #アドカレ #JPOUG Day 2</description>
+      <pubDate>Tue, 01 Dec 2026 22:22:48 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/discus_hamburg/status/2127891191169798537</guid>
+    </item>
+    <item>
+      <title>躺在床上配置了四台ros的 wireguard fullmesh 和ospf真是以前不敢想的日子 https://t.co/pBnCJkH6CJ</title>
+      <link>https://x.com/Baibai_Lee_/status/2127839147314553070</link>
+      <description>我不是李白: 躺在床上配置了四台ros的 wireguard fullmesh 和ospf真是以前不敢想的日子 https://t.co/pBnCJkH6CJ</description>
+      <pubDate>Tue, 01 Dec 2026 18:56:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Baibai_Lee_/status/2127839147314553070</guid>
+    </item>
+    <item>
       <title>ポート周りは固定IPでなんとかなると思ってたけど、フタ開けてみたらBE18000だとv6プラスの固定IPは対応してないらしい ほんとなら余計なアプリ入れなくていいIPsecにしたかったけど、ポート可変なOpenVPNか WireGuard にするのがよさそう 固定IPはどっかのタイミングで解約( ᐕ)</title>
       <link>https://x.com/sergeant013/status/2127781562452475928</link>
       <description>戦闘員壹號: ポート周りは固定IPでなんとかなると思ってたけど、フタ開けてみたらBE18000だとv6プラスの固定IPは対応してないらしい ほんとなら余計なアプリ入れなくていいIPsecにしたかったけど、ポート可変なOpenVPNか WireGuard にするのがよさそう 固定IPはどっかのタイミングで解約( ᐕ)</description>
@@ -262,20 +276,6 @@
       <description>一樹（DNS）🇳🇿🤯🍁／📸🗝️🚘: @user_eight_JP Wireguard にしたら普通に位置指定できる https://t.co/PdKnlPdowN</description>
       <pubDate>Tue, 24 Nov 2026 09:21:07 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/L_port53/status/2125157756453990474</guid>
-    </item>
-    <item>
-      <title>Cloudflare 好像把 warp 台灣區的 wireguard 都關了，被玩爆啦</title>
-      <link>https://x.com/sntc06/status/2125054121514553845</link>
-      <description>雪人🏳️‍🌈: Cloudflare 好像把 warp 台灣區的 wireguard 都關了，被玩爆啦</description>
-      <pubDate>Tue, 24 Nov 2026 02:29:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sntc06/status/2125054121514553845</guid>
-    </item>
-    <item>
-      <title>ouchi.local beta2 デバイスにインターフェースの概念を設けるつもりです。 ・ Wireguard 接続がインターフェース「wg0」から生えてる表現ができます</title>
-      <link>https://x.com/moguno/status/2124997132688249317</link>
-      <description>もぐの: ouchi.local beta2 デバイスにインターフェースの概念を設けるつもりです。 ・ Wireguard 接続がインターフェース「wg0」から生えてる表現ができます</description>
-      <pubDate>Mon, 23 Nov 2026 22:42:51 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/moguno/status/2124997132688249317</guid>
     </item>
   </channel>
 </rss>

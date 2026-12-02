@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22NextDNS%22</link>
     <description>Latest search results for '"NextDNS"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Tailscaleに接続している社員の端末の名前解決を、TailscaleのOverride DNS serversと NextDNS の組み込み連携で、 NextDNS に集める試行を始めました。 社員の端末の設定は変えていません。 NextDNS のSecurityの設定は、作成時にオンだった3項目（Threat Intelligence Feeds、Google Safe</title>
+      <link>https://x.com/velumesh_jp/status/2127965294178001273</link>
+      <description>Velumesh - Tailscale日本正規代理店: Tailscaleに接続している社員の端末の名前解決を、TailscaleのOverride DNS serversと NextDNS の組み込み連携で、 NextDNS に集める試行を始めました。 社員の端末の設定は変えていません。 NextDNS のSecurityの設定は、作成時にオンだった3項目（Threat Intelligence Feeds、Google Safe</description>
+      <pubDate>Wed, 02 Dec 2026 03:17:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/velumesh_jp/status/2127965294178001273</guid>
+    </item>
+    <item>
+      <title>私の設定が下手なのか、Debian 13のKDEでMozcがバグってキーボードも英語で固定になってしまい詰んだので、結局Linux Mintにした Linux Mintで NextDNS が動く方法は見つけました!</title>
+      <link>https://x.com/Barracuda_Dan/status/2127935203222098378</link>
+      <description>PonPoko🏳️‍🌈: 私の設定が下手なのか、Debian 13のKDEでMozcがバグってキーボードも英語で固定になってしまい詰んだので、結局Linux Mintにした Linux Mintで NextDNS が動く方法は見つけました!</description>
+      <pubDate>Wed, 02 Dec 2026 01:17:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Barracuda_Dan/status/2127935203222098378</guid>
+    </item>
+    <item>
       <title>Linux Mintの設定もある程度済んだことだし、寝る準備に取り掛かります しかし、Linux Mintは NextDNS が動かないのね… 検索すると報告多数です… まあ仕方がないです</title>
       <link>https://x.com/Barracuda_Dan/status/2127770747783495835</link>
       <description>PonPoko🏳️‍🌈: Linux Mintの設定もある程度済んだことだし、寝る準備に取り掛かります しかし、Linux Mintは NextDNS が動かないのね… 検索すると報告多数です… まあ仕方がないです</description>
@@ -262,27 +276,6 @@
       <description>ここまろ: @Tokino_Xperia 結構バッテリーつかうで NextDNS はどうでしょうか( ᐛ)</description>
       <pubDate>Wed, 11 Nov 2026 01:15:21 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/koko29482/status/2120324467562078234</guid>
-    </item>
-    <item>
-      <title>ガチめに NextDNS は俺がオススメできるアプリ。 追加で無料で色んなセキュリティが設定できて、1ヶ月以上使ってるけど怪しいサイトや広告を見た事が一度も無い。 あと普通に早い。 AdguardDNSにウンザリしてる人とかはこれ結構良いかも。 https://t.co/EG1NuYDYHy</title>
-      <link>https://x.com/Kawa_GameDev/status/2120186885796778032</link>
-      <description>Kawa: ガチめに NextDNS は俺がオススメできるアプリ。 追加で無料で色んなセキュリティが設定できて、1ヶ月以上使ってるけど怪しいサイトや広告を見た事が一度も無い。 あと普通に早い。 AdguardDNSにウンザリしてる人とかはこれ結構良いかも。 https://t.co/EG1NuYDYHy</description>
-      <pubDate>Tue, 10 Nov 2026 16:08:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Kawa_GameDev/status/2120186885796778032</guid>
-    </item>
-    <item>
-      <title>AndroidならBareやTitaniumなどuBlock Originに対応したChromiumブラウザがおすすめです。 DNSで防げる広告ならプライベートDNSにAdGuard DNSや NextDNS を設定すれば手軽にブロックできます。 https://t.co/wOTJYsQbu4</title>
-      <link>https://x.com/app_grove/status/2120131404633874564</link>
-      <description>AppGrove - アプリの並木: AndroidならBareやTitaniumなどuBlock Originに対応したChromiumブラウザがおすすめです。 DNSで防げる広告ならプライベートDNSにAdGuard DNSや NextDNS を設定すれば手軽にブロックできます。 https://t.co/wOTJYsQbu4</description>
-      <pubDate>Tue, 10 Nov 2026 12:28:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/app_grove/status/2120131404633874564</guid>
-    </item>
-    <item>
-      <title>Safariの警告を無視しても NextDNS に強制的に止められてしまった https://t.co/yIFRvUe6AD https://t.co/OWtJ3Z8RS8</title>
-      <link>https://x.com/Kawa_GameDev/status/2120063940214616543</link>
-      <description>Kawa: Safariの警告を無視しても NextDNS に強制的に止められてしまった https://t.co/yIFRvUe6AD https://t.co/OWtJ3Z8RS8</description>
-      <pubDate>Tue, 10 Nov 2026 08:00:06 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Kawa_GameDev/status/2120063940214616543</guid>
     </item>
   </channel>
 </rss>
