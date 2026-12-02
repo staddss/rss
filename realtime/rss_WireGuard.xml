@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>M5Stack の CardputerZero に、フリーWi-Fi用の中継のアプリ「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/Z3sqJy1P2b</title>
+      <link>https://x.com/tetsuharufjk/status/2128054109802815488</link>
+      <description>ふじきてつはる: M5Stack の CardputerZero に、フリーWi-Fi用の中継のアプリ「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/Z3sqJy1P2b</description>
+      <pubDate>Wed, 02 Dec 2026 09:10:11 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tetsuharufjk/status/2128054109802815488</guid>
+    </item>
+    <item>
+      <title>M5Stack の CardputerZero に、フリーWi-Fi用の中継のアプリ「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/8tVCQLTJQi</title>
+      <link>https://x.com/tetsuharufjk/status/2128053956995854713</link>
+      <description>ふじきてつはる: M5Stack の CardputerZero に、フリーWi-Fi用の中継のアプリ「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/8tVCQLTJQi</description>
+      <pubDate>Wed, 02 Dec 2026 09:09:35 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tetsuharufjk/status/2128053956995854713</guid>
+    </item>
+    <item>
+      <title>M5Stack の CardputerZero に、フリーWi-Fi用の中継の機械「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/nxc4yBjUr3</title>
+      <link>https://x.com/tetsuharufjk/status/2128053832781529093</link>
+      <description>ふじきてつはる: M5Stack の CardputerZero に、フリーWi-Fi用の中継の機械「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/nxc4yBjUr3</description>
+      <pubDate>Wed, 02 Dec 2026 09:09:05 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tetsuharufjk/status/2128053832781529093</guid>
+    </item>
+    <item>
+      <title>Tailscaleがtailcatをオープンソース化したという話 netcatのような使い心地でTailscaleのデータ面を走るツール 両端は WireGuard でエンドツーエンド暗号化 DERP中継で握手してから穴あけで直結へ上げる仕組み GitHubで1.1万超えのスターが付いている https://t.co/N1sRzimyjp</title>
+      <link>https://x.com/_TK_YM_/status/2127917630766153774</link>
+      <description>TKYM: Tailscaleがtailcatをオープンソース化したという話 netcatのような使い心地でTailscaleのデータ面を走るツール 両端は WireGuard でエンドツーエンド暗号化 DERP中継で握手してから穴あけで直結へ上げる仕組み GitHubで1.1万超えのスターが付いている https://t.co/N1sRzimyjp</description>
+      <pubDate>Wed, 02 Dec 2026 00:07:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_TK_YM_/status/2127917630766153774</guid>
+    </item>
+    <item>
       <title>OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/tW0YKYmfNN #アドカレ #JPOUG Day 2</title>
       <link>https://x.com/discus_hamburg/status/2127891191169798537</link>
       <description>Hiroshi Sekiguchi 🍥 / 藁にもすがる思いですがられた、藁です: OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/tW0YKYmfNN #アドカレ #JPOUG Day 2</description>
@@ -248,34 +276,6 @@
       <description>ヌックん: router-on-a-stick, vxlan over wireguard , ipv6 mostly,,,何をしようとしているのだろうか...</description>
       <pubDate>Wed, 25 Nov 2026 09:38:47 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Kinukui2003/status/2125524592769044630</guid>
-    </item>
-    <item>
-      <title>おっと残念。NetBSD の NPF は現時点では DSCP値を取り扱えないとのこと。 WireGuard のソースを弄るしかないのか。トホホ。</title>
-      <link>https://x.com/Bxp3EyWSsk76071/status/2125524384374984805</link>
-      <description>ゆ: おっと残念。NetBSD の NPF は現時点では DSCP値を取り扱えないとのこと。 WireGuard のソースを弄るしかないのか。トホホ。</description>
-      <pubDate>Wed, 25 Nov 2026 09:37:58 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Bxp3EyWSsk76071/status/2125524384374984805</guid>
-    </item>
-    <item>
-      <title>FK cloudflare warp wireguard 好像居居了耶</title>
-      <link>https://x.com/ADeeeee_tw/status/2125257526648467512</link>
-      <description>ADe@ImNintendog: FK cloudflare warp wireguard 好像居居了耶</description>
-      <pubDate>Tue, 24 Nov 2026 15:57:34 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ADeeeee_tw/status/2125257526648467512</guid>
-    </item>
-    <item>
-      <title>実家用VPN終端装置としてIntel N95を積んだBeelink Mini S12というのを買ってみた．SSDはSATAのが積んであったので家で寝てたNVMe 512GBに交換． アイドル時 7Wだし Wireguard 実効帯域880Mbpsでそのときの消費電力も11Wだしよさげ．あとは安定して連続稼働してくれれば…</title>
-      <link>https://x.com/k_oi/status/2125224824247369940</link>
-      <description>Kazuki Oikawa: 実家用VPN終端装置としてIntel N95を積んだBeelink Mini S12というのを買ってみた．SSDはSATAのが積んであったので家で寝てたNVMe 512GBに交換． アイドル時 7Wだし Wireguard 実効帯域880Mbpsでそのときの消費電力も11Wだしよさげ．あとは安定して連続稼働してくれれば…</description>
-      <pubDate>Tue, 24 Nov 2026 13:47:37 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/k_oi/status/2125224824247369940</guid>
-    </item>
-    <item>
-      <title>@user_eight_JP Wireguard にしたら普通に位置指定できる https://t.co/PdKnlPdowN</title>
-      <link>https://x.com/L_port53/status/2125157756453990474</link>
-      <description>一樹（DNS）🇳🇿🤯🍁／📸🗝️🚘: @user_eight_JP Wireguard にしたら普通に位置指定できる https://t.co/PdKnlPdowN</description>
-      <pubDate>Tue, 24 Nov 2026 09:21:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/L_port53/status/2125157756453990474</guid>
     </item>
   </channel>
 </rss>
