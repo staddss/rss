@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://x.com/DaddyDaddy/status/2128091439343243273</guid>
     </item>
     <item>
+      <title>RAM容量は「処理速度」よりも「どれだけのデータや処理を同時に保持できるか」に大きく影響します。 ■ AndroidとiOSのメモリ管理の違い AndroidはLinuxカーネルをベースとしており、主に以下の仕組みでメモリを管理しています。 ・ zRAM によるメモリ圧縮 ・lmkdによる優先度の低いプロセスの終了 https://t.co/NBNu5DetkM</title>
+      <link>https://x.com/pureiya570588/status/2128064770544926818</link>
+      <description>プレイや: RAM容量は「処理速度」よりも「どれだけのデータや処理を同時に保持できるか」に大きく影響します。 ■ AndroidとiOSのメモリ管理の違い AndroidはLinuxカーネルをベースとしており、主に以下の仕組みでメモリを管理しています。 ・ zRAM によるメモリ圧縮 ・lmkdによる優先度の低いプロセスの終了 https://t.co/NBNu5DetkM</description>
+      <pubDate>Wed, 02 Dec 2026 09:52:33 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/pureiya570588/status/2128064770544926818</guid>
+    </item>
+    <item>
       <title>メモリ圧縮系技術はメモリー搭載量が少ないPCやデバイスでは恩恵が大きい技術ですね。 LinuxやAndroidでは「 zram /zswap」と呼ばれる同様の技術が存在していて、スマホの中では既に活躍してたりします。 Webブラウザのメモリ側キャッシュとかに効果が高いですね。 https://t.co/dWW4benc6L</title>
       <link>https://x.com/plutoj1975/status/2127274661444751788</link>
       <description>ぷーさん＿元エンジ: メモリ圧縮系技術はメモリー搭載量が少ないPCやデバイスでは恩恵が大きい技術ですね。 LinuxやAndroidでは「 zram /zswap」と呼ばれる同様の技術が存在していて、スマホの中では既に活躍してたりします。 Webブラウザのメモリ側キャッシュとかに効果が高いですね。 https://t.co/dWW4benc6L</description>
@@ -136,13 +143,6 @@
       <description>もぐの: 「久しぶりだな zram 。いや、compacacheと呼んだ方がいいか？」 「なぜ私が子供の頃の名前を⋯ヘンリー王子！」</description>
       <pubDate>Fri, 20 Nov 2026 08:25:43 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/moguno/status/2123694262814728575</guid>
-    </item>
-    <item>
-      <title>ファン・ネールフェン氏はメモリ圧縮の効果を確かめるため、RAM内に圧縮されたデータを保存するLinuxの機能「 zram 」を使用。32GBのRAMを搭載したPCでFirefoxを起動し、ニュースサイトやSNS、動画配信サイトなど大量のウェブページを開きました。</title>
-      <link>https://x.com/chibafx/status/2123693292797968661</link>
-      <description>chibaf: ファン・ネールフェン氏はメモリ圧縮の効果を確かめるため、RAM内に圧縮されたデータを保存するLinuxの機能「 zram 」を使用。32GBのRAMを搭載したPCでFirefoxを起動し、ニュースサイトやSNS、動画配信サイトなど大量のウェブページを開きました。</description>
-      <pubDate>Fri, 20 Nov 2026 08:21:51 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/chibafx/status/2123693292797968661</guid>
     </item>
     <item>
       <title>ホストとVMの両方で zram 有効にすれば無限圧縮でメモリ消費ゼロになるのでは？（※なりません） 実際はFedora等みたいに「ゲストOS側が気を利かせてデフォルトで zram 有効」にしてるケースが多く、圧縮済みデータはホスト側で再圧縮もKSMも効かないのでメモリ消費量が減らない。 https://t.co/sORrIlpLNw</title>

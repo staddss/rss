@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Macにram128GB積むの現実的じゃないですからね。安いwindowsまたはLinux サーバーを作ってそこで大量のエージェント展開して、macのエージェント群と意思疎通させたほうがいい。GithubとObsidianと Syncthing でデータは共有すれば摩擦はない。</title>
+      <link>https://x.com/shutoito/status/2128327032887279872</link>
+      <description>Gyroid: Macにram128GB積むの現実的じゃないですからね。安いwindowsまたはLinux サーバーを作ってそこで大量のエージェント展開して、macのエージェント群と意思疎通させたほうがいい。GithubとObsidianと Syncthing でデータは共有すれば摩擦はない。</description>
+      <pubDate>Thu, 03 Dec 2026 03:14:41 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shutoito/status/2128327032887279872</guid>
+    </item>
+    <item>
       <title>もう4時間は Syncthing の設定してる</title>
       <link>https://x.com/nyx_lawliet/status/2128119031110750318</link>
       <description>くろは: もう4時間は Syncthing の設定してる</description>
@@ -269,13 +276,6 @@
       <description>きゅーさん: AYASpace2 同期確認✨ PocketMicro2とPocketBlockで簡単に同期できた✨お互いの端末の最新を確認してどっちを優先するか確認もできる😎 スゴい簡単に同期できるのいいなぁ👍️ syncthing より簡易に出来てこれはayaneo端末の良さになりそう👍️ #AYASpace2 #AyaneoPocketMicro2 #PocketBlock https://t.co/kylRHBhOh3</description>
       <pubDate>Sat, 14 Nov 2026 09:41:26 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sou1042tzk/status/2121538990776217642</guid>
-    </item>
-    <item>
-      <title>WindowsとAndroidのObsidianのメモ同期にFolderSyncとFreeFileSyncを使用していたけど、 Syncthing というソフトで自宅WiFi下だと何もせずにほぼリアルタイム同期出来るようになった。 https://t.co/eFJiaSSect</title>
-      <link>https://x.com/LoverExcel/status/2121477223324717484</link>
-      <description>Kou Excelが大好きだ！: WindowsとAndroidのObsidianのメモ同期にFolderSyncとFreeFileSyncを使用していたけど、 Syncthing というソフトで自宅WiFi下だと何もせずにほぼリアルタイム同期出来るようになった。 https://t.co/eFJiaSSect</description>
-      <pubDate>Sat, 14 Nov 2026 05:35:59 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/LoverExcel/status/2121477223324717484</guid>
     </item>
   </channel>
 </rss>

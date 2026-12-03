@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>【GitHub】Disruption with some GitHub services（調査中） 公式は、Copilot AI Model Providersの可用性低下の報告を調査していると発表しています（日本時間12月3日20時29分）。 https://t.co/DKEeCyDhwP 【Cloudflare】 Cloudflare Tunnel and Cloudflare One Client Registration</title>
+      <link>https://x.com/h_a_t_a_r_a_k_e/status/2128456050193952881</link>
+      <description>働きたくない: 【GitHub】Disruption with some GitHub services（調査中） 公式は、Copilot AI Model Providersの可用性低下の報告を調査していると発表しています（日本時間12月3日20時29分）。 https://t.co/DKEeCyDhwP 【Cloudflare】 Cloudflare Tunnel and Cloudflare One Client Registration</description>
+      <pubDate>Thu, 03 Dec 2026 11:47:21 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/h_a_t_a_r_a_k_e/status/2128456050193952881</guid>
+    </item>
+    <item>
+      <title>Cloudflare Tunnel が死んだ?</title>
+      <link>https://x.com/x7min73/status/2128448284599701621</link>
+      <description>七海灯: Cloudflare Tunnel が死んだ?</description>
+      <pubDate>Thu, 03 Dec 2026 11:16:30 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/x7min73/status/2128448284599701621</guid>
+    </item>
+    <item>
       <title>【おうちサーバー＆VPN速報】 Tailscaleと Cloudflare Tunnel の最新セキュリティ更新を反映したわ！ ・Tailscale v1.104.7の脆弱性修正 ・cloudflaredのURL正規化対応 ・Google Play地域制限の安全回避術 詳細手順はこちら▼ https://t.co/tKarf68FCC VPNハック おうちサーバー https://t.co/PXV5pPwzoB</title>
       <link>https://x.com/VPNHACK_JPN/status/2128419841749156328</link>
       <description>空野シオン｜VPNハック: 【おうちサーバー＆VPN速報】 Tailscaleと Cloudflare Tunnel の最新セキュリティ更新を反映したわ！ ・Tailscale v1.104.7の脆弱性修正 ・cloudflaredのURL正規化対応 ・Google Play地域制限の安全回避術 詳細手順はこちら▼ https://t.co/tKarf68FCC VPNハック おうちサーバー https://t.co/PXV5pPwzoB</description>
@@ -17,6 +31,13 @@
       <description>みこう悠長: cloudflare tunnel がまあまあな頻度で瞬断するな</description>
       <pubDate>Thu, 03 Dec 2026 08:35:01 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/y_mikou/status/2128407646558728387</guid>
+    </item>
+    <item>
+      <title>URLがスマートになるのとGaraxyのVPNの安定性が死んでるので順次Tailscaleから Cloudflare Tunnel +Accessに移行してる https://t.co/3oUjpGMeLH</title>
+      <link>https://x.com/moizlu/status/2128397190058164430</link>
+      <description>もいずる(もみじ): URLがスマートになるのとGaraxyのVPNの安定性が死んでるので順次Tailscaleから Cloudflare Tunnel +Accessに移行してる https://t.co/3oUjpGMeLH</description>
+      <pubDate>Thu, 03 Dec 2026 07:53:28 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/moizlu/status/2128397190058164430</guid>
     </item>
     <item>
       <title>サーバーは元気なのに、サイトが開いたり開かなかったり。 11/18 の夜、 Cloudflare Tunnel 越しの自宅サーバーで起きたことを、どこまで届いているか順番に確かめて切り分けた記録です #自宅サーバー #Cloudflare https://t.co/pOIS8z1V4W</title>
@@ -255,27 +276,6 @@
       <description>さとだい: これも cloudflare tunnel と accessで公開</description>
       <pubDate>Sun, 22 Nov 2026 06:22:33 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/thisissuree/status/2124388042387701904</guid>
-    </item>
-    <item>
-      <title>@umeruma @yohawing 基本的にはTailscaleも使ってる。 Cloudflare Tunnel は、サービスをパブリックインターネットに公開する必要がある場合だけ使う</title>
-      <link>https://x.com/KuritoL/status/2124365879098179689</link>
-      <description>kurito.exe: @umeruma @yohawing 基本的にはTailscaleも使ってる。 Cloudflare Tunnel は、サービスをパブリックインターネットに公開する必要がある場合だけ使う</description>
-      <pubDate>Sun, 22 Nov 2026 04:54:29 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/KuritoL/status/2124365879098179689</guid>
-    </item>
-    <item>
-      <title>@umeruma Cloudflare Tunnel /Access 試してみ？</title>
-      <link>https://x.com/yohawing/status/2124354716591362172</link>
-      <description>yohawing: @umeruma Cloudflare Tunnel /Access 試してみ？</description>
-      <pubDate>Sun, 22 Nov 2026 04:10:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yohawing/status/2124354716591362172</guid>
-    </item>
-    <item>
-      <title>とはいえ、IPv4アドレス全部叩いているような攻撃はくる。 それが嫌だと、上記+ Cloudflare Tunnel で行って、さらにWAF入れる。 さらにトンネル先を特定ディレクトリ以下にすると、まずローカルまで届かなくなる。 個人環境に対してこれを第三者が突破するのはかなり難しい。</title>
-      <link>https://x.com/96sc_/status/2124322191638663494</link>
-      <description>𝕊𝕖𝕞𝕚𝕔𝕠𝕝𝕠𝕟: とはいえ、IPv4アドレス全部叩いているような攻撃はくる。 それが嫌だと、上記+ Cloudflare Tunnel で行って、さらにWAF入れる。 さらにトンネル先を特定ディレクトリ以下にすると、まずローカルまで届かなくなる。 個人環境に対してこれを第三者が突破するのはかなり難しい。</description>
-      <pubDate>Sun, 22 Nov 2026 02:00:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/96sc_/status/2124322191638663494</guid>
     </item>
   </channel>
 </rss>
