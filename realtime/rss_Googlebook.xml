@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Googlebook%22</link>
     <description>Latest search results for '"Googlebook"' on Yahoo! Realtime Search</description>
     <item>
+      <title>今回の 2026年12月の Googlebook OS システムアップデートで気づいたことをまとめていく。 ・セキュリティの日付が 2026年12月3日に更新 ・仮想デスクのコントロールがタスクバーに追加 ・ウィンドウを仮想デスク間でドラッグアンドドロップできる …ぐらい？いやそんなことはないはずだ https://t.co/RIR5kNin3P</title>
+      <link>https://x.com/Helen_Tech/status/2128308245471416792</link>
+      <description>おむらまさひで(HelenTech): 今回の 2026年12月の Googlebook OS システムアップデートで気づいたことをまとめていく。 ・セキュリティの日付が 2026年12月3日に更新 ・仮想デスクのコントロールがタスクバーに追加 ・ウィンドウを仮想デスク間でドラッグアンドドロップできる …ぐらい？いやそんなことはないはずだ https://t.co/RIR5kNin3P</description>
+      <pubDate>Thu, 03 Dec 2026 02:00:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Helen_Tech/status/2128308245471416792</guid>
+    </item>
+    <item>
       <title>@boketsukkomi Googleの書籍検索「Google Books」のことかと思いきや、 GoogleBook というノートパソコンなのですか。 https://t.co/4l5cv9po3r これAIとスマホ連動が良さそうですね。今のOrcaとかMuseに近い事が、これでも出来そうです。</title>
       <link>https://x.com/usugita_san/status/2128292964829200562</link>
       <description>薄着(通称うすさん）: @boketsukkomi Googleの書籍検索「Google Books」のことかと思いきや、 GoogleBook というノートパソコンなのですか。 https://t.co/4l5cv9po3r これAIとスマホ連動が良さそうですね。今のOrcaとかMuseに近い事が、これでも出来そうです。</description>
@@ -38,6 +45,13 @@
       <description>ゆう: @OfficeKabu 裏技として語られるMuseとのAntigravity CLIとの連携が物理マシンでやれるのはだいぶん強いと思うんです。その上で、Android譲りのアプリと外部エージェントとの親和性が活きてくるなら、 GoogleBook は色んなエージェントへの司令室として強力に機能し得るんじゃないでしょうか。というかしてますよね？</description>
       <pubDate>Wed, 02 Dec 2026 14:13:01 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/boketsukkomi/status/2128130321245970735</guid>
+    </item>
+    <item>
+      <title>やっぱりどう考えても GoogleBook って今の時点ではMuseっていうか既製品AIエージェントのための最高のターミナルだよね。早く日本上陸しないかしら。待ち遠しい https://t.co/6ybDxusK88</title>
+      <link>https://x.com/boketsukkomi/status/2128126319129141546</link>
+      <description>ゆう: やっぱりどう考えても GoogleBook って今の時点ではMuseっていうか既製品AIエージェントのための最高のターミナルだよね。早く日本上陸しないかしら。待ち遠しい https://t.co/6ybDxusK88</description>
+      <pubDate>Wed, 02 Dec 2026 13:57:07 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/boketsukkomi/status/2128126319129141546</guid>
     </item>
     <item>
       <title>自分の Googlebook の使い方だと、必要なタブを開いて作業せずに放置しているだけでも 11GB RAM くらいは使うな…</title>
@@ -262,20 +276,6 @@
       <description>おむらまさひで(HelenTech): Googlebook 、11 月のアップデートから、アプリのウィンドウをドラッグして画面分割にしようとすると、たまにシステム UI がクラッシュしてロック画面に戻されるんだよね。 # Googlebook</description>
       <pubDate>Fri, 27 Nov 2026 03:43:33 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Helen_Tech/status/2126159970915995701</guid>
-    </item>
-    <item>
-      <title>Googlebook 、11 月のアップデートから、アプリのウィンドウをドラッグして画面分割にしようとすると、たまにシステム UI がクラッシュしてロック画面に戻されるんだよね。 #Chromebook</title>
-      <link>https://x.com/Helen_Tech/status/2126159940347904280</link>
-      <description>おむらまさひで(HelenTech): Googlebook 、11 月のアップデートから、アプリのウィンドウをドラッグして画面分割にしようとすると、たまにシステム UI がクラッシュしてロック画面に戻されるんだよね。 #Chromebook</description>
-      <pubDate>Fri, 27 Nov 2026 03:43:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Helen_Tech/status/2126159940347904280</guid>
-    </item>
-    <item>
-      <title>Chrome でタブのメモリ使用量を改めて確認していたら、Google チャットって結構消費するのね…。 Googlebook の Android 版 Chrome https://t.co/nfRfyjoHmI</title>
-      <link>https://x.com/Helen_Tech/status/2126129288378531899</link>
-      <description>おむらまさひで(HelenTech): Chrome でタブのメモリ使用量を改めて確認していたら、Google チャットって結構消費するのね…。 Googlebook の Android 版 Chrome https://t.co/nfRfyjoHmI</description>
-      <pubDate>Fri, 27 Nov 2026 01:41:38 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Helen_Tech/status/2126129288378531899</guid>
     </item>
   </channel>
 </rss>
