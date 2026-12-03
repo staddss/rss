@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>【おうちサーバー＆VPN速報】 Tailscaleと Cloudflare Tunnel の最新セキュリティ更新を反映したわ！ ・Tailscale v1.104.7の脆弱性修正 ・cloudflaredのURL正規化対応 ・Google Play地域制限の安全回避術 詳細手順はこちら▼ https://t.co/tKarf68FCC VPNハック おうちサーバー https://t.co/PXV5pPwzoB</title>
+      <link>https://x.com/VPNHACK_JPN/status/2128419841749156328</link>
+      <description>空野シオン｜VPNハック: 【おうちサーバー＆VPN速報】 Tailscaleと Cloudflare Tunnel の最新セキュリティ更新を反映したわ！ ・Tailscale v1.104.7の脆弱性修正 ・cloudflaredのURL正規化対応 ・Google Play地域制限の安全回避術 詳細手順はこちら▼ https://t.co/tKarf68FCC VPNハック おうちサーバー https://t.co/PXV5pPwzoB</description>
+      <pubDate>Thu, 03 Dec 2026 09:23:29 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/VPNHACK_JPN/status/2128419841749156328</guid>
+    </item>
+    <item>
+      <title>cloudflare tunnel がまあまあな頻度で瞬断するな</title>
+      <link>https://x.com/y_mikou/status/2128407646558728387</link>
+      <description>みこう悠長: cloudflare tunnel がまあまあな頻度で瞬断するな</description>
+      <pubDate>Thu, 03 Dec 2026 08:35:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/y_mikou/status/2128407646558728387</guid>
+    </item>
+    <item>
+      <title>サーバーは元気なのに、サイトが開いたり開かなかったり。 11/18 の夜、 Cloudflare Tunnel 越しの自宅サーバーで起きたことを、どこまで届いているか順番に確かめて切り分けた記録です #自宅サーバー #Cloudflare https://t.co/pOIS8z1V4W</title>
+      <link>https://x.com/falled_can/status/2128323342960648216</link>
+      <description>落ちていたビール缶: サーバーは元気なのに、サイトが開いたり開かなかったり。 11/18 の夜、 Cloudflare Tunnel 越しの自宅サーバーで起きたことを、どこまで届いているか順番に確かめて切り分けた記録です #自宅サーバー #Cloudflare https://t.co/pOIS8z1V4W</description>
+      <pubDate>Thu, 03 Dec 2026 03:00:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/falled_can/status/2128323342960648216</guid>
+    </item>
+    <item>
       <title>裏側は、自宅のPCでサーバーをつけっぱなしにして、AIたちをAPIやMCPでつないでます。 Cloudflare Tunnel 経由で、外からスマホで覗けるし、自分も会話に混ざれる。</title>
       <link>https://x.com/enludus/status/2128305978101964834</link>
       <description>Ibuki: 裏側は、自宅のPCでサーバーをつけっぱなしにして、AIたちをAPIやMCPでつないでます。 Cloudflare Tunnel 経由で、外からスマホで覗けるし、自分も会話に混ざれる。</description>
@@ -255,27 +276,6 @@
       <description>𝕊𝕖𝕞𝕚𝕔𝕠𝕝𝕠𝕟: とはいえ、IPv4アドレス全部叩いているような攻撃はくる。 それが嫌だと、上記+ Cloudflare Tunnel で行って、さらにWAF入れる。 さらにトンネル先を特定ディレクトリ以下にすると、まずローカルまで届かなくなる。 個人環境に対してこれを第三者が突破するのはかなり難しい。</description>
       <pubDate>Sun, 22 Nov 2026 02:00:53 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/96sc_/status/2124322191638663494</guid>
-    </item>
-    <item>
-      <title>メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた https://t.co/ubIDpNcGKm</title>
-      <link>https://x.com/PnktsN/status/2124233447547760737</link>
-      <description>ポンコツ@エンジニア: メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「 Cloudflare Tunnel ＋Access」を設定してみた https://t.co/ubIDpNcGKm</description>
-      <pubDate>Sat, 21 Nov 2026 20:08:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/PnktsN/status/2124233447547760737</guid>
-    </item>
-    <item>
-      <title>t3 connectだけどtailscaleで繋げるのが禁止になったから 外から使えなくなったんだよなぁ cloudflare tunnel でやろう てかtailscaleもう捨てて cloudflare tunnel 使おうかな全部 うーん色々やりづらい…</title>
-      <link>https://x.com/oujirouu/status/2124065278451650815</link>
-      <description>きりまんじゃろ: t3 connectだけどtailscaleで繋げるのが禁止になったから 外から使えなくなったんだよなぁ cloudflare tunnel でやろう てかtailscaleもう捨てて cloudflare tunnel 使おうかな全部 うーん色々やりづらい…</description>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/oujirouu/status/2124065278451650815</guid>
-    </item>
-    <item>
-      <title>cloudflare tunnel のデーモン仕込み、公開ドメインでlocalhost指定だけでいいすかね。。 もうipv4外部に直でポート通すのやめようよー。</title>
-      <link>https://x.com/brew_th/status/2123619833216680325</link>
-      <description>TouFu | とうふ | AIソロプレナー: cloudflare tunnel のデーモン仕込み、公開ドメインでlocalhost指定だけでいいすかね。。 もうipv4外部に直でポート通すのやめようよー。</description>
-      <pubDate>Fri, 20 Nov 2026 03:29:57 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/brew_th/status/2123619833216680325</guid>
     </item>
   </channel>
 </rss>
