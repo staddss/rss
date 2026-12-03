@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>pixivのデータを rclone で暗号化してgdriveに保管 それを復号して閲覧できるviewerを自作したので無敵 AIとプログラムちょっとわかる俺に感謝</title>
+      <link>https://x.com/nasubi_hakidame/status/2128126296333136324</link>
+      <description>なすび@嘔吐垢: pixivのデータを rclone で暗号化してgdriveに保管 それを復号して閲覧できるviewerを自作したので無敵 AIとプログラムちょっとわかる俺に感謝</description>
+      <pubDate>Wed, 02 Dec 2026 13:57:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nasubi_hakidame/status/2128126296333136324</guid>
+    </item>
+    <item>
       <title>★古いiMacをサーバとして使う手順 上記で設定した iMac は、サーバとしても使うことができる。僕の場合は、docker, apache2, letsencrypt, postfix, moodle, rclone などを入れた。メインで使うmoodleは VPS 上にあるので、それのクローンを作り、バージョンアップの試験機にすることができる。</title>
       <link>https://x.com/ttmtko/status/2127917420321087755</link>
       <description>TATSUMI, Takeo 辰己 丈夫: ★古いiMacをサーバとして使う手順 上記で設定した iMac は、サーバとしても使うことができる。僕の場合は、docker, apache2, letsencrypt, postfix, moodle, rclone などを入れた。メインで使うmoodleは VPS 上にあるので、それのクローンを作り、バージョンアップの試験機にすることができる。</description>
@@ -269,13 +276,6 @@
       <description>みゅ。: https://t.co/7WEJEBzWi1 rclone 、クライアントのサーバーで運用してるけど、シェルスクリプトで5世代バックアップを動かしてるだけだから Trush とかは使ってないなぁ。でもそんなバグがあるのかぁ…怖いな</description>
       <pubDate>Wed, 04 Nov 2026 02:21:03 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/clearbookJP/status/2117804285417435554</guid>
-    </item>
-    <item>
-      <title>@foon_ ある意味、物理鍵なYubiKeyかな。実装にキーホルダー予備鍵だらけ。もう rclone してスッキリ、入っても何もない世界にようこそ。</title>
-      <link>https://x.com/kani5g/status/2117790484441813435</link>
-      <description>僅かに: @foon_ ある意味、物理鍵なYubiKeyかな。実装にキーホルダー予備鍵だらけ。もう rclone してスッキリ、入っても何もない世界にようこそ。</description>
-      <pubDate>Wed, 04 Nov 2026 01:26:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kani5g/status/2117790484441813435</guid>
     </item>
   </channel>
 </rss>

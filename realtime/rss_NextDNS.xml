@@ -5,18 +5,18 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22NextDNS%22</link>
     <description>Latest search results for '"NextDNS"' on Yahoo! Realtime Search</description>
     <item>
-      <title>nextdns でむちゃくちゃ早く終わった 次から覚えとこ</title>
-      <link>https://x.com/MegumikaSenmetu/status/2128116911095574969</link>
-      <description>メグミカ@殲滅天使: nextdns でむちゃくちゃ早く終わった 次から覚えとこ</description>
-      <pubDate>Wed, 02 Dec 2026 13:19:44 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/MegumikaSenmetu/status/2128116911095574969</guid>
-    </item>
-    <item>
       <title>NextDNS 手動で管理するのめんどいなぁと思って調べてみたらTerraformあった</title>
       <link>https://x.com/u1aryz/status/2128065989556482184</link>
       <description>u1aryz: NextDNS 手動で管理するのめんどいなぁと思って調べてみたらTerraformあった</description>
       <pubDate>Wed, 02 Dec 2026 09:57:24 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/u1aryz/status/2128065989556482184</guid>
+    </item>
+    <item>
+      <title>Tailscaleで NextDNS をグローバルネームサーバーにした場合は、ほかのグローバルネームサーバーを併せて設定しないように、と公式ドキュメントに書かれています。 NextDNS が拒否した問い合わせに別のネームサーバーが答え、制限をすり抜けるおそれがあるためです。 https://t.co/zgg2tFlRsk</title>
+      <link>https://x.com/spelldata/status/2127966314182382058</link>
+      <description>株式会社Spelldata | デジタルサービスの性能、信頼性、セキュリティの専門企業: Tailscaleで NextDNS をグローバルネームサーバーにした場合は、ほかのグローバルネームサーバーを併せて設定しないように、と公式ドキュメントに書かれています。 NextDNS が拒否した問い合わせに別のネームサーバーが答え、制限をすり抜けるおそれがあるためです。 https://t.co/zgg2tFlRsk</description>
+      <pubDate>Wed, 02 Dec 2026 03:21:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/spelldata/status/2127966314182382058</guid>
     </item>
     <item>
       <title>Tailscaleに接続している社員の端末の名前解決を、TailscaleのOverride DNS serversと NextDNS の組み込み連携で、 NextDNS に集める試行を始めました。 社員の端末の設定は変えていません。 NextDNS のSecurityの設定は、作成時にオンだった3項目（Threat Intelligence Feeds、Google Safe</title>

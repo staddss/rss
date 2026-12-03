@@ -5,11 +5,32 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>VPNアプリの設定にある「プロトコル」、選べることがあります。 ・ WireGuard ：新しい方式で、速さと省エネが売り ・OpenVPN：実績の長い方式で、対応の広さが売り 迷ったら、まずは WireGuard 。つながりにくい場面だけOpenVPNに切り替える、が実用ラインです。</title>
+      <link>https://x.com/kaijyu896/status/2128327113271099653</link>
+      <description>カイジュウ896｜フリーWi-Fi安全対策とVPN比較: VPNアプリの設定にある「プロトコル」、選べることがあります。 ・ WireGuard ：新しい方式で、速さと省エネが売り ・OpenVPN：実績の長い方式で、対応の広さが売り 迷ったら、まずは WireGuard 。つながりにくい場面だけOpenVPNに切り替える、が実用ラインです。</description>
+      <pubDate>Thu, 03 Dec 2026 03:15:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kaijyu896/status/2128327113271099653</guid>
+    </item>
+    <item>
+      <title>WireGuard の作者はオフラインでの共通鍵交換、難しければPQCって手順を進めている様子 https://t.co/xQNYPCQIIS</title>
+      <link>https://x.com/yuichiro_dev/status/2128313944960118880</link>
+      <description>ユウイチロウ: WireGuard の作者はオフラインでの共通鍵交換、難しければPQCって手順を進めている様子 https://t.co/xQNYPCQIIS</description>
+      <pubDate>Thu, 03 Dec 2026 02:22:41 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yuichiro_dev/status/2128313944960118880</guid>
+    </item>
+    <item>
       <title>【リモートアクセスVPNツール 人気3選（全5件比較）】 ✅ Darerimo VPN：社内ネットワークにそのまま置くだけでリモートアク ✅ Interlink Group VPN：国内ISPインターリンクが提供するグループ専用V ✅ Tailscale： WireGuard ベースのメッシュVPN。デバイ #VPN #セキュリティ #リモートアクセスVPN</title>
       <link>https://x.com/vpnnavi/status/2128231453251056105</link>
       <description>VPNナビ: 【リモートアクセスVPNツール 人気3選（全5件比較）】 ✅ Darerimo VPN：社内ネットワークにそのまま置くだけでリモートアク ✅ Interlink Group VPN：国内ISPインターリンクが提供するグループ専用V ✅ Tailscale： WireGuard ベースのメッシュVPN。デバイ #VPN #セキュリティ #リモートアクセスVPN</description>
       <pubDate>Wed, 02 Dec 2026 20:54:53 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/vpnnavi/status/2128231453251056105</guid>
+    </item>
+    <item>
+      <title>セキュリティインシデントが多すぎて、職場やら自宅やらのPCのメンテが大変。面倒くさいからtailscale以外で外部から接続できないようにした。 WireGuard に脆弱性があったらもう知らん。</title>
+      <link>https://x.com/_salt_and_light/status/2128101950432661795</link>
+      <description>SL: セキュリティインシデントが多すぎて、職場やら自宅やらのPCのメンテが大変。面倒くさいからtailscale以外で外部から接続できないようにした。 WireGuard に脆弱性があったらもう知らん。</description>
+      <pubDate>Wed, 02 Dec 2026 12:20:17 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_salt_and_light/status/2128101950432661795</guid>
     </item>
     <item>
       <title>M5Stack の CardputerZero に、フリーWi-Fi用の中継のアプリ「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/Z3sqJy1P2b</title>
@@ -255,27 +276,6 @@
       <description>ののゆー: WireGuard 用のUDPポート（デフォルトから変更済み）以外のポートはあけたくない</description>
       <pubDate>Thu, 26 Nov 2026 09:33:03 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/jp7wfp/status/2125885537693389097</guid>
-    </item>
-    <item>
-      <title>とりあえず、おうちサーバーの WireGuard のことは信用してる</title>
-      <link>https://x.com/jp7wfp/status/2125885013145301202</link>
-      <description>ののゆー: とりあえず、おうちサーバーの WireGuard のことは信用してる</description>
-      <pubDate>Thu, 26 Nov 2026 09:30:58 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/jp7wfp/status/2125885013145301202</guid>
-    </item>
-    <item>
-      <title>Orencode、ちょっと突っつかれてる気がするので Wireguard でトンネルにした。うーむ。</title>
-      <link>https://x.com/tonemarujp/status/2125797811786826165</link>
-      <description>スケトウダラ利根丸: Orencode、ちょっと突っつかれてる気がするので Wireguard でトンネルにした。うーむ。</description>
-      <pubDate>Thu, 26 Nov 2026 03:44:28 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tonemarujp/status/2125797811786826165</guid>
-    </item>
-    <item>
-      <title>まーたドメイン移管失敗してる。お名前.comさん機能多すぎてどれを解除してどの状態で申請したらいいのかわからん。 クソめんどくさい。ロリポップをうまく使いこなすしかないか。 勢いで買った中華 Wireguard ルーターが届いたらロリポップもう一回トライしてみよう</title>
-      <link>https://x.com/yonogi_g5/status/2125594504896127321</link>
-      <description>与野木真人@曲作る人: まーたドメイン移管失敗してる。お名前.comさん機能多すぎてどれを解除してどの状態で申請したらいいのかわからん。 クソめんどくさい。ロリポップをうまく使いこなすしかないか。 勢いで買った中華 Wireguard ルーターが届いたらロリポップもう一回トライしてみよう</description>
-      <pubDate>Wed, 25 Nov 2026 14:16:36 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yonogi_g5/status/2125594504896127321</guid>
     </item>
   </channel>
 </rss>
