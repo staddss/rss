@@ -5,6 +5,55 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>【速報】Tailscale v1.106.3公開＆DAZN海外視聴対策を更新！ ・TailscaleがML-KEM-768耐量子暗号に対応 ・ WireGuard v2検討開始とPSK推奨 ・DAZN規制時はブラウザ＋別番号接続が有効 おうちサーバー最新ガイド▼ https://t.co/tKarf68FCC #VPNハック #Tailscale https://t.co/Vdoe4k7PUp</title>
+      <link>https://x.com/VPNHACK_JPN/status/2128781600402100428</link>
+      <description>空野シオン｜VPNハック: 【速報】Tailscale v1.106.3公開＆DAZN海外視聴対策を更新！ ・TailscaleがML-KEM-768耐量子暗号に対応 ・ WireGuard v2検討開始とPSK推奨 ・DAZN規制時はブラウザ＋別番号接続が有効 おうちサーバー最新ガイド▼ https://t.co/tKarf68FCC #VPNハック #Tailscale https://t.co/Vdoe4k7PUp</description>
+      <pubDate>Fri, 04 Dec 2026 09:20:59 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/VPNHACK_JPN/status/2128781600402100428</guid>
+    </item>
+    <item>
+      <title>自宅PCとVPSを WireGuard で接続して、VPS上でファイアウォールでパケット転送する設定にすると、外部と自宅PCを WireGuard で繋げる E2EEだからVPSが侵害されても復号されない</title>
+      <link>https://x.com/F5N9QoEcGi77942/status/2128765230813696398</link>
+      <description>ぱ: 自宅PCとVPSを WireGuard で接続して、VPS上でファイアウォールでパケット転送する設定にすると、外部と自宅PCを WireGuard で繋げる E2EEだからVPSが侵害されても復号されない</description>
+      <pubDate>Fri, 04 Dec 2026 08:15:56 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/F5N9QoEcGi77942/status/2128765230813696398</guid>
+    </item>
+    <item>
+      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 🅱 はてなブックマーク テクノロジー新着 より https://t.co/e9Q3j0ddYS</title>
+      <link>https://x.com/mohritaroh/status/2128757009960825033</link>
+      <description>技術ブログのモーリタロー: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 🅱 はてなブックマーク テクノロジー新着 より https://t.co/e9Q3j0ddYS</description>
+      <pubDate>Fri, 04 Dec 2026 07:43:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mohritaroh/status/2128757009960825033</guid>
+    </item>
+    <item>
+      <title>Tailscale 1.106にポスト量子の鍵交換が入った WireGuard のハンドシェイクにML-KEM-768を組み込む 両端がv1.106以降なら自動で切り替わる 録りためた通信を後で解かせないための対策 認証部分は従来のまま 設定は不要でアップデートだけで有効になる 世代交代の第一歩が鍵交換から始まった</title>
+      <link>https://x.com/_TK_YM_/status/2128705859832197465</link>
+      <description>TKYM: Tailscale 1.106にポスト量子の鍵交換が入った WireGuard のハンドシェイクにML-KEM-768を組み込む 両端がv1.106以降なら自動で切り替わる 録りためた通信を後で解かせないための対策 認証部分は従来のまま 設定は不要でアップデートだけで有効になる 世代交代の第一歩が鍵交換から始まった</description>
+      <pubDate>Fri, 04 Dec 2026 04:20:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_TK_YM_/status/2128705859832197465</guid>
+    </item>
+    <item>
+      <title>@YuzoKano おっしゃる通り旧来のRSAや標準ECDHだけを使うVPN通信は傍受・事後解読の典型的な弱点ですが、最新の WireGuard や主要VPNプロバイダも耐量子鍵交換への切り替えを進めており、企業インフラ側でも対応が急ピッチで進んでいます</title>
+      <link>https://x.com/PastelFinch/status/2128699839617888725</link>
+      <description>果穂: @YuzoKano おっしゃる通り旧来のRSAや標準ECDHだけを使うVPN通信は傍受・事後解読の典型的な弱点ですが、最新の WireGuard や主要VPNプロバイダも耐量子鍵交換への切り替えを進めており、企業インフラ側でも対応が急ピッチで進んでいます</description>
+      <pubDate>Fri, 04 Dec 2026 03:56:05 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/PastelFinch/status/2128699839617888725</guid>
+    </item>
+    <item>
+      <title>WireGuard なんてx25519一本槍なこと自体がWGたらしめてたので、別のに移行したらWGではなくなってしまうぞ</title>
+      <link>https://x.com/hdais/status/2128699334896320910</link>
+      <description>（🍥）: WireGuard なんてx25519一本槍なこと自体がWGたらしめてたので、別のに移行したらWGではなくなってしまうぞ</description>
+      <pubDate>Fri, 04 Dec 2026 03:54:05 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hdais/status/2128699334896320910</guid>
+    </item>
+    <item>
+      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/QQLgpgUEZi</title>
+      <link>https://x.com/hujk/status/2128698397855252706</link>
+      <description>hujk: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/QQLgpgUEZi</description>
+      <pubDate>Fri, 04 Dec 2026 03:50:22 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hujk/status/2128698397855252706</guid>
+    </item>
+    <item>
       <title>#メモ WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/KA6hDLXfWf</title>
       <link>https://x.com/atakig/status/2128680335093456898</link>
       <description>たきぐち in the Cloud💙💛: #メモ WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/KA6hDLXfWf</description>
@@ -108,6 +157,13 @@
       <description>Cyberdark Impact: Gigazine WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/gj9au4AyCI #Gigazine #テクノロジー #IT</description>
       <pubDate>Thu, 03 Dec 2026 22:10:52 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kenebeii/status/2128612960881066183</guid>
+    </item>
+    <item>
+      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/59FUmkXpyo</title>
+      <link>https://x.com/gigazine/status/2128610322533519834</link>
+      <description>GIGAZINE(ギガジン): WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/59FUmkXpyo</description>
+      <pubDate>Thu, 03 Dec 2026 22:00:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gigazine/status/2128610322533519834</guid>
     </item>
     <item>
       <title>更新されたよ、見に来てね!→ 【読み取りが約9300倍速】中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 26/12/04(金) https://t.co/30hfTPXwkq # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/Y6M7nUaXDI</title>
@@ -220,62 +276,6 @@
       <description>ユウイチロウ: WireGuard の作者はオフラインでの共通鍵交換、難しければPQCって手順を進めている様子 https://t.co/xQNYPCQIIS</description>
       <pubDate>Thu, 03 Dec 2026 02:22:41 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/yuichiro_dev/status/2128313944960118880</guid>
-    </item>
-    <item>
-      <title>【リモートアクセスVPNツール 人気3選（全5件比較）】 ✅ Darerimo VPN：社内ネットワークにそのまま置くだけでリモートアク ✅ Interlink Group VPN：国内ISPインターリンクが提供するグループ専用V ✅ Tailscale： WireGuard ベースのメッシュVPN。デバイ #VPN #セキュリティ #リモートアクセスVPN</title>
-      <link>https://x.com/vpnnavi/status/2128231453251056105</link>
-      <description>VPNナビ: 【リモートアクセスVPNツール 人気3選（全5件比較）】 ✅ Darerimo VPN：社内ネットワークにそのまま置くだけでリモートアク ✅ Interlink Group VPN：国内ISPインターリンクが提供するグループ専用V ✅ Tailscale： WireGuard ベースのメッシュVPN。デバイ #VPN #セキュリティ #リモートアクセスVPN</description>
-      <pubDate>Wed, 02 Dec 2026 20:54:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/vpnnavi/status/2128231453251056105</guid>
-    </item>
-    <item>
-      <title>セキュリティインシデントが多すぎて、職場やら自宅やらのPCのメンテが大変。面倒くさいからtailscale以外で外部から接続できないようにした。 WireGuard に脆弱性があったらもう知らん。</title>
-      <link>https://x.com/_salt_and_light/status/2128101950432661795</link>
-      <description>SL: セキュリティインシデントが多すぎて、職場やら自宅やらのPCのメンテが大変。面倒くさいからtailscale以外で外部から接続できないようにした。 WireGuard に脆弱性があったらもう知らん。</description>
-      <pubDate>Wed, 02 Dec 2026 12:20:17 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/_salt_and_light/status/2128101950432661795</guid>
-    </item>
-    <item>
-      <title>M5Stack の CardputerZero に、フリーWi-Fi用の中継のアプリ「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/Z3sqJy1P2b</title>
-      <link>https://x.com/tetsuharufjk/status/2128054109802815488</link>
-      <description>ふじきてつはる: M5Stack の CardputerZero に、フリーWi-Fi用の中継のアプリ「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/Z3sqJy1P2b</description>
-      <pubDate>Wed, 02 Dec 2026 09:10:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tetsuharufjk/status/2128054109802815488</guid>
-    </item>
-    <item>
-      <title>M5Stack の CardputerZero に、フリーWi-Fi用の中継のアプリ「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/8tVCQLTJQi</title>
-      <link>https://x.com/tetsuharufjk/status/2128053956995854713</link>
-      <description>ふじきてつはる: M5Stack の CardputerZero に、フリーWi-Fi用の中継のアプリ「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/8tVCQLTJQi</description>
-      <pubDate>Wed, 02 Dec 2026 09:09:35 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tetsuharufjk/status/2128053956995854713</guid>
-    </item>
-    <item>
-      <title>M5Stack の CardputerZero に、フリーWi-Fi用の中継の機械「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/nxc4yBjUr3</title>
-      <link>https://x.com/tetsuharufjk/status/2128053832781529093</link>
-      <description>ふじきてつはる: M5Stack の CardputerZero に、フリーWi-Fi用の中継の機械「RoamSwitch Pocket」を実装してみました。CardputerZero の中身は Raspberry Pi の Compute Module 0 で、Linux が動きます。内蔵の1つの無線で、フリーWi-Fiへの接続とスマートフォン向けのWi-Fiを同時に動かし、その間を自分の WireGuard https://t.co/nxc4yBjUr3</description>
-      <pubDate>Wed, 02 Dec 2026 09:09:05 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tetsuharufjk/status/2128053832781529093</guid>
-    </item>
-    <item>
-      <title>@Kdroidwin1 ありがとうございます 適当にOpenWrt+ Wireguard でもつけます ありがとうございましたm(_ _)m</title>
-      <link>https://x.com/L_port1194/status/2127997548778668414</link>
-      <description>一樹（openVpn）: @Kdroidwin1 ありがとうございます 適当にOpenWrt+ Wireguard でもつけます ありがとうございましたm(_ _)m</description>
-      <pubDate>Wed, 02 Dec 2026 05:25:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/L_port1194/status/2127997548778668414</guid>
-    </item>
-    <item>
-      <title>Tailscaleがtailcatをオープンソース化したという話 netcatのような使い心地でTailscaleのデータ面を走るツール 両端は WireGuard でエンドツーエンド暗号化 DERP中継で握手してから穴あけで直結へ上げる仕組み GitHubで1.1万超えのスターが付いている https://t.co/N1sRzimyjp</title>
-      <link>https://x.com/_TK_YM_/status/2127917630766153774</link>
-      <description>TKYM: Tailscaleがtailcatをオープンソース化したという話 netcatのような使い心地でTailscaleのデータ面を走るツール 両端は WireGuard でエンドツーエンド暗号化 DERP中継で握手してから穴あけで直結へ上げる仕組み GitHubで1.1万超えのスターが付いている https://t.co/N1sRzimyjp</description>
-      <pubDate>Wed, 02 Dec 2026 00:07:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/_TK_YM_/status/2127917630766153774</guid>
-    </item>
-    <item>
-      <title>OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/tW0YKYmfNN #アドカレ #JPOUG Day 2</title>
-      <link>https://x.com/discus_hamburg/status/2127891191169798537</link>
-      <description>Hiroshi Sekiguchi 🍥 / 藁にもすがる思いですがられた、藁です: OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/tW0YKYmfNN #アドカレ #JPOUG Day 2</description>
-      <pubDate>Tue, 01 Dec 2026 22:22:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/discus_hamburg/status/2127891191169798537</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Ryzen%20AI%20Max%22</link>
     <description>Latest search results for '"Ryzen AI Max"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Qwen4-35B-A3Bを、 Ryzen AI Max + 395とRTX 3090の2台で実機測定してみた ・量子化はQ4_K_Mが最速で、 Ryzen AI Max + 395で51.37 t/s ・RTX 3090はQ4_K_Mで125.89 t/s、MTP有効で151.43 t/s（+25.3%） ・MTPの効果はコンテキスト131,072では+7.5%まで縮小 https://t.co/R0YR1XeY1q</title>
+      <link>https://x.com/kapizoo777/status/2128770960937627823</link>
+      <description>かぴぞー: Qwen4-35B-A3Bを、 Ryzen AI Max + 395とRTX 3090の2台で実機測定してみた ・量子化はQ4_K_Mが最速で、 Ryzen AI Max + 395で51.37 t/s ・RTX 3090はQ4_K_Mで125.89 t/s、MTP有効で151.43 t/s（+25.3%） ・MTPの効果はコンテキスト131,072では+7.5%まで縮小 https://t.co/R0YR1XeY1q</description>
+      <pubDate>Fri, 04 Dec 2026 08:38:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kapizoo777/status/2128770960937627823</guid>
+    </item>
+    <item>
       <title>Qwen4-35B-A3Bが公式発表通り、3.8 FNや2.8 27Bに近い精度が出せるなら、VRAM帯域が狭い Ryzen AI MAX やRTX Spark系にはすごく使いやすいモデルになりますね。アクティブパラメーターが小さいので、例によって多重制約のような推論の深さが必要なタスクには弱いと思いますけどね。</title>
       <link>https://x.com/geekoyaji/status/2128691041914307006</link>
       <description>Geekなオヤジ｜自宅AIで実測中: Qwen4-35B-A3Bが公式発表通り、3.8 FNや2.8 27Bに近い精度が出せるなら、VRAM帯域が狭い Ryzen AI MAX やRTX Spark系にはすごく使いやすいモデルになりますね。アクティブパラメーターが小さいので、例によって多重制約のような推論の深さが必要なタスクには弱いと思いますけどね。</description>
@@ -269,13 +276,6 @@
       <description>abone: GEEKOM A9 Megaがクーポンで10%オフ｜ Ryzen AI Max + 388と64GBメモリでローカルLLMも快適なミニPC https://t.co/k3DECpRLRi</description>
       <pubDate>Thu, 26 Nov 2026 03:07:30 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/abone4949/status/2125788510225617057</guid>
-    </item>
-    <item>
-      <title>GEEKOM A9 Megaがクーポンで10%オフ｜ Ryzen AI Max + 388と64GBメモリでローカルLLMも快適なミニPC ✅ 64GBユニファイドメモリ搭載 ✅ 35BのLLMが約54tokens/s ✅ USB4×2と4画面出力に対応 https://t.co/PVdR2mD1KB</title>
-      <link>https://x.com/AndroPlus_org/status/2125775616364704019</link>
-      <description>AndroPlus: GEEKOM A9 Megaがクーポンで10%オフ｜ Ryzen AI Max + 388と64GBメモリでローカルLLMも快適なミニPC ✅ 64GBユニファイドメモリ搭載 ✅ 35BのLLMが約54tokens/s ✅ USB4×2と4画面出力に対応 https://t.co/PVdR2mD1KB</description>
-      <pubDate>Thu, 26 Nov 2026 02:16:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/AndroPlus_org/status/2125775616364704019</guid>
     </item>
   </channel>
 </rss>
