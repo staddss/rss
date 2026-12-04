@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Google AI proと契約して5TBのGoogleDriveを手に入れたので、DropBox2TBを解約しようと思うのですが、容量が1.5TBあって引っ越しも辛かったんですが、Antigravityが rclone を使えばクラウド間でコピーできるよって教えてくれて、3日かけて勝手に移動してるみたいです。非常に愉快です。</title>
+      <link>https://x.com/onihachi/status/2128306530907013202</link>
+      <description>Michiyoshi Shirota: Google AI proと契約して5TBのGoogleDriveを手に入れたので、DropBox2TBを解約しようと思うのですが、容量が1.5TBあって引っ越しも辛かったんですが、Antigravityが rclone を使えばクラウド間でコピーできるよって教えてくれて、3日かけて勝手に移動してるみたいです。非常に愉快です。</description>
+      <pubDate>Thu, 03 Dec 2026 01:53:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/onihachi/status/2128306530907013202</guid>
+    </item>
+    <item>
       <title>pixivのデータを rclone で暗号化してgdriveに保管 それを復号して閲覧できるviewerを自作したので無敵 AIとプログラムちょっとわかる俺に感謝</title>
       <link>https://x.com/nasubi_hakidame/status/2128126296333136324</link>
       <description>なすび@嘔吐垢: pixivのデータを rclone で暗号化してgdriveに保管 それを復号して閲覧できるviewerを自作したので無敵 AIとプログラムちょっとわかる俺に感謝</description>
@@ -264,18 +271,11 @@
       <guid isPermaLink="true">https://x.com/velveina/status/2117837780529397880</guid>
     </item>
     <item>
-      <title>これ根本原因は rclone のバグで、Googleの名前出してるからGeminiがめっちゃ風評被害受けてるけど、AIもGoogleもあまり関係無いという… https://t.co/mHwWlWfNGN</title>
-      <link>https://x.com/hornet_klaus/status/2117809156522717287</link>
-      <description>ほーねっと🐝Ixion: これ根本原因は rclone のバグで、Googleの名前出してるからGeminiがめっちゃ風評被害受けてるけど、AIもGoogleもあまり関係無いという… https://t.co/mHwWlWfNGN</description>
-      <pubDate>Wed, 04 Nov 2026 02:40:24 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hornet_klaus/status/2117809156522717287</guid>
-    </item>
-    <item>
-      <title>https://t.co/7WEJEBzWi1 rclone 、クライアントのサーバーで運用してるけど、シェルスクリプトで5世代バックアップを動かしてるだけだから Trush とかは使ってないなぁ。でもそんなバグがあるのかぁ…怖いな</title>
-      <link>https://x.com/clearbookJP/status/2117804285417435554</link>
-      <description>みゅ。: https://t.co/7WEJEBzWi1 rclone 、クライアントのサーバーで運用してるけど、シェルスクリプトで5世代バックアップを動かしてるだけだから Trush とかは使ってないなぁ。でもそんなバグがあるのかぁ…怖いな</description>
-      <pubDate>Wed, 04 Nov 2026 02:21:03 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/clearbookJP/status/2117804285417435554</guid>
+      <title>反応見る限りあまり理解してない人が多そう。 rclone という外部ツールでGoogle Driveを操作させてたら rclone のバグを踏んで全データを削除しちゃったということでしょう。 https://t.co/iUIbi2CZ11 非公式ツールなのでGoogle側の対応は期待できないしバックアップとかの問題でもない。 https://t.co/dQRV80usx0</title>
+      <link>https://x.com/daizu_007/status/2117763614685991264</link>
+      <description>Daizu: 反応見る限りあまり理解してない人が多そう。 rclone という外部ツールでGoogle Driveを操作させてたら rclone のバグを踏んで全データを削除しちゃったということでしょう。 https://t.co/iUIbi2CZ11 非公式ツールなのでGoogle側の対応は期待できないしバックアップとかの問題でもない。 https://t.co/dQRV80usx0</description>
+      <pubDate>Tue, 03 Nov 2026 23:39:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/daizu_007/status/2117763614685991264</guid>
     </item>
   </channel>
 </rss>

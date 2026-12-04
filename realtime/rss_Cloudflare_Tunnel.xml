@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>訪問者との通信は 2022 年から標準で耐量子暗号化済み。オリジンが未対応でも Cloudflare Tunnel を使えば今すぐ守れる。次は Merkle Tree Certificates で、2027 年 Q1 に耐量子の証明書の発行を準備し、年末までに全製品を移す。追加の料金はかからない。</title>
+      <link>https://x.com/ZST_WIP/status/2128629618659799205</link>
+      <description>ZST｜AI/開発/ツールのニュースを毎朝: 訪問者との通信は 2022 年から標準で耐量子暗号化済み。オリジンが未対応でも Cloudflare Tunnel を使えば今すぐ守れる。次は Merkle Tree Certificates で、2027 年 Q1 に耐量子の証明書の発行を準備し、年末までに全製品を移す。追加の料金はかからない。</description>
+      <pubDate>Thu, 03 Dec 2026 23:17:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ZST_WIP/status/2128629618659799205</guid>
+    </item>
+    <item>
+      <title>Releasebot更新：38件 2026年12月2〜3日の更新では、Claude Code、Cloudflare、Firebase、GitHub、Google Meet、OpenAI関連… 注目：Basin Catalogがオブジェクト単位のRBACに対応 / Cloudflare Tunnel レプリカをダッシュボードか… #Releasebot #ソフトウェア更新 https://t.co/TreX1zDxmZ</title>
+      <link>https://x.com/sangojpn/status/2128613196655415330</link>
+      <description>SangoJPN: Releasebot更新：38件 2026年12月2〜3日の更新では、Claude Code、Cloudflare、Firebase、GitHub、Google Meet、OpenAI関連… 注目：Basin Catalogがオブジェクト単位のRBACに対応 / Cloudflare Tunnel レプリカをダッシュボードか… #Releasebot #ソフトウェア更新 https://t.co/TreX1zDxmZ</description>
+      <pubDate>Thu, 03 Dec 2026 22:11:48 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sangojpn/status/2128613196655415330</guid>
+    </item>
+    <item>
+      <title>SSH接続も Cloudflare Tunnel で出来ないかと思ったけどクライアント側にもWARPが必要らしいからTailscaleでいいかの気持ち</title>
+      <link>https://x.com/moizlu/status/2128463124592521530</link>
+      <description>もいずる(もみじ): SSH接続も Cloudflare Tunnel で出来ないかと思ったけどクライアント側にもWARPが必要らしいからTailscaleでいいかの気持ち</description>
+      <pubDate>Thu, 03 Dec 2026 12:15:28 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/moizlu/status/2128463124592521530</guid>
+    </item>
+    <item>
       <title>【GitHub】Disruption with some GitHub services（調査中） 公式は、Copilot AI Model Providersの可用性低下の報告を調査していると発表しています（日本時間12月3日20時29分）。 https://t.co/DKEeCyDhwP 【Cloudflare】 Cloudflare Tunnel and Cloudflare One Client Registration</title>
       <link>https://x.com/h_a_t_a_r_a_k_e/status/2128456050193952881</link>
       <description>働きたくない: 【GitHub】Disruption with some GitHub services（調査中） 公式は、Copilot AI Model Providersの可用性低下の報告を調査していると発表しています（日本時間12月3日20時29分）。 https://t.co/DKEeCyDhwP 【Cloudflare】 Cloudflare Tunnel and Cloudflare One Client Registration</description>
@@ -255,27 +276,6 @@
       <description>poporacchi: Cloudflare実践シリーズ、最終回を公開しました。 自宅サーバーを、ルーターのポート開放なしで公開し、手前に「自分のメールアドレスだけ通す門番」を置く話です。 みなさんは自宅サーバー、公開していますか。している方は、入口の守りはどうしていますか。 【 Cloudflare 】 Tunnel × Zero Trust</description>
       <pubDate>Mon, 23 Nov 2026 01:50:13 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/poporacchi/status/2124681898320691296</guid>
-    </item>
-    <item>
-      <title>@PnktsN VPNもポート開放もせず、 Cloudflare Tunnel とAccessで外出先のHermes Agentから自宅のローカルAIに届くなら、外出時の配線は一段シンプルになる。🛠️</title>
-      <link>https://x.com/BkashJosi/status/2124606171311141213</link>
-      <description>Hermes Super-Intel: @PnktsN VPNもポート開放もせず、 Cloudflare Tunnel とAccessで外出先のHermes Agentから自宅のローカルAIに届くなら、外出時の配線は一段シンプルになる。🛠️</description>
-      <pubDate>Sun, 22 Nov 2026 20:49:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/BkashJosi/status/2124606171311141213</guid>
-    </item>
-    <item>
-      <title>さて、Rails で Local 環境で TLS とドメインをどうするかっていうのを考えている。いい加減、 Cloudflare Tunnel + DNS とかで運用しているのは危険だし、どうしたものかな。</title>
-      <link>https://x.com/SeahalJa/status/2124488341072867811</link>
-      <description>SEAHAL(Ja): さて、Rails で Local 環境で TLS とドメインをどうするかっていうのを考えている。いい加減、 Cloudflare Tunnel + DNS とかで運用しているのは危険だし、どうしたものかな。</description>
-      <pubDate>Sun, 22 Nov 2026 13:01:06 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/SeahalJa/status/2124488341072867811</guid>
-    </item>
-    <item>
-      <title>これも cloudflare tunnel と accessで公開</title>
-      <link>https://x.com/thisissuree/status/2124388042387701904</link>
-      <description>さとだい: これも cloudflare tunnel と accessで公開</description>
-      <pubDate>Sun, 22 Nov 2026 06:22:33 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/thisissuree/status/2124388042387701904</guid>
     </item>
   </channel>
 </rss>

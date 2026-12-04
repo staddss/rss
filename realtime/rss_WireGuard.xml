@@ -5,6 +5,118 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>#メモ WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/KA6hDLXfWf</title>
+      <link>https://x.com/atakig/status/2128680335093456898</link>
+      <description>たきぐち in the Cloud💙💛: #メモ WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/KA6hDLXfWf</description>
+      <pubDate>Fri, 04 Dec 2026 02:38:35 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/atakig/status/2128680335093456898</guid>
+    </item>
+    <item>
+      <title>@gigaonion 僕は設定面倒くさがってTailScale派...w LANでも常に張りっぱなし。 Tail知る前は僕も WireGuard だったよ。</title>
+      <link>https://x.com/markun_Dh/status/2128664270900785189</link>
+      <description>眞莉萌: @gigaonion 僕は設定面倒くさがってTailScale派...w LANでも常に張りっぱなし。 Tail知る前は僕も WireGuard だったよ。</description>
+      <pubDate>Fri, 04 Dec 2026 01:34:45 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/markun_Dh/status/2128664270900785189</guid>
+    </item>
+    <item>
+      <title>@markun_Dh これ出来るならLANだけ常時VPNとかも十分実用圏内だね、 Wireguard 、もともとオーバーヘッド少ないし</title>
+      <link>https://x.com/gigaonion/status/2128663460448022777</link>
+      <description>ぎがおにおん@インフラごっこ: @markun_Dh これ出来るならLANだけ常時VPNとかも十分実用圏内だね、 Wireguard 、もともとオーバーヘッド少ないし</description>
+      <pubDate>Fri, 04 Dec 2026 01:31:32 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gigaonion/status/2128663460448022777</guid>
+    </item>
+    <item>
+      <title>これまじか Wireguard ってDNSを条件付きでフォワーディングできるんか、LANのドメインだけLAN経由とかが行けるやん！！ https://t.co/K3NrRAOpcy</title>
+      <link>https://x.com/gigaonion/status/2128662039166116095</link>
+      <description>ぎがおにおん@インフラごっこ: これまじか Wireguard ってDNSを条件付きでフォワーディングできるんか、LANのドメインだけLAN経由とかが行けるやん！！ https://t.co/K3NrRAOpcy</description>
+      <pubDate>Fri, 04 Dec 2026 01:25:53 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gigaonion/status/2128662039166116095</guid>
+    </item>
+    <item>
+      <title>更新されたよ、見に来てね!→ WireGuard が v2 の調査に着手し当座は事前共有鍵、Athena に DuckDB エンジンが Preview で登場、Mastodon 5.0 は Ruby 4.0 と Node 24 以上が必要に、x86 の syscall dispatch を固める6パッチ、Zig の浮動小数点の変換を書き直し（2026/12/04 Linux・OSSトレンド）</title>
+      <link>https://x.com/DensukeO/status/2128656794566508544</link>
+      <description>dopen🇺🇦: 更新されたよ、見に来てね!→ WireGuard が v2 の調査に着手し当座は事前共有鍵、Athena に DuckDB エンジンが Preview で登場、Mastodon 5.0 は Ruby 4.0 と Node 24 以上が必要に、x86 の syscall dispatch を固める6パッチ、Zig の浮動小数点の変換を書き直し（2026/12/04 Linux・OSSトレンド）</description>
+      <pubDate>Fri, 04 Dec 2026 01:05:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/DensukeO/status/2128656794566508544</guid>
+    </item>
+    <item>
+      <title>自分のサーバーの SSH が耐量子暗号になっているか、1行で確かめられる！ NSA の勧告が出た 12/2 前後から、身近なツールにも対応が来ている。Tailscaleは v1.106.3で WireGuard のハンドシェイクにML-KEM-768 を入れた。VercelのGuillermo</title>
+      <link>https://x.com/buddypia/status/2128654963354247312</link>
+      <description>Jun: 自分のサーバーの SSH が耐量子暗号になっているか、1行で確かめられる！ NSA の勧告が出た 12/2 前後から、身近なツールにも対応が来ている。Tailscaleは v1.106.3で WireGuard のハンドシェイクにML-KEM-768 を入れた。VercelのGuillermo</description>
+      <pubDate>Fri, 04 Dec 2026 00:57:46 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/buddypia/status/2128654963354247312</guid>
+    </item>
+    <item>
+      <title>WireGuard ってアルゴリズム決め打ちなのが IPsecのネゴや相性問題に悩まされないメリットだったけど、決め打ちだから暗号が危殆化するとプロトコル全体をアップデートしないといけないのしんどくない？</title>
+      <link>https://x.com/metalefty/status/2128651210534289913</link>
+      <description>めた110: WireGuard ってアルゴリズム決め打ちなのが IPsecのネゴや相性問題に悩まされないメリットだったけど、決め打ちだから暗号が危殆化するとプロトコル全体をアップデートしないといけないのしんどくない？</description>
+      <pubDate>Fri, 04 Dec 2026 00:42:51 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/metalefty/status/2128651210534289913</guid>
+    </item>
+    <item>
+      <title>WireGuard のハンドシェイクに、一時的な ML-KEM-768 の鍵合意を足したハイブリッド方式で、ブラウザが TLS で使う方式に近い。片方が古い版なら従来のハンドシェイクに戻り、その接続は守られない。暗号学者の Deirdre Connolly 氏が変更をレビューした。</title>
+      <link>https://x.com/ZST_WIP/status/2128636157198045623</link>
+      <description>ZST｜AI/開発/ツールのニュースを毎朝: WireGuard のハンドシェイクに、一時的な ML-KEM-768 の鍵合意を足したハイブリッド方式で、ブラウザが TLS で使う方式に近い。片方が古い版なら従来のハンドシェイクに戻り、その接続は守られない。暗号学者の Deirdre Connolly 氏が変更をレビューした。</description>
+      <pubDate>Thu, 03 Dec 2026 23:43:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ZST_WIP/status/2128636157198045623</guid>
+    </item>
+    <item>
+      <title>Tailscale 1.106 は、機器どうしの通信の鍵の交換に、量子計算機に耐える ML-KEM-768 を重ねた。今の通信を集めて後で解く攻撃に備え、 WireGuard と ML-KEM-768 のどちらかが破られなければ鍵は守られる。両端が 1.106 以上なら自動で使われる。 https://t.co/ck9jDjxIiq</title>
+      <link>https://x.com/ZST_WIP/status/2128636155948142991</link>
+      <description>ZST｜AI/開発/ツールのニュースを毎朝: Tailscale 1.106 は、機器どうしの通信の鍵の交換に、量子計算機に耐える ML-KEM-768 を重ねた。今の通信を集めて後で解く攻撃に備え、 WireGuard と ML-KEM-768 のどちらかが破られなければ鍵は守られる。両端が 1.106 以上なら自動で使われる。 https://t.co/ck9jDjxIiq</description>
+      <pubDate>Thu, 03 Dec 2026 23:43:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ZST_WIP/status/2128636155948142991</guid>
+    </item>
+    <item>
+      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/FtFfQe7Xhi #kzm</title>
+      <link>https://x.com/kzbrain/status/2128631879608021002</link>
+      <description>Kazuhide Senda (^-^ゞ: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/FtFfQe7Xhi #kzm</description>
+      <pubDate>Thu, 03 Dec 2026 23:26:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kzbrain/status/2128631879608021002</guid>
+    </item>
+    <item>
+      <title>今日のAIニュース — 2026-12-04 WireGuard v2の開発検討やTetherの軽量マルチモーダル、Mistralの車両衝突予測AI、Molmo 3の3D空間理解、NVIDIAのRNA基盤モデルなど、最先端AIの進化が止まらない。 https://t.co/O997gLSUXP</title>
+      <link>https://x.com/broken55/status/2128622692068884771</link>
+      <description>カドゥー: 今日のAIニュース — 2026-12-04 WireGuard v2の開発検討やTetherの軽量マルチモーダル、Mistralの車両衝突予測AI、Molmo 3の3D空間理解、NVIDIAのRNA基盤モデルなど、最先端AIの進化が止まらない。 https://t.co/O997gLSUXP</description>
+      <pubDate>Thu, 03 Dec 2026 22:49:32 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/broken55/status/2128622692068884771</guid>
+    </item>
+    <item>
+      <title>中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 2026年12月04日(金) https://t.co/Pk3IICg0re @YouTubeより</title>
+      <link>https://x.com/96neko/status/2128622202358800614</link>
+      <description>クロネコ: 中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 2026年12月04日(金) https://t.co/Pk3IICg0re @YouTubeより</description>
+      <pubDate>Thu, 03 Dec 2026 22:47:35 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/96neko/status/2128622202358800614</guid>
+    </item>
+    <item>
+      <title>WireGuard の作者、耐量子暗号への移行を見据えてv2の検討を始めたんやな。拠点間VPNの更改で機器を選ぶときは、将来の暗号方式の更新も見越して「片側だけ先に更新しても、今の機器とつながりますか？」って聞いときたい。全拠点で同じ夜に作業が要るかどうか、そこが変わるし。 https://t.co/HsOgOc9Nar</title>
+      <link>https://x.com/kazurinho_cx30/status/2128617777141612898</link>
+      <description>かずりーにょ CX-8: WireGuard の作者、耐量子暗号への移行を見据えてv2の検討を始めたんやな。拠点間VPNの更改で機器を選ぶときは、将来の暗号方式の更新も見越して「片側だけ先に更新しても、今の機器とつながりますか？」って聞いときたい。全拠点で同じ夜に作業が要るかどうか、そこが変わるし。 https://t.co/HsOgOc9Nar</description>
+      <pubDate>Thu, 03 Dec 2026 22:30:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kazurinho_cx30/status/2128617777141612898</guid>
+    </item>
+    <item>
+      <title>AIの数学的進歩が暗号を脅かすとの報道を受けDonenfeldが方針表明。256ビット事前共有鍵が使え、無理ならトンネル内のPQ鍵交換結果をPSK枠に入れる。ECCを離れる WireGuard v2も検討開始 / Post Quantum WireGuard , WireGuard v2, ongoing AI discoveries, and so forth https://t.co/P3eVbn4fzl</title>
+      <link>https://x.com/__su888/status/2128614002234208500</link>
+      <description>su8 / denchu: AIの数学的進歩が暗号を脅かすとの報道を受けDonenfeldが方針表明。256ビット事前共有鍵が使え、無理ならトンネル内のPQ鍵交換結果をPSK枠に入れる。ECCを離れる WireGuard v2も検討開始 / Post Quantum WireGuard , WireGuard v2, ongoing AI discoveries, and so forth https://t.co/P3eVbn4fzl</description>
+      <pubDate>Thu, 03 Dec 2026 22:15:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/__su888/status/2128614002234208500</guid>
+    </item>
+    <item>
+      <title>Gigazine WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/gj9au4AyCI #Gigazine #テクノロジー #IT</title>
+      <link>https://x.com/kenebeii/status/2128612960881066183</link>
+      <description>Cyberdark Impact: Gigazine WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/gj9au4AyCI #Gigazine #テクノロジー #IT</description>
+      <pubDate>Thu, 03 Dec 2026 22:10:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kenebeii/status/2128612960881066183</guid>
+    </item>
+    <item>
+      <title>更新されたよ、見に来てね!→ 【読み取りが約9300倍速】中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 26/12/04(金) https://t.co/30hfTPXwkq # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/Y6M7nUaXDI</title>
+      <link>https://x.com/DensukeO/status/2128598923757686945</link>
+      <description>dopen🇺🇦: 更新されたよ、見に来てね!→ 【読み取りが約9300倍速】中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 26/12/04(金) https://t.co/30hfTPXwkq # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/Y6M7nUaXDI</description>
+      <pubDate>Thu, 03 Dec 2026 21:15:05 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/DensukeO/status/2128598923757686945</guid>
+    </item>
+    <item>
       <title>更新されたよ、見に来てね!→ 中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 2026年12月04日(金) https://t.co/mI1gBMHkvT # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/h9sWJVV6hN</title>
       <link>https://x.com/DensukeO/status/2128595147390890135</link>
       <description>dopen🇺🇦: 更新されたよ、見に来てね!→ 中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 2026年12月04日(金) https://t.co/mI1gBMHkvT # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/h9sWJVV6hN</description>
@@ -164,118 +276,6 @@
       <description>Hiroshi Sekiguchi 🍥 / 藁にもすがる思いですがられた、藁です: OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/tW0YKYmfNN #アドカレ #JPOUG Day 2</description>
       <pubDate>Tue, 01 Dec 2026 22:22:48 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/discus_hamburg/status/2127891191169798537</guid>
-    </item>
-    <item>
-      <title>躺在床上配置了四台ros的 wireguard fullmesh 和ospf真是以前不敢想的日子 https://t.co/pBnCJkH6CJ</title>
-      <link>https://x.com/Baibai_Lee_/status/2127839147314553070</link>
-      <description>我不是李白: 躺在床上配置了四台ros的 wireguard fullmesh 和ospf真是以前不敢想的日子 https://t.co/pBnCJkH6CJ</description>
-      <pubDate>Tue, 01 Dec 2026 18:56:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Baibai_Lee_/status/2127839147314553070</guid>
-    </item>
-    <item>
-      <title>ポート周りは固定IPでなんとかなると思ってたけど、フタ開けてみたらBE18000だとv6プラスの固定IPは対応してないらしい ほんとなら余計なアプリ入れなくていいIPsecにしたかったけど、ポート可変なOpenVPNか WireGuard にするのがよさそう 固定IPはどっかのタイミングで解約( ᐕ)</title>
-      <link>https://x.com/sergeant013/status/2127781562452475928</link>
-      <description>戦闘員壹號: ポート周りは固定IPでなんとかなると思ってたけど、フタ開けてみたらBE18000だとv6プラスの固定IPは対応してないらしい ほんとなら余計なアプリ入れなくていいIPsecにしたかったけど、ポート可変なOpenVPNか WireGuard にするのがよさそう 固定IPはどっかのタイミングで解約( ᐕ)</description>
-      <pubDate>Tue, 01 Dec 2026 15:07:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sergeant013/status/2127781562452475928</guid>
-    </item>
-    <item>
-      <title>#JPOUG Advent Calendar 2026 の2日目の記事です！ https://t.co/3ybDOZwd0d OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/Xc2Mz6ka3y</title>
-      <link>https://x.com/wrcsus4/status/2127781162471059535</link>
-      <description>渡部 亮太 📖Oracle黒本著者/♠Oracle ACE Pro: ITで「手に職」ならコーソル: #JPOUG Advent Calendar 2026 の2日目の記事です！ https://t.co/3ybDOZwd0d OCI Cloud Shell から WireGuard を使う - KNOPP’s blog https://t.co/Xc2Mz6ka3y</description>
-      <pubDate>Tue, 01 Dec 2026 15:05:36 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/wrcsus4/status/2127781162471059535</guid>
-    </item>
-    <item>
-      <title>@BTC_TIANMU wireguard 是傻瓜的啊</title>
-      <link>https://x.com/zzz112233xxx/status/2127744329850741063</link>
-      <description>自U自在: @BTC_TIANMU wireguard 是傻瓜的啊</description>
-      <pubDate>Tue, 01 Dec 2026 12:39:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/zzz112233xxx/status/2127744329850741063</guid>
-    </item>
-    <item>
-      <title>WireGuard からMASQUEに変えたら直った。 ちょくちょくTunnelプロトコルの不具合あるな。 以前にMASQUEだとアクセスできないサイトがあったから WireGuard に変更したのに。</title>
-      <link>https://x.com/Porshimo/status/2127603754073723256</link>
-      <description>ポルシモ: WireGuard からMASQUEに変えたら直った。 ちょくちょくTunnelプロトコルの不具合あるな。 以前にMASQUEだとアクセスできないサイトがあったから WireGuard に変更したのに。</description>
-      <pubDate>Tue, 01 Dec 2026 03:20:38 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Porshimo/status/2127603754073723256</guid>
-    </item>
-    <item>
-      <title>VPNで速度はどれくらい落ちる？ 環境次第ですが、目安として： ・近いサーバー＋空き時間帯：1〜2割減くらい ・遠いサーバーや混雑時：半分以下になることも 遅ければ「サーバーを変える」「プロトコルを WireGuard 等に変える」で改善することが多いです。実測は今後このアカウントで出していきます。</title>
-      <link>https://x.com/kaijyu896/status/2127372087534944581</link>
-      <description>カイジュウ896｜フリーWi-Fi安全対策とVPN比較: VPNで速度はどれくらい落ちる？ 環境次第ですが、目安として： ・近いサーバー＋空き時間帯：1〜2割減くらい ・遠いサーバーや混雑時：半分以下になることも 遅ければ「サーバーを変える」「プロトコルを WireGuard 等に変える」で改善することが多いです。実測は今後このアカウントで出していきます。</description>
-      <pubDate>Mon, 30 Nov 2026 12:00:04 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kaijyu896/status/2127372087534944581</guid>
-    </item>
-    <item>
-      <title>←なんか wireguard 使えんと思ったら、カーネルコンパイルの段階で自分で無効にしてたバカ</title>
-      <link>https://x.com/gigaonion/status/2127255875987587451</link>
-      <description>ぎがおにおん@インフラごっこ: ←なんか wireguard 使えんと思ったら、カーネルコンパイルの段階で自分で無効にしてたバカ</description>
-      <pubDate>Mon, 30 Nov 2026 04:18:17 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gigaonion/status/2127255875987587451</guid>
-    </item>
-    <item>
-      <title>@gogotea3 Tailscaleは知らないですが、 WireGuard の技術が使われてるということでVPNだと思ってます</title>
-      <link>https://x.com/Aomaru_S/status/2127007326053998629</link>
-      <description>Aomaru.S: @gogotea3 Tailscaleは知らないですが、 WireGuard の技術が使われてるということでVPNだと思ってます</description>
-      <pubDate>Sun, 29 Nov 2026 11:50:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Aomaru_S/status/2127007326053998629</guid>
-    </item>
-    <item>
-      <title>中華VPNルーター届いた。 WireGuard 喋れるやつ。 https://t.co/w7Xf1093zF</title>
-      <link>https://x.com/yonogi_g5/status/2126977568574406757</link>
-      <description>与野木真人@曲作る人: 中華VPNルーター届いた。 WireGuard 喋れるやつ。 https://t.co/w7Xf1093zF</description>
-      <pubDate>Sun, 29 Nov 2026 09:52:24 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yonogi_g5/status/2126977568574406757</guid>
-    </item>
-    <item>
-      <title>ほんとasusルータは手がかかる。 wireguard のVPNサーバ機能を使いたいんだけど、v6のファイアーウォールを有効にすると自虐的に遮断しちまう。 許可するには、sshで接続してip6tablesにちょいと追加しないとならんようだ。</title>
-      <link>https://x.com/s9ho/status/2126943445025734917</link>
-      <description>ついついシンじぃ～: ほんとasusルータは手がかかる。 wireguard のVPNサーバ機能を使いたいんだけど、v6のファイアーウォールを有効にすると自虐的に遮断しちまう。 許可するには、sshで接続してip6tablesにちょいと追加しないとならんようだ。</description>
-      <pubDate>Sun, 29 Nov 2026 07:36:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/s9ho/status/2126943445025734917</guid>
-    </item>
-    <item>
-      <title>FLAC や DSD の曲庫を、ずっと自分の Mac / Windows の中に置いたまま——クラウドには預けない。そんなプライベート音楽サーバーを開発中です。6 桁の PIN で PurePlayer とペアリング、 WireGuard の直接トンネルで外出先からも再生できる予定。グローバル IP</title>
-      <link>https://x.com/efficientlab1/status/2126844028482371810</link>
-      <description>efflab: FLAC や DSD の曲庫を、ずっと自分の Mac / Windows の中に置いたまま——クラウドには預けない。そんなプライベート音楽サーバーを開発中です。6 桁の PIN で PurePlayer とペアリング、 WireGuard の直接トンネルで外出先からも再生できる予定。グローバル IP</description>
-      <pubDate>Sun, 29 Nov 2026 01:01:45 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/efficientlab1/status/2126844028482371810</guid>
-    </item>
-    <item>
-      <title>Opencode iOSアプリ、良い感じだが、WebUIと同じく / ! @ のボタンが欲しい。このボタンめっちゃ気に入ってる。 また、opencode pair --remoteは既に Wireguard で経路暗号化しているならなら普通に手動入力が良い。https://t.co/hxtUAZgxN5のトンネルを掘ってくれる機能。 https://t.co/rbLj3GLNWu</title>
-      <link>https://x.com/tonemarujp/status/2126719069810471267</link>
-      <description>スケトウダラ利根丸: Opencode iOSアプリ、良い感じだが、WebUIと同じく / ! @ のボタンが欲しい。このボタンめっちゃ気に入ってる。 また、opencode pair --remoteは既に Wireguard で経路暗号化しているならなら普通に手動入力が良い。https://t.co/hxtUAZgxN5のトンネルを掘ってくれる機能。 https://t.co/rbLj3GLNWu</description>
-      <pubDate>Sat, 28 Nov 2026 16:45:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tonemarujp/status/2126719069810471267</guid>
-    </item>
-    <item>
-      <title>家出る前に wireguard とDNSサーバの設定終わらせたのガチで気持ちいい</title>
-      <link>https://x.com/Super_Tikuwa_/status/2126717705650888732</link>
-      <description>ふくだ🤓: 家出る前に wireguard とDNSサーバの設定終わらせたのガチで気持ちいい</description>
-      <pubDate>Sat, 28 Nov 2026 16:39:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Super_Tikuwa_/status/2126717705650888732</guid>
-    </item>
-    <item>
-      <title>Wireguard が速度ビミョい ProtonFree他段階は無理か(ちゃんと垢分けてるけど) https://t.co/nggLKDfIpr</title>
-      <link>https://x.com/L_port53/status/2126666171022016882</link>
-      <description>一樹（DNS）🇳🇿🤯🍁／📸🗝️🚘: Wireguard が速度ビミョい ProtonFree他段階は無理か(ちゃんと垢分けてるけど) https://t.co/nggLKDfIpr</description>
-      <pubDate>Sat, 28 Nov 2026 13:15:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/L_port53/status/2126666171022016882</guid>
-    </item>
-    <item>
-      <title>Wireguard の接続情報が漏れて悪用された際に気がつけるようにDisocrdに接続の通知や、新規のIPアドレスから接続が来た場合に無効化を促すBot用意した https://t.co/C8kPzXTPzW</title>
-      <link>https://x.com/Tayutafu_VRC/status/2126642496654700746</link>
-      <description>Tayu: Wireguard の接続情報が漏れて悪用された際に気がつけるようにDisocrdに接続の通知や、新規のIPアドレスから接続が来た場合に無効化を促すBot用意した https://t.co/C8kPzXTPzW</description>
-      <pubDate>Sat, 28 Nov 2026 11:40:56 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Tayutafu_VRC/status/2126642496654700746</guid>
-    </item>
-    <item>
-      <title>Wireguard で自作VPN作ってるけどMAC1の計算あたりの理解にとても時間がかかった</title>
-      <link>https://x.com/UJGTNQEM/status/2126597558273470551</link>
-      <description>なつき@ITインフラ1年生: Wireguard で自作VPN作ってるけどMAC1の計算あたりの理解にとても時間がかかった</description>
-      <pubDate>Sat, 28 Nov 2026 08:42:22 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/UJGTNQEM/status/2126597558273470551</guid>
     </item>
   </channel>
 </rss>
