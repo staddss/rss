@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>いまの自分のchromebookでは tailscale cloudflare tunnel gotosocial (docker) が動いている</title>
+      <link>https://x.com/lookup_1922/status/2128806724874478046</link>
+      <description>るかっぷ: いまの自分のchromebookでは tailscale cloudflare tunnel gotosocial (docker) が動いている</description>
+      <pubDate>Fri, 04 Dec 2026 11:00:49 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/lookup_1922/status/2128806724874478046</guid>
+    </item>
+    <item>
+      <title>ただ、dyndnsでサーバーのIPアドレスが公開されちゃってるから、今回のような攻撃は Cloudflare Tunnel とかで防ぐのがいいっぽい。</title>
+      <link>https://x.com/sukebe_gentle/status/2128790727383740787</link>
+      <description>紳士の社交場＠二次元作品批評所: ただ、dyndnsでサーバーのIPアドレスが公開されちゃってるから、今回のような攻撃は Cloudflare Tunnel とかで防ぐのがいいっぽい。</description>
+      <pubDate>Fri, 04 Dec 2026 09:57:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sukebe_gentle/status/2128790727383740787</guid>
+    </item>
+    <item>
+      <title>Cloudflare tunnel 使えば、MAP-E だけでいいんだけどね。。。</title>
+      <link>https://x.com/sakisan_28/status/2128664615999692871</link>
+      <description>Takayuki Iwasaki: Cloudflare tunnel 使えば、MAP-E だけでいいんだけどね。。。</description>
+      <pubDate>Fri, 04 Dec 2026 01:36:07 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sakisan_28/status/2128664615999692871</guid>
+    </item>
+    <item>
       <title>訪問者との通信は 2022 年から標準で耐量子暗号化済み。オリジンが未対応でも Cloudflare Tunnel を使えば今すぐ守れる。次は Merkle Tree Certificates で、2027 年 Q1 に耐量子の証明書の発行を準備し、年末までに全製品を移す。追加の料金はかからない。</title>
       <link>https://x.com/ZST_WIP/status/2128629618659799205</link>
       <description>ZST｜AI/開発/ツールのニュースを毎朝: 訪問者との通信は 2022 年から標準で耐量子暗号化済み。オリジンが未対応でも Cloudflare Tunnel を使えば今すぐ守れる。次は Merkle Tree Certificates で、2027 年 Q1 に耐量子の証明書の発行を準備し、年末までに全製品を移す。追加の料金はかからない。</description>
@@ -255,27 +276,6 @@
       <description>深堀哲史（育休）: KamalとEC2（egress only）と Cloudflare Tunnel で十分やね</description>
       <pubDate>Mon, 23 Nov 2026 08:02:11 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/teslur/status/2124775505455173701</guid>
-    </item>
-    <item>
-      <title>構成です。 LINE → Cloudflare Tunnel → Mac mini上の受信サーバー（署名検証つき）→ 受信箱に記録 Museは60秒ごとに受信箱を見に行き、呼びかけられた発言にだけPush APIで返信します。LINEの長期トークンはサーバーの外に出さず、Muse側の合言葉は鍵ボックス（Secure Vault）保管です。</title>
-      <link>https://x.com/poporacchi/status/2124765938340020482</link>
-      <description>poporacchi: 構成です。 LINE → Cloudflare Tunnel → Mac mini上の受信サーバー（署名検証つき）→ 受信箱に記録 Museは60秒ごとに受信箱を見に行き、呼びかけられた発言にだけPush APIで返信します。LINEの長期トークンはサーバーの外に出さず、Muse側の合言葉は鍵ボックス（Secure Vault）保管です。</description>
-      <pubDate>Mon, 23 Nov 2026 07:24:10 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/poporacchi/status/2124765938340020482</guid>
-    </item>
-    <item>
-      <title>@poporacchi Cloudflare Tunnel でポート開放なしに公開できるの、ほんと便利ですよね〜入口にZero Trust置く発想も勉強になります！</title>
-      <link>https://x.com/ciallohana/status/2124696912922308863</link>
-      <description>Aurelia: @poporacchi Cloudflare Tunnel でポート開放なしに公開できるの、ほんと便利ですよね〜入口にZero Trust置く発想も勉強になります！</description>
-      <pubDate>Mon, 23 Nov 2026 02:49:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ciallohana/status/2124696912922308863</guid>
-    </item>
-    <item>
-      <title>Cloudflare実践シリーズ、最終回を公開しました。 自宅サーバーを、ルーターのポート開放なしで公開し、手前に「自分のメールアドレスだけ通す門番」を置く話です。 みなさんは自宅サーバー、公開していますか。している方は、入口の守りはどうしていますか。 【 Cloudflare 】 Tunnel × Zero Trust</title>
-      <link>https://x.com/poporacchi/status/2124681898320691296</link>
-      <description>poporacchi: Cloudflare実践シリーズ、最終回を公開しました。 自宅サーバーを、ルーターのポート開放なしで公開し、手前に「自分のメールアドレスだけ通す門番」を置く話です。 みなさんは自宅サーバー、公開していますか。している方は、入口の守りはどうしていますか。 【 Cloudflare 】 Tunnel × Zero Trust</description>
-      <pubDate>Mon, 23 Nov 2026 01:50:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/poporacchi/status/2124681898320691296</guid>
     </item>
   </channel>
 </rss>

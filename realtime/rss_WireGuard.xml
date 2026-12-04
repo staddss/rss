@@ -5,6 +5,55 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>VPNプロトコルの WireGuard がv2に向けた暗号設計の検討を開始した。AIによる数学研究の進展を踏まえた対応で、現行版でも256ビットの事前共有鍵（PSK）を活用した耐量子対策が可能 https://t.co/rBdvpneLg2 https://t.co/nV0mLQv2lN</title>
+      <link>https://x.com/joho_no_todai/status/2128955752979284182</link>
+      <description>情報の灯台: VPNプロトコルの WireGuard がv2に向けた暗号設計の検討を開始した。AIによる数学研究の進展を踏まえた対応で、現行版でも256ビットの事前共有鍵（PSK）を活用した耐量子対策が可能 https://t.co/rBdvpneLg2 https://t.co/nV0mLQv2lN</description>
+      <pubDate>Fri, 04 Dec 2026 20:53:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/joho_no_todai/status/2128955752979284182</guid>
+    </item>
+    <item>
+      <title>@Keelfar @realNyarime 但據說 WireGuard 在大陸很容易被屏蔽的、我上次由回大陸只要不用香港卡Tailscale 就已經不能用了 大陸的人通常在說用別的protocol隠閉性會比 WireGuard 好</title>
+      <link>https://x.com/leokochiya/status/2128939975752470728</link>
+      <description>鈴緒さん: @Keelfar @realNyarime 但據說 WireGuard 在大陸很容易被屏蔽的、我上次由回大陸只要不用香港卡Tailscale 就已經不能用了 大陸的人通常在說用別的protocol隠閉性會比 WireGuard 好</description>
+      <pubDate>Fri, 04 Dec 2026 19:50:18 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/leokochiya/status/2128939975752470728</guid>
+    </item>
+    <item>
+      <title>「今すぐ破られる」わけではないが、「今のまま使い続ける猶予はもう短い」 既存のWeb（TLS）、SSH、VPN（IPsec / WireGuard ）などが今日明日で一斉に破られるわけではない。RSAや楕円曲線暗号（ECDSA / ECDH / Curve25519）を前提とした現行インフラを「そのまま延命し続ける」のは難しい。</title>
+      <link>https://x.com/jQWM557756gptj/status/2128874829529116685</link>
+      <description>MOONligh10: 「今すぐ破られる」わけではないが、「今のまま使い続ける猶予はもう短い」 既存のWeb（TLS）、SSH、VPN（IPsec / WireGuard ）などが今日明日で一斉に破られるわけではない。RSAや楕円曲線暗号（ECDSA / ECDH / Curve25519）を前提とした現行インフラを「そのまま延命し続ける」のは難しい。</description>
+      <pubDate>Fri, 04 Dec 2026 15:31:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/jQWM557756gptj/status/2128874829529116685</guid>
+    </item>
+    <item>
+      <title>身近なところでは、個人開発PJでRadSec・プライベートCA・ Wireguard ・SSHを見直さないとだな。 Wireguard は事前共有鍵入れ込むとして、他は鍵更新して証明書チェーンも作り直しだ。</title>
+      <link>https://x.com/oyaguma3/status/2128843687530787179</link>
+      <description>おやぐまさん: 身近なところでは、個人開発PJでRadSec・プライベートCA・ Wireguard ・SSHを見直さないとだな。 Wireguard は事前共有鍵入れ込むとして、他は鍵更新して証明書チェーンも作り直しだ。</description>
+      <pubDate>Fri, 04 Dec 2026 13:27:41 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/oyaguma3/status/2128843687530787179</guid>
+    </item>
+    <item>
+      <title>OpenVPNから Wireguard へ移行したくてrouterポチった。6年間ありがとー。</title>
+      <link>https://x.com/JohnCage2005/status/2128832448284733569</link>
+      <description>ひでＣＨＡＮ@おやごたい🐱💚🐼🐸🧡🐈️‍⬛️🐹🍓❤️‍🩹🧸💎💙🐾🌾🌸: OpenVPNから Wireguard へ移行したくてrouterポチった。6年間ありがとー。</description>
+      <pubDate>Fri, 04 Dec 2026 12:43:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/JohnCage2005/status/2128832448284733569</guid>
+    </item>
+    <item>
+      <title>WireGuard v2か。耐量子暗号対応が計画されている。それまではPSKを有効にしろ、と。 https://t.co/k1H0TzzCgw</title>
+      <link>https://x.com/sina_ht/status/2128828710006726700</link>
+      <description>しーな: WireGuard v2か。耐量子暗号対応が計画されている。それまではPSKを有効にしろ、と。 https://t.co/k1H0TzzCgw</description>
+      <pubDate>Fri, 04 Dec 2026 12:28:10 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sina_ht/status/2128828710006726700</guid>
+    </item>
+    <item>
+      <title>VPNを使っている組織へ。 WireGuard v2は設計公表前。被害の多くは管理画面の穴。 外から開けないかを確認 https://t.co/qTOatLnXEb #VPN # WireGuard</title>
+      <link>https://x.com/PacketPilot_X/status/2128794007920955497</link>
+      <description>Packet Pilot Official: VPNを使っている組織へ。 WireGuard v2は設計公表前。被害の多くは管理画面の穴。 外から開けないかを確認 https://t.co/qTOatLnXEb #VPN # WireGuard</description>
+      <pubDate>Fri, 04 Dec 2026 10:10:17 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/PacketPilot_X/status/2128794007920955497</guid>
+    </item>
+    <item>
       <title>【速報】Tailscale v1.106.3公開＆DAZN海外視聴対策を更新！ ・TailscaleがML-KEM-768耐量子暗号に対応 ・ WireGuard v2検討開始とPSK推奨 ・DAZN規制時はブラウザ＋別番号接続が有効 おうちサーバー最新ガイド▼ https://t.co/tKarf68FCC #VPNハック #Tailscale https://t.co/Vdoe4k7PUp</title>
       <link>https://x.com/VPNHACK_JPN/status/2128781600402100428</link>
       <description>空野シオン｜VPNハック: 【速報】Tailscale v1.106.3公開＆DAZN海外視聴対策を更新！ ・TailscaleがML-KEM-768耐量子暗号に対応 ・ WireGuard v2検討開始とPSK推奨 ・DAZN規制時はブラウザ＋別番号接続が有効 おうちサーバー最新ガイド▼ https://t.co/tKarf68FCC #VPNハック #Tailscale https://t.co/Vdoe4k7PUp</description>
@@ -227,55 +276,6 @@
       <description>methylone: とりあえずは PSK を挿せば、まず破られないからね・・・&gt; WireGuard 問題は Tailscale https://t.co/3Yg5UbHtwe</description>
       <pubDate>Thu, 03 Dec 2026 09:09:36 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/methylone/status/2128416351710773469</guid>
-    </item>
-    <item>
-      <title>ネット経由 wireguard でタブレットにFHDを読めないような小さい画面を表示して、そのスマホをUSBで接続して大きな画面でみるという無駄な作業をしている。 HyperOSだめなのかな、裏のVPNを殺しているようだ。 https://t.co/17WxG8tEBq</title>
-      <link>https://x.com/gratice_jp/status/2128403987074551838</link>
-      <description>格瑞斯科技 et al.: ネット経由 wireguard でタブレットにFHDを読めないような小さい画面を表示して、そのスマホをUSBで接続して大きな画面でみるという無駄な作業をしている。 HyperOSだめなのかな、裏のVPNを殺しているようだ。 https://t.co/17WxG8tEBq</description>
-      <pubDate>Thu, 03 Dec 2026 08:20:29 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gratice_jp/status/2128403987074551838</guid>
-    </item>
-    <item>
-      <title>Tailscale野郎たちに告ぐ。 NSAが耐量子暗号（PQC）への即時移行を勧告した2026年12月2日、同日にTailscale v1.106.3が正式リリースされた。 対応ノード間の WireGuard の鍵交換にML-KEM-768が導入され、「今盗んで、後から解読する（Harvest Now, Decrypt Later）」攻撃への耐性が向上。</title>
-      <link>https://x.com/techs44576/status/2128401883677290736</link>
-      <description>techs_targe: Tailscale野郎たちに告ぐ。 NSAが耐量子暗号（PQC）への即時移行を勧告した2026年12月2日、同日にTailscale v1.106.3が正式リリースされた。 対応ノード間の WireGuard の鍵交換にML-KEM-768が導入され、「今盗んで、後から解読する（Harvest Now, Decrypt Later）」攻撃への耐性が向上。</description>
-      <pubDate>Thu, 03 Dec 2026 08:12:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/techs44576/status/2128401883677290736</guid>
-    </item>
-    <item>
-      <title>ネット経由 wireguard でタブレットにFHDを読めないような小さい画面を表示して、そのスマホをUSBで接続して大きな画面でみるという無駄な作業をしている。 https://t.co/vJivowRdpS</title>
-      <link>https://x.com/gratice_jp/status/2128401699618595116</link>
-      <description>格瑞斯科技 et al.: ネット経由 wireguard でタブレットにFHDを読めないような小さい画面を表示して、そのスマホをUSBで接続して大きな画面でみるという無駄な作業をしている。 https://t.co/vJivowRdpS</description>
-      <pubDate>Thu, 03 Dec 2026 08:11:23 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gratice_jp/status/2128401699618595116</guid>
-    </item>
-    <item>
-      <title>25519 死んじゃうと WireGuard も PSK 刺さないといけなくなる すると Tailscale はだいぶ使いにくくなるしこのままではいられないだろう</title>
-      <link>https://x.com/methylone/status/2128383577478086895</link>
-      <description>methylone: 25519 死んじゃうと WireGuard も PSK 刺さないといけなくなる すると Tailscale はだいぶ使いにくくなるしこのままではいられないだろう</description>
-      <pubDate>Thu, 03 Dec 2026 06:59:22 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/methylone/status/2128383577478086895</guid>
-    </item>
-    <item>
-      <title>VPNアプリの設定にある「プロトコル」、選べることがあります。 ・ WireGuard ：新しい方式で、速さと省エネが売り ・OpenVPN：実績の長い方式で、対応の広さが売り 迷ったら、まずは WireGuard 。つながりにくい場面だけOpenVPNに切り替える、が実用ラインです。</title>
-      <link>https://x.com/kaijyu896/status/2128327113271099653</link>
-      <description>カイジュウ896｜フリーWi-Fi安全対策とVPN比較: VPNアプリの設定にある「プロトコル」、選べることがあります。 ・ WireGuard ：新しい方式で、速さと省エネが売り ・OpenVPN：実績の長い方式で、対応の広さが売り 迷ったら、まずは WireGuard 。つながりにくい場面だけOpenVPNに切り替える、が実用ラインです。</description>
-      <pubDate>Thu, 03 Dec 2026 03:15:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kaijyu896/status/2128327113271099653</guid>
-    </item>
-    <item>
-      <title>WireGuard 作者のJason Donenfeld氏が12月3日6:05（JST）、メーリングリストで「 WireGuard</title>
-      <link>https://x.com/superdoccimo/status/2128320020790874436</link>
-      <description>美濃加茂まむ: WireGuard 作者のJason Donenfeld氏が12月3日6:05（JST）、メーリングリストで「 WireGuard</description>
-      <pubDate>Thu, 03 Dec 2026 02:46:49 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/superdoccimo/status/2128320020790874436</guid>
-    </item>
-    <item>
-      <title>WireGuard の作者はオフラインでの共通鍵交換、難しければPQCって手順を進めている様子 https://t.co/xQNYPCQIIS</title>
-      <link>https://x.com/yuichiro_dev/status/2128313944960118880</link>
-      <description>ユウイチロウ: WireGuard の作者はオフラインでの共通鍵交換、難しければPQCって手順を進めている様子 https://t.co/xQNYPCQIIS</description>
-      <pubDate>Thu, 03 Dec 2026 02:22:41 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yuichiro_dev/status/2128313944960118880</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Ryzen%20AI%20Max%22</link>
     <description>Latest search results for '"Ryzen AI Max"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Qwen4-35B-A3B（12/4 公開）を Strix Halo（ Ryzen AI Max + 395 / Radeon 8060S / 128GB）で動かした。 ・llama.cpp master（qwen4 対応 #33626）＋Vulkan、Q8_0（49GB）、MTP 先読みあり、ctx 128K ・n-gram 埋め込み表（IQ4_NL・11.5GB）は mmap でディスクから遅延読み込み。プロセスの RAM</title>
+      <link>https://x.com/fujioka0729/status/2128849208698700008</link>
+      <description>藤岡拓己@経営者プログラマ: Qwen4-35B-A3B（12/4 公開）を Strix Halo（ Ryzen AI Max + 395 / Radeon 8060S / 128GB）で動かした。 ・llama.cpp master（qwen4 対応 #33626）＋Vulkan、Q8_0（49GB）、MTP 先読みあり、ctx 128K ・n-gram 埋め込み表（IQ4_NL・11.5GB）は mmap でディスクから遅延読み込み。プロセスの RAM</description>
+      <pubDate>Fri, 04 Dec 2026 13:49:38 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/fujioka0729/status/2128849208698700008</guid>
+    </item>
+    <item>
       <title>Qwen4-35B-A3Bを、 Ryzen AI Max + 395とRTX 3090の2台で実機測定してみた ・量子化はQ4_K_Mが最速で、 Ryzen AI Max + 395で51.37 t/s ・RTX 3090はQ4_K_Mで125.89 t/s、MTP有効で151.43 t/s（+25.3%） ・MTPの効果はコンテキスト131,072では+7.5%まで縮小 https://t.co/R0YR1XeY1q</title>
       <link>https://x.com/kapizoo777/status/2128770960937627823</link>
       <description>かぴぞー: Qwen4-35B-A3Bを、 Ryzen AI Max + 395とRTX 3090の2台で実機測定してみた ・量子化はQ4_K_Mが最速で、 Ryzen AI Max + 395で51.37 t/s ・RTX 3090はQ4_K_Mで125.89 t/s、MTP有効で151.43 t/s（+25.3%） ・MTPの効果はコンテキスト131,072では+7.5%まで縮小 https://t.co/R0YR1XeY1q</description>
@@ -38,6 +45,13 @@
       <description>火龍: Minisforum、小型AIワークステーション「MS-S1 MAX-P495」を発表—— Ryzen AI Max + PRO 495と192GBメモリ搭載で約117万円 | 気になる、記になる… https://t.co/02x79NuSRl</description>
       <pubDate>Thu, 03 Dec 2026 16:01:39 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/karyu2026/status/2128520045408223248</guid>
+    </item>
+    <item>
+      <title>#aimeetup Ryzen AI Max + 395の発熱に対して、EVO-X2の冷却がやや弱いらしく、ベンチマークをゴリゴリ回すとCPU温度が98度まで上がるらしい。設定でMax 90度に下げたら安定してベンチマーク完走できるようになった、とのこと。 大事な知見共有ありがとうございました！！ @gosrum</title>
+      <link>https://x.com/hawkymisc/status/2128460937204277523</link>
+      <description>ほーきー(Hawkie): #aimeetup Ryzen AI Max + 395の発熱に対して、EVO-X2の冷却がやや弱いらしく、ベンチマークをゴリゴリ回すとCPU温度が98度まで上がるらしい。設定でMax 90度に下げたら安定してベンチマーク完走できるようになった、とのこと。 大事な知見共有ありがとうございました！！ @gosrum</description>
+      <pubDate>Thu, 03 Dec 2026 12:06:46 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hawkymisc/status/2128460937204277523</guid>
     </item>
     <item>
       <title>【16%OFFで556,943円】🛍️ ブラックフライデーセール 🛍️GMKtec 次世代AIミニPC EVO-X2 Ryzen AI Max + 395搭載 Radeon 8060S 16C/32T 128GB+1TB ＜Amazon＞ #広告 【商品概要】【世界初、最大126TOPSのAI超演算性能 – Ryzen AI Max + 395 搭... https://t.co/zzYAaMoKvB</title>
@@ -262,20 +276,6 @@
       <description>TORA｜今日のAIニュース3選: ローカルLLMの「思考オフ」、実は仕事で使い分けると速いの知ってた？ Ryzen AI Max + 395のPCでQwen3.6 35B-A3B（Zennのみーさんの実測） ・挨拶や短い返事: 19.2秒が2.4秒に ・定型の計算や論理: オフでも全問正解 ・文字の入れ替え: オフは5回とも誤答。ここはオンで 注意点と使い所をリプで👇 https://t.co/GmqdWLHy3w</description>
       <pubDate>Thu, 26 Nov 2026 09:00:16 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/TORA276990/status/2125877284792127510</guid>
-    </item>
-    <item>
-      <title>8型・120Hzは同じでも、選び方は真逆です。 OneXFly APEXは Ryzen AI Max + 395、着脱式85Whバッテリー、外付け水冷対応。机上で重い処理を伸ばしたい人向けです。携帯性優先ならAPEX Air。画面だけで決めず、重量・メモリ・水冷の別売条件まで確認を。 #UMPC #ONEXPLAYER https://t.co/tIlOWTZc5u</title>
-      <link>https://x.com/00Nekonet/status/2125869076518248459</link>
-      <description>ひまねこ｜AIクソゲー制作: 8型・120Hzは同じでも、選び方は真逆です。 OneXFly APEXは Ryzen AI Max + 395、着脱式85Whバッテリー、外付け水冷対応。机上で重い処理を伸ばしたい人向けです。携帯性優先ならAPEX Air。画面だけで決めず、重量・メモリ・水冷の別売条件まで確認を。 #UMPC #ONEXPLAYER https://t.co/tIlOWTZc5u</description>
-      <pubDate>Thu, 26 Nov 2026 08:27:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/00Nekonet/status/2125869076518248459</guid>
-    </item>
-    <item>
-      <title>GEEKOM A9 Megaがクーポンで10%オフ｜ Ryzen AI Max + 388と64GBメモリでローカルLLMも快適なミニPC https://t.co/k3DECpRLRi</title>
-      <link>https://x.com/abone4949/status/2125788510225617057</link>
-      <description>abone: GEEKOM A9 Megaがクーポンで10%オフ｜ Ryzen AI Max + 388と64GBメモリでローカルLLMも快適なミニPC https://t.co/k3DECpRLRi</description>
-      <pubDate>Thu, 26 Nov 2026 03:07:30 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/abone4949/status/2125788510225617057</guid>
     </item>
   </channel>
 </rss>
