@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/fujioka0729/status/2128849208698700008</guid>
     </item>
     <item>
+      <title>というわけでQwen 3.8-Flash-Next (Looped safetensors対応版)をGufoでそこそこ快適に動かせるforkを出しました EVO-X2( Ryzen AI Max + 395)で動かしているけど、pp/tgが結構落ちるものの推論がバカ短くなるのでトータルでは快適 https://t.co/dmXAbdE1Gs https://t.co/2a64WstoS0 https://t.co/SabVskdfV1</title>
+      <link>https://x.com/et0nia/status/2128791417774571826</link>
+      <description>犀弩: というわけでQwen 3.8-Flash-Next (Looped safetensors対応版)をGufoでそこそこ快適に動かせるforkを出しました EVO-X2( Ryzen AI Max + 395)で動かしているけど、pp/tgが結構落ちるものの推論がバカ短くなるのでトータルでは快適 https://t.co/dmXAbdE1Gs https://t.co/2a64WstoS0 https://t.co/SabVskdfV1</description>
+      <pubDate>Fri, 04 Dec 2026 09:59:59 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/et0nia/status/2128791417774571826</guid>
+    </item>
+    <item>
       <title>Qwen4-35B-A3Bを、 Ryzen AI Max + 395とRTX 3090の2台で実機測定してみた ・量子化はQ4_K_Mが最速で、 Ryzen AI Max + 395で51.37 t/s ・RTX 3090はQ4_K_Mで125.89 t/s、MTP有効で151.43 t/s（+25.3%） ・MTPの効果はコンテキスト131,072では+7.5%まで縮小 https://t.co/R0YR1XeY1q</title>
       <link>https://x.com/kapizoo777/status/2128770960937627823</link>
       <description>かぴぞー: Qwen4-35B-A3Bを、 Ryzen AI Max + 395とRTX 3090の2台で実機測定してみた ・量子化はQ4_K_Mが最速で、 Ryzen AI Max + 395で51.37 t/s ・RTX 3090はQ4_K_Mで125.89 t/s、MTP有効で151.43 t/s（+25.3%） ・MTPの効果はコンテキスト131,072では+7.5%まで縮小 https://t.co/R0YR1XeY1q</description>
@@ -269,13 +276,6 @@
       <description>PC・デジモノ通知📢: GMKtec 次世代AIミニPC EVO-X2 Ryzen AI Max + 395搭載 Radeon 8060S 16C/32T 128GB+1TB 【Amazonアウトレット入荷✨】 541199 https://t.co/xmH5yEy1Zd 生成AI・ローカルLLM処理 画像認識など、プロフェッショナル用途に #PR グラボ 自作PC他、メモリ マザボ SSD 等のパソコンパーツ周辺情報📝</description>
       <pubDate>Thu, 26 Nov 2026 22:30:04 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/grab_stock/status/2126081079375520024</guid>
-    </item>
-    <item>
-      <title>ローカルLLMの「思考オフ」、実は仕事で使い分けると速いの知ってた？ Ryzen AI Max + 395のPCでQwen3.6 35B-A3B（Zennのみーさんの実測） ・挨拶や短い返事: 19.2秒が2.4秒に ・定型の計算や論理: オフでも全問正解 ・文字の入れ替え: オフは5回とも誤答。ここはオンで 注意点と使い所をリプで👇 https://t.co/GmqdWLHy3w</title>
-      <link>https://x.com/TORA276990/status/2125877284792127510</link>
-      <description>TORA｜今日のAIニュース3選: ローカルLLMの「思考オフ」、実は仕事で使い分けると速いの知ってた？ Ryzen AI Max + 395のPCでQwen3.6 35B-A3B（Zennのみーさんの実測） ・挨拶や短い返事: 19.2秒が2.4秒に ・定型の計算や論理: オフでも全問正解 ・文字の入れ替え: オフは5回とも誤答。ここはオンで 注意点と使い所をリプで👇 https://t.co/GmqdWLHy3w</description>
-      <pubDate>Thu, 26 Nov 2026 09:00:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/TORA276990/status/2125877284792127510</guid>
     </item>
   </channel>
 </rss>

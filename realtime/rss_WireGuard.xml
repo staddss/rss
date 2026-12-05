@@ -5,11 +5,32 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Post Quantum WireGuard やv2の議論が活発化。AI活用の進展に伴い、暗号通信の耐量子計算機（PQC）対応は企業のセキュリティ戦略の急務です。次世代インフラへの備えを確認しましょう。 #AI #生成AI #セキュリティ https://t.co/DlhrbUJm5w</title>
+      <link>https://x.com/s_ysaz/status/2129173117519978529</link>
+      <description>さとてつ: Post Quantum WireGuard やv2の議論が活発化。AI活用の進展に伴い、暗号通信の耐量子計算機（PQC）対応は企業のセキュリティ戦略の急務です。次世代インフラへの備えを確認しましょう。 #AI #生成AI #セキュリティ https://t.co/DlhrbUJm5w</description>
+      <pubDate>Sat, 05 Dec 2026 11:16:43 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/s_ysaz/status/2129173117519978529</guid>
+    </item>
+    <item>
+      <title>ずっと入れるのを先送りにしてたTailscaleを入れてみたけど便利すぎるな・・・ 大昔に構成したラズパイ Wireguard はめっちゃ苦労したけどこれ一瞬じゃん</title>
+      <link>https://x.com/GillieDhu/status/2129166262035165196</link>
+      <description>Gillie: ずっと入れるのを先送りにしてたTailscaleを入れてみたけど便利すぎるな・・・ 大昔に構成したラズパイ Wireguard はめっちゃ苦労したけどこれ一瞬じゃん</description>
+      <pubDate>Sat, 05 Dec 2026 10:49:29 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/GillieDhu/status/2129166262035165196</guid>
+    </item>
+    <item>
       <title>https://t.co/Ba8XVydPfq （🟥 AIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表。🚨 https://t.co/BIQZegjvwq</title>
       <link>https://x.com/SGreenea738S/status/2129134762950635655</link>
       <description>S.greenerys: https://t.co/Ba8XVydPfq （🟥 AIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表。🚨 https://t.co/BIQZegjvwq</description>
       <pubDate>Sat, 05 Dec 2026 08:44:19 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/SGreenea738S/status/2129134762950635655</guid>
+    </item>
+    <item>
+      <title>PQC対応、証明書だけの問題じゃなかったわ ・パケットデカすぎてMTUブラックホール頻発 ・UDPのVPNが厳しい 前者はMTUやMSSの設定回りでどうにかなりそうだが、後者は簡単には行かなそうだな。 WireGuard からMASQUEへ移行が増えそう https://t.co/bPBkileluh</title>
+      <link>https://x.com/Mr_tamura/status/2129109242795930036</link>
+      <description>まるまる: PQC対応、証明書だけの問題じゃなかったわ ・パケットデカすぎてMTUブラックホール頻発 ・UDPのVPNが厳しい 前者はMTUやMSSの設定回りでどうにかなりそうだが、後者は簡単には行かなそうだな。 WireGuard からMASQUEへ移行が増えそう https://t.co/bPBkileluh</description>
+      <pubDate>Sat, 05 Dec 2026 07:02:55 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Mr_tamura/status/2129109242795930036</guid>
     </item>
     <item>
       <title>wireguard への量子耐性を与えるtailscaleの更新、wgとしてはpre-shared key使えば良いがはず。ただ定期的なrekey処理もtailscale側で実装してるのかな</title>
@@ -255,27 +276,6 @@
       <description>su8 / denchu: AIの数学的進歩が暗号を脅かすとの報道を受けDonenfeldが方針表明。256ビット事前共有鍵が使え、無理ならトンネル内のPQ鍵交換結果をPSK枠に入れる。ECCを離れる WireGuard v2も検討開始 / Post Quantum WireGuard , WireGuard v2, ongoing AI discoveries, and so forth https://t.co/P3eVbn4fzl</description>
       <pubDate>Thu, 03 Dec 2026 22:15:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/__su888/status/2128614002234208500</guid>
-    </item>
-    <item>
-      <title>Gigazine WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/gj9au4AyCI #Gigazine #テクノロジー #IT</title>
-      <link>https://x.com/kenebeii/status/2128612960881066183</link>
-      <description>Cyberdark Impact: Gigazine WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/gj9au4AyCI #Gigazine #テクノロジー #IT</description>
-      <pubDate>Thu, 03 Dec 2026 22:10:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kenebeii/status/2128612960881066183</guid>
-    </item>
-    <item>
-      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/59FUmkXpyo</title>
-      <link>https://x.com/gigazine/status/2128610322533519834</link>
-      <description>GIGAZINE(ギガジン): WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/59FUmkXpyo</description>
-      <pubDate>Thu, 03 Dec 2026 22:00:23 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gigazine/status/2128610322533519834</guid>
-    </item>
-    <item>
-      <title>更新されたよ、見に来てね!→ 【読み取りが約9300倍速】中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 26/12/04(金) https://t.co/30hfTPXwkq # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/Y6M7nUaXDI</title>
-      <link>https://x.com/DensukeO/status/2128598923757686945</link>
-      <description>dopen🇺🇦: 更新されたよ、見に来てね!→ 【読み取りが約9300倍速】中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 26/12/04(金) https://t.co/30hfTPXwkq # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/Y6M7nUaXDI</description>
-      <pubDate>Thu, 03 Dec 2026 21:15:05 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/DensukeO/status/2128598923757686945</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>今日初めて Cloudflare Tunnel + Google認証を使ってみたけど、急いだら30分くらいで出来て体験もとてもよかった。 大体みんなGmailは持ってるし、使うときだけ立てる自宅サーバーの身内公開にちょうどいい。</title>
+      <link>https://x.com/mckosei/status/2129173437423796233</link>
+      <description>MC KOSEI: 今日初めて Cloudflare Tunnel + Google認証を使ってみたけど、急いだら30分くらいで出来て体験もとてもよかった。 大体みんなGmailは持ってるし、使うときだけ立てる自宅サーバーの身内公開にちょうどいい。</description>
+      <pubDate>Sat, 05 Dec 2026 11:18:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mckosei/status/2129173437423796233</guid>
+    </item>
+    <item>
       <title>Museから cloudflare tunnel して、自作のサーバでcomfy向けのキュー管理とかテンプレ管理とかタイル化するやつとか色々生やしたら便利すぎる。サーバに不満があったらissue立ててもらってサーバ側も勝手に実装してもらって出てきたPRを雰囲気でマージしてる。</title>
       <link>https://x.com/sters9/status/2128823145868169479</link>
       <description>ごみばこ: Museから cloudflare tunnel して、自作のサーバでcomfy向けのキュー管理とかテンプレ管理とかタイル化するやつとか色々生やしたら便利すぎる。サーバに不満があったらissue立ててもらってサーバ側も勝手に実装してもらって出てきたPRを雰囲気でマージしてる。</description>
@@ -269,13 +276,6 @@
       <description>Aurelia: @ynaoHYDE 3連休で再構築お疲れ様です〜！文字で指示するだけでサービスが立つの、ほんと強いですよね。外部公開は Cloudflare Tunnel のみっていう割り切りも好きです</description>
       <pubDate>Mon, 23 Nov 2026 10:37:43 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ciallohana/status/2124814646255472782</guid>
-    </item>
-    <item>
-      <title>3連休で自宅サーバーを再構築した！！ 運用は全部 Hermes Agent にお任せの形になったぞ〜 ほぼ何も触らずに、文字で指示するだけでサービスが立つのは強い…w DMZ・内部・LAN の分離も、CT ごとの FW も全部指示だけ。 外部公開は Cloudflare Tunnel のみ！ ちなみに OS のインストールから全部</title>
-      <link>https://x.com/ynaoHYDE/status/2124792762520461511</link>
-      <description>ynaoHYDE@香川: 3連休で自宅サーバーを再構築した！！ 運用は全部 Hermes Agent にお任せの形になったぞ〜 ほぼ何も触らずに、文字で指示するだけでサービスが立つのは強い…w DMZ・内部・LAN の分離も、CT ごとの FW も全部指示だけ。 外部公開は Cloudflare Tunnel のみ！ ちなみに OS のインストールから全部</description>
-      <pubDate>Mon, 23 Nov 2026 09:10:45 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ynaoHYDE/status/2124792762520461511</guid>
     </item>
   </channel>
 </rss>

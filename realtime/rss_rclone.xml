@@ -5,11 +5,11 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
-      <title>muse は先回りするな 便利 自宅NAS代わりの Raspberry Pi4 のメンテが終わって Dropbox へ rclone でディザスターバックアップも接地完了。 終わったらNASの整理しよう</title>
-      <link>https://x.com/Tackn/status/2129046603294269688</link>
-      <description>Tackn: muse は先回りするな 便利 自宅NAS代わりの Raspberry Pi4 のメンテが終わって Dropbox へ rclone でディザスターバックアップも接地完了。 終わったらNASの整理しよう</description>
-      <pubDate>Sat, 05 Dec 2026 02:54:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Tackn/status/2129046603294269688</guid>
+      <title>Gemini Neon君に「今の環境に適したバックアップ運用を検討して」とAntigravity経由で依頼したら バックエンドで暗号化済み Rclone を流用できそうな感じの手順と使用パッケージが提案されてきたので 検証してみようか🤔</title>
+      <link>https://x.com/plutoj1975/status/2128830238285262995</link>
+      <description>ぷーさん＿元エンジ: Gemini Neon君に「今の環境に適したバックアップ運用を検討して」とAntigravity経由で依頼したら バックエンドで暗号化済み Rclone を流用できそうな感じの手順と使用パッケージが提案されてきたので 検証してみようか🤔</description>
+      <pubDate>Fri, 04 Dec 2026 12:34:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/plutoj1975/status/2128830238285262995</guid>
     </item>
     <item>
       <title>Google AI proと契約して5TBのGoogleDriveを手に入れたので、DropBox2TBを解約しようと思うのですが、容量が1.5TBあって引っ越しも辛かったんですが、Antigravityが rclone を使えばクラウド間でコピーできるよって教えてくれて、3日かけて勝手に移動してるみたいです。非常に愉快です。</title>
@@ -241,20 +241,6 @@
       <description>うっしー@🐸📕🥫🐟🚴‍♂️: @lucianlamp 自分の用途的にどのCLIがいい？ってmuseに聞いたら ytstudio-cli rclone beets ffmpeg-normalize／kid3-cli をおすすめされたのでそれ入れました 人によってベストなCLIは違うのでmuseに聞いて入れるのが良さそう？🤔</description>
       <pubDate>Fri, 06 Nov 2026 13:45:40 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sigusrd/status/2118701352008523950</guid>
-    </item>
-    <item>
-      <title>@teaseedforce 適当なクラウドストレージ(GoogleDrive以外)を契約しておくのです... 一つのフォルダの下に全部の消えて欲しくないファイルやプロジェクトを突っ込んどくのです そしてチャッピーに 「 rclone を使って xx に有るフォルダをクラウドストレージにコピーするbatファイルを作って」 と</title>
-      <link>https://x.com/DoubleJ794/status/2118307657572651227</link>
-      <description>ルーミアチャンネル二代目: @teaseedforce 適当なクラウドストレージ(GoogleDrive以外)を契約しておくのです... 一つのフォルダの下に全部の消えて欲しくないファイルやプロジェクトを突っ込んどくのです そしてチャッピーに 「 rclone を使って xx に有るフォルダをクラウドストレージにコピーするbatファイルを作って」 と</description>
-      <pubDate>Thu, 05 Nov 2026 11:41:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/DoubleJ794/status/2118307657572651227</guid>
-    </item>
-    <item>
-      <title>@META_Zel Google Drive を除けば、容量さえ大きければ割となんでもありです 私は AmazonPhoto で画像データを、それ以外は rclone + InfiniCLOUD でバックアップを取ってます Amazon Photo はプライム会員は写真の容量無制限でアップロード出来ます InfiniCLOUD</title>
-      <link>https://x.com/DoubleJ794/status/2118303250856501346</link>
-      <description>ルーミアチャンネル二代目: @META_Zel Google Drive を除けば、容量さえ大きければ割となんでもありです 私は AmazonPhoto で画像データを、それ以外は rclone + InfiniCLOUD でバックアップを取ってます Amazon Photo はプライム会員は写真の容量無制限でアップロード出来ます InfiniCLOUD</description>
-      <pubDate>Thu, 05 Nov 2026 11:23:45 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/DoubleJ794/status/2118303250856501346</guid>
     </item>
   </channel>
 </rss>
