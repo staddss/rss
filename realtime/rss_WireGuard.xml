@@ -5,6 +5,41 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/Qt73VmfQ2d</title>
+      <link>https://x.com/naost3rn/status/2129036590144254139</link>
+      <description>nao: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/Qt73VmfQ2d</description>
+      <pubDate>Sat, 05 Dec 2026 02:14:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/naost3rn/status/2129036590144254139</guid>
+    </item>
+    <item>
+      <title>うーむ。 自宅PC前提で作った勝手アプリ、外と繋げられるようになってしまった。 ホールパンチングで、さくらレン鯖ライトをランデブーサーバーとして、 WireGuard 接続、NICではなくプロセスに紐付け ローカルでのみ鍵登録やクッキー発行可能 で、VPN。 仕様策定は私がしたけど、AIさんすげぇな。</title>
+      <link>https://x.com/hetsu256/status/2129007807320228228</link>
+      <description>へつ: うーむ。 自宅PC前提で作った勝手アプリ、外と繋げられるようになってしまった。 ホールパンチングで、さくらレン鯖ライトをランデブーサーバーとして、 WireGuard 接続、NICではなくプロセスに紐付け ローカルでのみ鍵登録やクッキー発行可能 で、VPN。 仕様策定は私がしたけど、AIさんすげぇな。</description>
+      <pubDate>Sat, 05 Dec 2026 00:19:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hetsu256/status/2129007807320228228</guid>
+    </item>
+    <item>
+      <title>VPNの通信が、今は読めなくても将来まとめて解読されるかもしれない。その備えがTailscaleに入りました。 ■ ポイント ・v1.106で WireGuard のハンドシェイクにポスト量子の鍵交換が追加 ・両端末がv1.106以降のとき、ハイブリッド方式のハンドシェイクが使われる https://t.co/EpeN9eQ1r7</title>
+      <link>https://x.com/hajimeseike/status/2128991546922115373</link>
+      <description>はじめ@チョコの散歩係＠情シス東京在住: VPNの通信が、今は読めなくても将来まとめて解読されるかもしれない。その備えがTailscaleに入りました。 ■ ポイント ・v1.106で WireGuard のハンドシェイクにポスト量子の鍵交換が追加 ・両端末がv1.106以降のとき、ハイブリッド方式のハンドシェイクが使われる https://t.co/EpeN9eQ1r7</description>
+      <pubDate>Fri, 04 Dec 2026 23:15:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hajimeseike/status/2128991546922115373</guid>
+    </item>
+    <item>
+      <title>@simbafs 1. 同樣走 Wireguard 的 Netbird : 是早已支援 2. 我在公司遠端回家中其中一台設備時，RDP 有時直接糊掉 https://t.co/T60zRsFnBd</title>
+      <link>https://x.com/neko_0xFF/status/2128989956463009983</link>
+      <description>Neko ◣ 0xFF: @simbafs 1. 同樣走 Wireguard 的 Netbird : 是早已支援 2. 我在公司遠端回家中其中一台設備時，RDP 有時直接糊掉 https://t.co/T60zRsFnBd</description>
+      <pubDate>Fri, 04 Dec 2026 23:08:54 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/neko_0xFF/status/2128989956463009983</guid>
+    </item>
+    <item>
+      <title>耐量子計算機暗号対応の WireGuard 、 WireGuard v2、AI分野で進む新たな発見など https://t.co/qlwb8sDid1 要約: WireGuard 開発者は、AIによる暗号解読技術の進歩を受け、耐量子暗号に対応する WireGuard</title>
+      <link>https://x.com/DerkiesAd001/status/2128980964982636584</link>
+      <description>HackerNews要約※非公式: 耐量子計算機暗号対応の WireGuard 、 WireGuard v2、AI分野で進む新たな発見など https://t.co/qlwb8sDid1 要約: WireGuard 開発者は、AIによる暗号解読技術の進歩を受け、耐量子暗号に対応する WireGuard</description>
+      <pubDate>Fri, 04 Dec 2026 22:33:11 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/DerkiesAd001/status/2128980964982636584</guid>
+    </item>
+    <item>
       <title>VPNプロトコルの WireGuard がv2に向けた暗号設計の検討を開始した。AIによる数学研究の進展を踏まえた対応で、現行版でも256ビットの事前共有鍵（PSK）を活用した耐量子対策が可能 https://t.co/rBdvpneLg2 https://t.co/nV0mLQv2lN</title>
       <link>https://x.com/joho_no_todai/status/2128955752979284182</link>
       <description>情報の灯台: VPNプロトコルの WireGuard がv2に向けた暗号設計の検討を開始した。AIによる数学研究の進展を踏まえた対応で、現行版でも256ビットの事前共有鍵（PSK）を活用した耐量子対策が可能 https://t.co/rBdvpneLg2 https://t.co/nV0mLQv2lN</description>
@@ -80,6 +115,13 @@
       <description>TKYM: Tailscale 1.106にポスト量子の鍵交換が入った WireGuard のハンドシェイクにML-KEM-768を組み込む 両端がv1.106以降なら自動で切り替わる 録りためた通信を後で解かせないための対策 認証部分は従来のまま 設定は不要でアップデートだけで有効になる 世代交代の第一歩が鍵交換から始まった</description>
       <pubDate>Fri, 04 Dec 2026 04:20:01 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/_TK_YM_/status/2128705859832197465</guid>
+    </item>
+    <item>
+      <title>WireGuard ベースのメッシュVPNアプリ「Tailscale」がiPhone Duoに対応。 https://t.co/icxDRKv8MM</title>
+      <link>https://x.com/applechinfo/status/2128700109118648597</link>
+      <description>Appleちゃんねる: WireGuard ベースのメッシュVPNアプリ「Tailscale」がiPhone Duoに対応。 https://t.co/icxDRKv8MM</description>
+      <pubDate>Fri, 04 Dec 2026 03:57:10 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/applechinfo/status/2128700109118648597</guid>
     </item>
     <item>
       <title>@YuzoKano おっしゃる通り旧来のRSAや標準ECDHだけを使うVPN通信は傍受・事後解読の典型的な弱点ですが、最新の WireGuard や主要VPNプロバイダも耐量子鍵交換への切り替えを進めており、企業インフラ側でも対応が急ピッチで進んでいます</title>
@@ -234,48 +276,6 @@
       <description>マツモ: WireGuard も対応しないとまずいかな 拡張機能で対応できるっぽいし、公式がv2を作るみたいな声明を出したらしい Post Quantum WireGuard , WireGuard v2, ongoing AI discoveries, and so forth https://t.co/BcNfdWlc9t</description>
       <pubDate>Thu, 03 Dec 2026 17:04:09 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/matumo0724/status/2128535774476038149</guid>
-    </item>
-    <item>
-      <title>WireGuard v2とな</title>
-      <link>https://x.com/uyamader/status/2128490526404128824</link>
-      <description>山D: WireGuard v2とな</description>
-      <pubDate>Thu, 03 Dec 2026 14:04:21 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/uyamader/status/2128490526404128824</guid>
-    </item>
-    <item>
-      <title>WinのTailscaleを Ver 1.106.3 にアップデートしたけど、iPhoneの方はまだきてない… WireGuard handshakes between supported peers include ML-KEM-768 (Noise IKhfs), protecting against store now, decrypt later post-quantum attacks. ML-KEM-768は、NIST（米国標準技術研究所）がFIPS https://t.co/tTrLPgASKP</title>
-      <link>https://x.com/mateba_jp/status/2128482993102791013</link>
-      <description>MATEBA: WinのTailscaleを Ver 1.106.3 にアップデートしたけど、iPhoneの方はまだきてない… WireGuard handshakes between supported peers include ML-KEM-768 (Noise IKhfs), protecting against store now, decrypt later post-quantum attacks. ML-KEM-768は、NIST（米国標準技術研究所）がFIPS https://t.co/tTrLPgASKP</description>
-      <pubDate>Thu, 03 Dec 2026 13:34:25 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/mateba_jp/status/2128482993102791013</guid>
-    </item>
-    <item>
-      <title>【AI進展で暗号の前提を再点検】 ・ WireGuard が影響を議論 ・256ビットPSKを案内 ・PQ鍵交換も選択肢 危険の断定ではなく、備えの議論です。 # WireGuard https://t.co/eBo2d5B0Xt</title>
-      <link>https://x.com/eng_digest_jp/status/2128466284568269219</link>
-      <description>ITフレブル【実務派エンジニア速報】: 【AI進展で暗号の前提を再点検】 ・ WireGuard が影響を議論 ・256ビットPSKを案内 ・PQ鍵交換も選択肢 危険の断定ではなく、備えの議論です。 # WireGuard https://t.co/eBo2d5B0Xt</description>
-      <pubDate>Thu, 03 Dec 2026 12:28:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/eng_digest_jp/status/2128466284568269219</guid>
-    </item>
-    <item>
-      <title>個人で10日間くらいの海外渡航で日本経由のVPN使いたいなら、さくらのVPS（お試し枠）で WireGuard 構築すればいい。注意点はあくまで個人。そして渡航先の規制。 https://t.co/BMGYIaidiY</title>
-      <link>https://x.com/pizza1slice8/status/2128452621262594387</link>
-      <description>Pizza🍕: 個人で10日間くらいの海外渡航で日本経由のVPN使いたいなら、さくらのVPS（お試し枠）で WireGuard 構築すればいい。注意点はあくまで個人。そして渡航先の規制。 https://t.co/BMGYIaidiY</description>
-      <pubDate>Thu, 03 Dec 2026 11:33:44 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/pizza1slice8/status/2128452621262594387</guid>
-    </item>
-    <item>
-      <title>@aoki_taquan おお、URLリンクありがとうございます。 WireGuard ベースだと思っていたら結構前にかわっていたのですねー。 VPNも使い方次第なので、脱VPNという謳い文句は何だかなという気持ちです。</title>
-      <link>https://x.com/yuuturn5/status/2128440031723524590</link>
-      <description>じふ: @aoki_taquan おお、URLリンクありがとうございます。 WireGuard ベースだと思っていたら結構前にかわっていたのですねー。 VPNも使い方次第なので、脱VPNという謳い文句は何だかなという気持ちです。</description>
-      <pubDate>Thu, 03 Dec 2026 10:43:42 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yuuturn5/status/2128440031723524590</guid>
-    </item>
-    <item>
-      <title>とりあえずは PSK を挿せば、まず破られないからね・・・&gt; WireGuard 問題は Tailscale https://t.co/3Yg5UbHtwe</title>
-      <link>https://x.com/methylone/status/2128416351710773469</link>
-      <description>methylone: とりあえずは PSK を挿せば、まず破られないからね・・・&gt; WireGuard 問題は Tailscale https://t.co/3Yg5UbHtwe</description>
-      <pubDate>Thu, 03 Dec 2026 09:09:36 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/methylone/status/2128416351710773469</guid>
     </item>
   </channel>
 </rss>
