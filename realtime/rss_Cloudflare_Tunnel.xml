@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Museから cloudflare tunnel して、自作のサーバでcomfy向けのキュー管理とかテンプレ管理とかタイル化するやつとか色々生やしたら便利すぎる。サーバに不満があったらissue立ててもらってサーバ側も勝手に実装してもらって出てきたPRを雰囲気でマージしてる。</title>
+      <link>https://x.com/sters9/status/2128823145868169479</link>
+      <description>ごみばこ: Museから cloudflare tunnel して、自作のサーバでcomfy向けのキュー管理とかテンプレ管理とかタイル化するやつとか色々生やしたら便利すぎる。サーバに不満があったらissue立ててもらってサーバ側も勝手に実装してもらって出てきたPRを雰囲気でマージしてる。</description>
+      <pubDate>Fri, 04 Dec 2026 12:06:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sters9/status/2128823145868169479</guid>
+    </item>
+    <item>
       <title>いまの自分のchromebookでは tailscale cloudflare tunnel gotosocial (docker) が動いている</title>
       <link>https://x.com/lookup_1922/status/2128806724874478046</link>
       <description>るかっぷ: いまの自分のchromebookでは tailscale cloudflare tunnel gotosocial (docker) が動いている</description>
@@ -269,13 +276,6 @@
       <description>ynaoHYDE@香川: 3連休で自宅サーバーを再構築した！！ 運用は全部 Hermes Agent にお任せの形になったぞ〜 ほぼ何も触らずに、文字で指示するだけでサービスが立つのは強い…w DMZ・内部・LAN の分離も、CT ごとの FW も全部指示だけ。 外部公開は Cloudflare Tunnel のみ！ ちなみに OS のインストールから全部</description>
       <pubDate>Mon, 23 Nov 2026 09:10:45 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ynaoHYDE/status/2124792762520461511</guid>
-    </item>
-    <item>
-      <title>KamalとEC2（egress only）と Cloudflare Tunnel で十分やね</title>
-      <link>https://x.com/teslur/status/2124775505455173701</link>
-      <description>深堀哲史（育休）: KamalとEC2（egress only）と Cloudflare Tunnel で十分やね</description>
-      <pubDate>Mon, 23 Nov 2026 08:02:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/teslur/status/2124775505455173701</guid>
     </item>
   </channel>
 </rss>

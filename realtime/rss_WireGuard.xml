@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>https://t.co/Ba8XVydPfq （🟥 AIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表。🚨 https://t.co/BIQZegjvwq</title>
+      <link>https://x.com/SGreenea738S/status/2129134762950635655</link>
+      <description>S.greenerys: https://t.co/Ba8XVydPfq （🟥 AIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表。🚨 https://t.co/BIQZegjvwq</description>
+      <pubDate>Sat, 05 Dec 2026 08:44:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/SGreenea738S/status/2129134762950635655</guid>
+    </item>
+    <item>
+      <title>wireguard への量子耐性を与えるtailscaleの更新、wgとしてはpre-shared key使えば良いがはず。ただ定期的なrekey処理もtailscale側で実装してるのかな</title>
+      <link>https://x.com/m_akihiro/status/2129048876762153381</link>
+      <description>まきひろ: wireguard への量子耐性を与えるtailscaleの更新、wgとしてはpre-shared key使えば良いがはず。ただ定期的なrekey処理もtailscale側で実装してるのかな</description>
+      <pubDate>Sat, 05 Dec 2026 03:03:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/m_akihiro/status/2129048876762153381</guid>
+    </item>
+    <item>
       <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/Qt73VmfQ2d</title>
       <link>https://x.com/naost3rn/status/2129036590144254139</link>
       <description>nao: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/Qt73VmfQ2d</description>
@@ -262,20 +276,6 @@
       <description>dopen🇺🇦: 更新されたよ、見に来てね!→ 【読み取りが約9300倍速】中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 26/12/04(金) https://t.co/30hfTPXwkq # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/Y6M7nUaXDI</description>
       <pubDate>Thu, 03 Dec 2026 21:15:05 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/DensukeO/status/2128598923757686945</guid>
-    </item>
-    <item>
-      <title>更新されたよ、見に来てね!→ 中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 2026年12月04日(金) https://t.co/mI1gBMHkvT # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/h9sWJVV6hN</title>
-      <link>https://x.com/DensukeO/status/2128595147390890135</link>
-      <description>dopen🇺🇦: 更新されたよ、見に来てね!→ 中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 2026年12月04日(金) https://t.co/mI1gBMHkvT # WireGuard #ポスト量子暗号 #DuckDB #Zig #Linuxカーネル https://t.co/h9sWJVV6hN</description>
-      <pubDate>Thu, 03 Dec 2026 21:00:05 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/DensukeO/status/2128595147390890135</guid>
-    </item>
-    <item>
-      <title>WireGuard も対応しないとまずいかな 拡張機能で対応できるっぽいし、公式がv2を作るみたいな声明を出したらしい Post Quantum WireGuard , WireGuard v2, ongoing AI discoveries, and so forth https://t.co/BcNfdWlc9t</title>
-      <link>https://x.com/matumo0724/status/2128535774476038149</link>
-      <description>マツモ: WireGuard も対応しないとまずいかな 拡張機能で対応できるっぽいし、公式がv2を作るみたいな声明を出したらしい Post Quantum WireGuard , WireGuard v2, ongoing AI discoveries, and so forth https://t.co/BcNfdWlc9t</description>
-      <pubDate>Thu, 03 Dec 2026 17:04:09 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/matumo0724/status/2128535774476038149</guid>
     </item>
   </channel>
 </rss>
