@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>GoでWebサーバーとテンプレートを書いて、ビルドしたバイナリをさくらのVPSに配置して、 Cloudflare Tunnel 経由でブラウザから表示できるところまでできた！！</title>
+      <link>https://x.com/shinji_logs/status/2129447794163458151</link>
+      <description>Shinji.: GoでWebサーバーとテンプレートを書いて、ビルドしたバイナリをさくらのVPSに配置して、 Cloudflare Tunnel 経由でブラウザから表示できるところまでできた！！</description>
+      <pubDate>Sun, 06 Dec 2026 05:28:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shinji_logs/status/2129447794163458151</guid>
+    </item>
+    <item>
       <title>今日初めて Cloudflare Tunnel + Google認証を使ってみたけど、急いだら30分くらいで出来て体験もとてもよかった。 大体みんなGmailは持ってるし、使うときだけ立てる自宅サーバーの身内公開にちょうどいい。</title>
       <link>https://x.com/mckosei/status/2129173437423796233</link>
       <description>MC KOSEI: 今日初めて Cloudflare Tunnel + Google認証を使ってみたけど、急いだら30分くらいで出来て体験もとてもよかった。 大体みんなGmailは持ってるし、使うときだけ立てる自宅サーバーの身内公開にちょうどいい。</description>
       <pubDate>Sat, 05 Dec 2026 11:18:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/mckosei/status/2129173437423796233</guid>
+    </item>
+    <item>
+      <title>@fedlic マジでcloudflareとAIの親和性高すぎて最高です。 Cloudflare tunnel で自宅のサーバーも繋げられるし、Workersも無課金でほとんどのこと出来るんで個人で何かやるならもうここしかないレベル</title>
+      <link>https://x.com/strangeweek/status/2129089039957623273</link>
+      <description>安室奈美夫: @fedlic マジでcloudflareとAIの親和性高すぎて最高です。 Cloudflare tunnel で自宅のサーバーも繋げられるし、Workersも無課金でほとんどのこと出来るんで個人で何かやるならもうここしかないレベル</description>
+      <pubDate>Sat, 05 Dec 2026 05:42:38 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/strangeweek/status/2129089039957623273</guid>
     </item>
     <item>
       <title>Museから cloudflare tunnel して、自作のサーバでcomfy向けのキュー管理とかテンプレ管理とかタイル化するやつとか色々生やしたら便利すぎる。サーバに不満があったらissue立ててもらってサーバ側も勝手に実装してもらって出てきたPRを雰囲気でマージしてる。</title>
@@ -262,20 +276,6 @@
       <description>まめ_りんご: @skn_ @Niratama 横入りすみません！ 前に Cloudflare tunnel でやろうとしたら、なぜかmuseがどれだけやっても繋げなかったようでして、、、 いまならできるかもしれません！</description>
       <pubDate>Mon, 23 Nov 2026 21:15:56 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/memuringo7544/status/2124975258264564038</guid>
-    </item>
-    <item>
-      <title>@skn_ ごまはうちなら Cloudflare tunnel でやればいいんじゃねって言ってた</title>
-      <link>https://x.com/Niratama/status/2124891692621042164</link>
-      <description>こばやし 'にらたま' けんいち: @skn_ ごまはうちなら Cloudflare tunnel でやればいいんじゃねって言ってた</description>
-      <pubDate>Mon, 23 Nov 2026 15:43:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Niratama/status/2124891692621042164</guid>
-    </item>
-    <item>
-      <title>@ynaoHYDE 3連休で再構築お疲れ様です〜！文字で指示するだけでサービスが立つの、ほんと強いですよね。外部公開は Cloudflare Tunnel のみっていう割り切りも好きです</title>
-      <link>https://x.com/ciallohana/status/2124814646255472782</link>
-      <description>Aurelia: @ynaoHYDE 3連休で再構築お疲れ様です〜！文字で指示するだけでサービスが立つの、ほんと強いですよね。外部公開は Cloudflare Tunnel のみっていう割り切りも好きです</description>
-      <pubDate>Mon, 23 Nov 2026 10:37:43 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ciallohana/status/2124814646255472782</guid>
     </item>
   </channel>
 </rss>

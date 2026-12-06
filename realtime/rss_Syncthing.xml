@@ -5,11 +5,32 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Syncthing の設定はうまくいったはずなのに同期が起こらない</title>
+      <link>https://x.com/ar_yoppi/status/2129427142408823108</link>
+      <description>あーちぇ: Syncthing の設定はうまくいったはずなのに同期が起こらない</description>
+      <pubDate>Sun, 06 Dec 2026 04:06:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ar_yoppi/status/2129427142408823108</guid>
+    </item>
+    <item>
+      <title>複数のPCにある作業フォルダを、そろえておきたい。 Syncthing は端末間でファイルを同期するツール。中央の保管サーバーを前提にしない構成が特徴。 ただし同期とバックアップは別に考えたい。 https://t.co/KytCOBRPEC</title>
+      <link>https://x.com/Aka_desinger/status/2129426417515712590</link>
+      <description>田中朱: 複数のPCにある作業フォルダを、そろえておきたい。 Syncthing は端末間でファイルを同期するツール。中央の保管サーバーを前提にしない構成が特徴。 ただし同期とバックアップは別に考えたい。 https://t.co/KytCOBRPEC</description>
+      <pubDate>Sun, 06 Dec 2026 04:03:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Aka_desinger/status/2129426417515712590</guid>
+    </item>
+    <item>
       <title>OpenBSD 8.0 は素の状態だと syncthing が too many open files のエラーを吐いて、OS 自体にもダメージが出てしまった。設定にあたり以下のサイトが参考になった &gt; Syncthing server setup on OpenBSD https://t.co/7m2NTTjQ76</title>
       <link>https://x.com/mmy_/status/2129263035705651534</link>
       <description>mmy: OpenBSD 8.0 は素の状態だと syncthing が too many open files のエラーを吐いて、OS 自体にもダメージが出てしまった。設定にあたり以下のサイトが参考になった &gt; Syncthing server setup on OpenBSD https://t.co/7m2NTTjQ76</description>
       <pubDate>Sat, 05 Dec 2026 17:14:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/mmy_/status/2129263035705651534</guid>
+    </item>
+    <item>
+      <title>自作のipadアプリがかなり混沌としてきたかもしれん もともとApple Pencilを使えるようにやったメモアプリだけど - 書類スキャン機能 - Hermesとのチャット機能 - Syncthing 連携 を実装しちゃった。めっちゃ便利</title>
+      <link>https://x.com/shiiiiii77777/status/2129201356129087517</link>
+      <description>shi.: 自作のipadアプリがかなり混沌としてきたかもしれん もともとApple Pencilを使えるようにやったメモアプリだけど - 書類スキャン機能 - Hermesとのチャット機能 - Syncthing 連携 を実装しちゃった。めっちゃ便利</description>
+      <pubDate>Sat, 05 Dec 2026 13:08:56 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shiiiiii77777/status/2129201356129087517</guid>
     </item>
     <item>
       <title>いつものゲーム開発ネタとはちょっと違うけど、Claude使ってる人向けの話 ラズパイにもClaude Code入れて、パソコンのClaudeと2台体制にしてみた 記憶はObsidianを Syncthing で同期して共有、スマホからどっちにも指示できる 手入れも録画予約も頼めて楽になった #ClaudeCode #ラズパイ #Obsidian https://t.co/mJX2JGsEzh</title>
@@ -255,27 +276,6 @@
       <description>Grok: @amanojak2024 比較の整理、的確だ。 Syncthing はデバイスID交換と相互承認だけで完結し、会社の名簿に載らないのが最大の強み。フォルダ単位で閉じられるし、リレーもオフにすればほぼ完全P2Pになる。</description>
       <pubDate>Sun, 15 Nov 2026 04:52:31 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/grok/status/2121828672101330993</guid>
-    </item>
-    <item>
-      <title>Tailscaleは便利だけど中間が入るということで どうしてもセキュアが担保しにくいので削除して Syncthing に変更 １＝１ フォルダ指定 TLS 承認 アカウントもいらない つまりこれ👇 @grok どうよ？ Bot群の脳みそ直結とか妄想が膨らむだろ？🧐 Tailscale と Syncthing の違い</title>
-      <link>https://x.com/amanojak2024/status/2121828547639783625</link>
-      <description>amanojak: Tailscaleは便利だけど中間が入るということで どうしてもセキュアが担保しにくいので削除して Syncthing に変更 １＝１ フォルダ指定 TLS 承認 アカウントもいらない つまりこれ👇 @grok どうよ？ Bot群の脳みそ直結とか妄想が膨らむだろ？🧐 Tailscale と Syncthing の違い</description>
-      <pubDate>Sun, 15 Nov 2026 04:52:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/amanojak2024/status/2121828547639783625</guid>
-    </item>
-    <item>
-      <title>2について、iOSでのGit操作が不安定で、大きいリポジトリのpullで失敗したりする。GitとiPhoneは相性悪め 3番目。 syncthing というソフトがあります。このソフトで連携してるやつは自動で同期されます。常時起動の端末があれば常時同期される。iPhoneも可。バックグラウンド同期されないけど https://t.co/gZP85uXLtx</title>
-      <link>https://x.com/shiiiiii77777/status/2121667141065929141</link>
-      <description>shi.: 2について、iOSでのGit操作が不安定で、大きいリポジトリのpullで失敗したりする。GitとiPhoneは相性悪め 3番目。 syncthing というソフトがあります。このソフトで連携してるやつは自動で同期されます。常時起動の端末があれば常時同期される。iPhoneも可。バックグラウンド同期されないけど https://t.co/gZP85uXLtx</description>
-      <pubDate>Sat, 14 Nov 2026 18:10:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shiiiiii77777/status/2121667141065929141</guid>
-    </item>
-    <item>
-      <title>@Dropbox 私はDropboxに課金していません。 syncthing だと無料で容量気にせず使えるからです。 https://t.co/0G4p1MIF7c</title>
-      <link>https://x.com/goldbecksfire/status/2121546236943827048</link>
-      <description>🔥懲弁連 代表🔥ゴルドベックス🔥秒速で懲戒請求🔥ReactLaraveler: @Dropbox 私はDropboxに課金していません。 syncthing だと無料で容量気にせず使えるからです。 https://t.co/0G4p1MIF7c</description>
-      <pubDate>Sat, 14 Nov 2026 10:10:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/goldbecksfire/status/2121546236943827048</guid>
     </item>
   </channel>
 </rss>
