@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>本当に WireGuard はすごいのか？eBPFで暴く最新VPNのパフォーマンスモニタリング https://t.co/3bee9FvbEw</title>
+      <link>https://x.com/Blossomrail/status/2129230317844348950</link>
+      <description>be3: 本当に WireGuard はすごいのか？eBPFで暴く最新VPNのパフォーマンスモニタリング https://t.co/3bee9FvbEw</description>
+      <pubDate>Sat, 05 Dec 2026 15:04:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Blossomrail/status/2129230317844348950</guid>
+    </item>
+    <item>
       <title>Post Quantum WireGuard やv2の議論が活発化。AI活用の進展に伴い、暗号通信の耐量子計算機（PQC）対応は企業のセキュリティ戦略の急務です。次世代インフラへの備えを確認しましょう。 #AI #生成AI #セキュリティ https://t.co/DlhrbUJm5w</title>
       <link>https://x.com/s_ysaz/status/2129173117519978529</link>
       <description>さとてつ: Post Quantum WireGuard やv2の議論が活発化。AI活用の進展に伴い、暗号通信の耐量子計算機（PQC）対応は企業のセキュリティ戦略の急務です。次世代インフラへの備えを確認しましょう。 #AI #生成AI #セキュリティ https://t.co/DlhrbUJm5w</description>
@@ -269,13 +276,6 @@
       <description>かずりーにょ CX-8: WireGuard の作者、耐量子暗号への移行を見据えてv2の検討を始めたんやな。拠点間VPNの更改で機器を選ぶときは、将来の暗号方式の更新も見越して「片側だけ先に更新しても、今の機器とつながりますか？」って聞いときたい。全拠点で同じ夜に作業が要るかどうか、そこが変わるし。 https://t.co/HsOgOc9Nar</description>
       <pubDate>Thu, 03 Dec 2026 22:30:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kazurinho_cx30/status/2128617777141612898</guid>
-    </item>
-    <item>
-      <title>AIの数学的進歩が暗号を脅かすとの報道を受けDonenfeldが方針表明。256ビット事前共有鍵が使え、無理ならトンネル内のPQ鍵交換結果をPSK枠に入れる。ECCを離れる WireGuard v2も検討開始 / Post Quantum WireGuard , WireGuard v2, ongoing AI discoveries, and so forth https://t.co/P3eVbn4fzl</title>
-      <link>https://x.com/__su888/status/2128614002234208500</link>
-      <description>su8 / denchu: AIの数学的進歩が暗号を脅かすとの報道を受けDonenfeldが方針表明。256ビット事前共有鍵が使え、無理ならトンネル内のPQ鍵交換結果をPSK枠に入れる。ECCを離れる WireGuard v2も検討開始 / Post Quantum WireGuard , WireGuard v2, ongoing AI discoveries, and so forth https://t.co/P3eVbn4fzl</description>
-      <pubDate>Thu, 03 Dec 2026 22:15:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/__su888/status/2128614002234208500</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>無駄にデータストレージ戦略への意識が高いので、NANDバックアップはBLAKE3とxxHash (XXH128)でハッシュしてRAID1のbtrfsのHDDプールとクラウドストレージの rclone cryptとにコピーを置き保管している…… が、幸いというかやってて助かったという事故が起きた事はない デジタル健康オタクって感じ</title>
+      <link>https://x.com/hogehoge61/status/2129336815832486143</link>
+      <description>ほげ: 無駄にデータストレージ戦略への意識が高いので、NANDバックアップはBLAKE3とxxHash (XXH128)でハッシュしてRAID1のbtrfsのHDDプールとクラウドストレージの rclone cryptとにコピーを置き保管している…… が、幸いというかやってて助かったという事故が起きた事はない デジタル健康オタクって感じ</description>
+      <pubDate>Sat, 05 Dec 2026 22:07:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hogehoge61/status/2129336815832486143</guid>
+    </item>
+    <item>
+      <title>muse は先回りするな 便利 自宅NAS代わりの Raspberry Pi4 のメンテが終わって Dropbox へ rclone でディザスターバックアップも接地完了。 終わったらNASの整理しよう</title>
+      <link>https://x.com/Tackn/status/2129046603294269688</link>
+      <description>Tackn: muse は先回りするな 便利 自宅NAS代わりの Raspberry Pi4 のメンテが終わって Dropbox へ rclone でディザスターバックアップも接地完了。 終わったらNASの整理しよう</description>
+      <pubDate>Sat, 05 Dec 2026 02:54:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Tackn/status/2129046603294269688</guid>
+    </item>
+    <item>
       <title>Gemini Neon君に「今の環境に適したバックアップ運用を検討して」とAntigravity経由で依頼したら バックエンドで暗号化済み Rclone を流用できそうな感じの手順と使用パッケージが提案されてきたので 検証してみようか🤔</title>
       <link>https://x.com/plutoj1975/status/2128830238285262995</link>
       <description>ぷーさん＿元エンジ: Gemini Neon君に「今の環境に適したバックアップ運用を検討して」とAntigravity経由で依頼したら バックエンドで暗号化済み Rclone を流用できそうな感じの手順と使用パッケージが提案されてきたので 検証してみようか🤔</description>
