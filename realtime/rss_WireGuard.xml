@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>重い腰を上げてようやく脱ベンダーVPNから wireguard サーバ構築して自作VPNつくった。うぃ〜〜。</title>
+      <link>https://x.com/yuranky/status/2129529458554241224</link>
+      <description>ゆーらん: 重い腰を上げてようやく脱ベンダーVPNから wireguard サーバ構築して自作VPNつくった。うぃ〜〜。</description>
+      <pubDate>Sun, 06 Dec 2026 10:52:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yuranky/status/2129529458554241224</guid>
+    </item>
+    <item>
+      <title>Tailscaleのコーディネーションサーバーは公開鍵と設定を配る役で、通信のデータは中継しません。 DERPサーバーが中継するときも、データは WireGuard で暗号化されたままです。 導入後は tailscale status で、通信が直接（direct）か中継（relay）かを確認してください。 https://t.co/s82LgVNoE2</title>
+      <link>https://x.com/spelldata/status/2129495880361267214</link>
+      <description>株式会社Spelldata | ITシステムの非機能要件（性能・信頼性・セキュリティ）の専門企業: Tailscaleのコーディネーションサーバーは公開鍵と設定を配る役で、通信のデータは中継しません。 DERPサーバーが中継するときも、データは WireGuard で暗号化されたままです。 導入後は tailscale status で、通信が直接（direct）か中継（relay）かを確認してください。 https://t.co/s82LgVNoE2</description>
+      <pubDate>Sun, 06 Dec 2026 08:39:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/spelldata/status/2129495880361267214</guid>
+    </item>
+    <item>
       <title>@studio_yebisu openclawとスマホを出先で繋げようとしたら提案されたやつだ。 WireGuard と今比較中。</title>
       <link>https://x.com/alphainvest2/status/2129376216746762675</link>
       <description>alpha.invest: @studio_yebisu openclawとスマホを出先で繋げようとしたら提案されたやつだ。 WireGuard と今比較中。</description>
@@ -262,20 +276,6 @@
       <description>Kazuhide Senda (^-^ゞ: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/FtFfQe7Xhi #kzm</description>
       <pubDate>Thu, 03 Dec 2026 23:26:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kzbrain/status/2128631879608021002</guid>
-    </item>
-    <item>
-      <title>今日のAIニュース — 2026-12-04 WireGuard v2の開発検討やTetherの軽量マルチモーダル、Mistralの車両衝突予測AI、Molmo 3の3D空間理解、NVIDIAのRNA基盤モデルなど、最先端AIの進化が止まらない。 https://t.co/O997gLSUXP</title>
-      <link>https://x.com/broken55/status/2128622692068884771</link>
-      <description>カドゥー: 今日のAIニュース — 2026-12-04 WireGuard v2の開発検討やTetherの軽量マルチモーダル、Mistralの車両衝突予測AI、Molmo 3の3D空間理解、NVIDIAのRNA基盤モデルなど、最先端AIの進化が止まらない。 https://t.co/O997gLSUXP</description>
-      <pubDate>Thu, 03 Dec 2026 22:49:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/broken55/status/2128622692068884771</guid>
-    </item>
-    <item>
-      <title>中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 2026年12月04日(金) https://t.co/Pk3IICg0re @YouTubeより</title>
-      <link>https://x.com/96neko/status/2128622202358800614</link>
-      <description>クロネコ: 中身から作り直す! WireGuard ・DuckDB・Zig 使う側は何を確かめる? 2026年12月04日(金) https://t.co/Pk3IICg0re @YouTubeより</description>
-      <pubDate>Thu, 03 Dec 2026 22:47:35 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/96neko/status/2128622202358800614</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>大量の差分コピーを毎日のように行うなら rclone とcronの方が良さそうではある。毎回Agentを使ってひとつずつ作業をするのは大変そうだ。小規模なら便利かもしれない。 https://t.co/2LjaTG48IW</title>
+      <link>https://x.com/them_or_us/status/2129574712200306715</link>
+      <description>白蛇: 大量の差分コピーを毎日のように行うなら rclone とcronの方が良さそうではある。毎回Agentを使ってひとつずつ作業をするのは大変そうだ。小規模なら便利かもしれない。 https://t.co/2LjaTG48IW</description>
+      <pubDate>Sun, 06 Dec 2026 13:52:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/them_or_us/status/2129574712200306715</guid>
+    </item>
+    <item>
       <title>無駄にデータストレージ戦略への意識が高いので、NANDバックアップはBLAKE3とxxHash (XXH128)でハッシュしてRAID1のbtrfsのHDDプールとクラウドストレージの rclone cryptとにコピーを置き保管している…… が、幸いというかやってて助かったという事故が起きた事はない デジタル健康オタクって感じ</title>
       <link>https://x.com/hogehoge61/status/2129336815832486143</link>
       <description>ほげ: 無駄にデータストレージ戦略への意識が高いので、NANDバックアップはBLAKE3とxxHash (XXH128)でハッシュしてRAID1のbtrfsのHDDプールとクラウドストレージの rclone cryptとにコピーを置き保管している…… が、幸いというかやってて助かったという事故が起きた事はない デジタル健康オタクって感じ</description>
@@ -248,13 +255,6 @@
       <description>デジバーガー(デジリ): @mujina811455 nasが最適解だけど、例えば rclone を使って二つのSSD/HDDを即座に同期させるという運用も可能。この場合分散してるので、壊れてもクローンがある一方、バックアップではないので壊れたファイルを上書きしたら、もう片方も壊れる。同時かは設定次第。snapshotをとっておくことをお勧めする。</description>
       <pubDate>Sat, 07 Nov 2026 04:19:09 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ord9xr/status/2118921171307782161</guid>
-    </item>
-    <item>
-      <title>@lucianlamp 自分の用途的にどのCLIがいい？ってmuseに聞いたら ytstudio-cli rclone beets ffmpeg-normalize／kid3-cli をおすすめされたのでそれ入れました 人によってベストなCLIは違うのでmuseに聞いて入れるのが良さそう？🤔</title>
-      <link>https://x.com/sigusrd/status/2118701352008523950</link>
-      <description>うっしー@🐸📕🥫🐟🚴‍♂️: @lucianlamp 自分の用途的にどのCLIがいい？ってmuseに聞いたら ytstudio-cli rclone beets ffmpeg-normalize／kid3-cli をおすすめされたのでそれ入れました 人によってベストなCLIは違うのでmuseに聞いて入れるのが良さそう？🤔</description>
-      <pubDate>Fri, 06 Nov 2026 13:45:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sigusrd/status/2118701352008523950</guid>
     </item>
   </channel>
 </rss>

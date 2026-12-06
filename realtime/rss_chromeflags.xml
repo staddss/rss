@@ -229,6 +229,13 @@
       <guid isPermaLink="true">https://x.com/reset_sand_fox/status/2118957298555179012</guid>
     </item>
     <item>
+      <title>iOS版Chromeで戻るボタンが上に移動して使いにくいと思ってたやつ、隠し設定で元に戻せた！ アドレスに下記入力して開いた画面で、ChromeNextIaをDisabledに変更してアプリ再起動 chrome :// flags /#chrome-next-ia ちなみにこの設定に勝手になってる人とそうじゃない人といるみたい https://t.co/XKATAfmgZD</title>
+      <link>https://x.com/awd4wd/status/2112361500627341540</link>
+      <description>こ〜け: iOS版Chromeで戻るボタンが上に移動して使いにくいと思ってたやつ、隠し設定で元に戻せた！ アドレスに下記入力して開いた画面で、ChromeNextIaをDisabledに変更してアプリ再起動 chrome :// flags /#chrome-next-ia ちなみにこの設定に勝手になってる人とそうじゃない人といるみたい https://t.co/XKATAfmgZD</description>
+      <pubDate>Tue, 20 Oct 2026 01:53:22 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/awd4wd/status/2112361500627341540</guid>
+    </item>
+    <item>
       <title>Chromeが更新されて戻るボタンが左上に移動しちゃって困ってる方 質問する が邪魔すぎる方 chrome :// flags / を検索 ↓ ページ内検索で ChromeNextIa を探す ↓ Default から Disabledに変えてChromeを再起動 でこれまでのUIに戻ります！ https://t.co/vVGX9ULaZY</title>
       <link>https://x.com/sakawa_on/status/2100000352791863316</link>
       <description>酒輪おん🐈🍶板前Vtuber: Chromeが更新されて戻るボタンが左上に移動しちゃって困ってる方 質問する が邪魔すぎる方 chrome :// flags / を検索 ↓ ページ内検索で ChromeNextIa を探す ↓ Default から Disabledに変えてChromeを再起動 でこれまでのUIに戻ります！ https://t.co/vVGX9ULaZY</description>
@@ -241,13 +248,6 @@
       <description>しん: iPhoneのChrome の画面下部に質問のアイコンが表示され使いにくくなった件。元のデザインに戻すには アドレスバーに chrome :// flags / を入力 chrome-next-ia を検索 Disableに変更 で慣れ親しんだインタフェースに戻ります。 https://t.co/sR8rm44lNM</description>
       <pubDate>Fri, 11 Sep 2026 01:58:49 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/shin_f/status/2098229746350100541</guid>
-    </item>
-    <item>
-      <title>Google Chromeの右クリックから「Geminiに相談」をOFFにする方法 1. chrome :// flags にアクセス 2.「glic」を探して無効(Disabled) ブラウザ再起動 3. 右クリックメニューから[Geminiに相談]が削除される https://t.co/sbbAhuHqG8</title>
-      <link>https://x.com/cotodaman/status/2065536945976140248</link>
-      <description>ことだま: Google Chromeの右クリックから「Geminiに相談」をOFFにする方法 1. chrome :// flags にアクセス 2.「glic」を探して無効(Disabled) ブラウザ再起動 3. 右クリックメニューから[Geminiに相談]が削除される https://t.co/sbbAhuHqG8</description>
-      <pubDate>Fri, 12 Jun 2026 20:49:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/cotodaman/status/2065536945976140248</guid>
     </item>
   </channel>
 </rss>

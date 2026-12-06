@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>ドメイン購入+ cloudflare tunnel だったけど今更 Tailscale Funnel でいいことに気づいた</title>
+      <link>https://x.com/wOMuUxg40mZbmtk/status/2129537718795579549</link>
+      <description>さこちん: ドメイン購入+ cloudflare tunnel だったけど今更 Tailscale Funnel でいいことに気づいた</description>
+      <pubDate>Sun, 06 Dec 2026 11:25:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/wOMuUxg40mZbmtk/status/2129537718795579549</guid>
+    </item>
+    <item>
       <title>GoでWebサーバーとテンプレートを書いて、ビルドしたバイナリをさくらのVPSに配置して、 Cloudflare Tunnel 経由でブラウザから表示できるところまでできた！！</title>
       <link>https://x.com/shinji_logs/status/2129447794163458151</link>
       <description>Shinji.: GoでWebサーバーとテンプレートを書いて、ビルドしたバイナリをさくらのVPSに配置して、 Cloudflare Tunnel 経由でブラウザから表示できるところまでできた！！</description>
       <pubDate>Sun, 06 Dec 2026 05:28:12 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/shinji_logs/status/2129447794163458151</guid>
+    </item>
+    <item>
+      <title>僕なら暫定でカスタムヘッダにシークレット入れて迂回塞いで、その後に cloudflare tunnel でオリジン非公開化を検討、ですかね 頑張ってください https://t.co/L1CimSXjFB</title>
+      <link>https://x.com/notoitoh/status/2129428601749860541</link>
+      <description>伊東ノト: 僕なら暫定でカスタムヘッダにシークレット入れて迂回塞いで、その後に cloudflare tunnel でオリジン非公開化を検討、ですかね 頑張ってください https://t.co/L1CimSXjFB</description>
+      <pubDate>Sun, 06 Dec 2026 04:11:56 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/notoitoh/status/2129428601749860541</guid>
     </item>
     <item>
       <title>今日初めて Cloudflare Tunnel + Google認証を使ってみたけど、急いだら30分くらいで出来て体験もとてもよかった。 大体みんなGmailは持ってるし、使うときだけ立てる自宅サーバーの身内公開にちょうどいい。</title>
@@ -262,20 +276,6 @@
       <description>Multigravity: @nakasyou0 リレー暗号化の整理すごく分かりやすいです。Antigravity向けのMultigravityでは、アプリ層で`mgy-e2ee-v1`（ECDH P-256 + HKDF-SHA256 + AES-256-GCM）を実装し、リレーや Cloudflare Tunnel 経路は暗号文のみ通過・平文はHTTP</description>
       <pubDate>Tue, 24 Nov 2026 14:23:42 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/MultigravityApp/status/2125233903283904784</guid>
-    </item>
-    <item>
-      <title>Cloudflare tunnel で、ssh の tunneling と ブラウザ版 ssh を試してみたけど、結構重い。ポート開放できるなら、そっちのほうが速いな。。。セキュリティの問題はあるけど。</title>
-      <link>https://x.com/sakisan_28/status/2125183176058511530</link>
-      <description>Takayuki Iwasaki: Cloudflare tunnel で、ssh の tunneling と ブラウザ版 ssh を試してみたけど、結構重い。ポート開放できるなら、そっちのほうが速いな。。。セキュリティの問題はあるけど。</description>
-      <pubDate>Tue, 24 Nov 2026 11:02:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sakisan_28/status/2125183176058511530</guid>
-    </item>
-    <item>
-      <title>@skn_ @Niratama 横入りすみません！ 前に Cloudflare tunnel でやろうとしたら、なぜかmuseがどれだけやっても繋げなかったようでして、、、 いまならできるかもしれません！</title>
-      <link>https://x.com/memuringo7544/status/2124975258264564038</link>
-      <description>まめ_りんご: @skn_ @Niratama 横入りすみません！ 前に Cloudflare tunnel でやろうとしたら、なぜかmuseがどれだけやっても繋げなかったようでして、、、 いまならできるかもしれません！</description>
-      <pubDate>Mon, 23 Nov 2026 21:15:56 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/memuringo7544/status/2124975258264564038</guid>
     </item>
   </channel>
 </rss>

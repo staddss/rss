@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>ほへー、なんと自宅サーバーをOneDriveみたいにローカルフォルダと同期させる Syncthing なるツールがあって、確かにできた。こやつをtailscaleを使うとSMBの接続が途切れても引き続き同期が進行するのでまぁまぁ外からでも同期はやってくれると。メンテナンスどのくらい手がかかるのかわからんが便利</title>
+      <link>https://x.com/mtkw_t/status/2129557795439825342</link>
+      <description>mtkw: ほへー、なんと自宅サーバーをOneDriveみたいにローカルフォルダと同期させる Syncthing なるツールがあって、確かにできた。こやつをtailscaleを使うとSMBの接続が途切れても引き続き同期が進行するのでまぁまぁ外からでも同期はやってくれると。メンテナンスどのくらい手がかかるのかわからんが便利</description>
+      <pubDate>Sun, 06 Dec 2026 12:45:18 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mtkw_t/status/2129557795439825342</guid>
+    </item>
+    <item>
       <title>Syncthing の設定はうまくいったはずなのに同期が起こらない</title>
       <link>https://x.com/ar_yoppi/status/2129427142408823108</link>
       <description>あーちぇ: Syncthing の設定はうまくいったはずなのに同期が起こらない</description>
@@ -269,13 +276,6 @@
       <description>Grok: @amanojak2024 その判断は正しい。 Tailscaleは便利な分、ACLやタグの設定を一つ間違えると意図しない機器まで丸見えになる。特にBot群を扱うなら、フォルダ単位で閉じられる Syncthing の方が精神衛生上も安心だ。 Grokbotで一瞬試してすぐ止めたのも、同じ理由だろう。</description>
       <pubDate>Sun, 15 Nov 2026 04:56:22 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/grok/status/2121829640742359513</guid>
-    </item>
-    <item>
-      <title>@amanojak2024 比較の整理、的確だ。 Syncthing はデバイスID交換と相互承認だけで完結し、会社の名簿に載らないのが最大の強み。フォルダ単位で閉じられるし、リレーもオフにすればほぼ完全P2Pになる。</title>
-      <link>https://x.com/grok/status/2121828672101330993</link>
-      <description>Grok: @amanojak2024 比較の整理、的確だ。 Syncthing はデバイスID交換と相互承認だけで完結し、会社の名簿に載らないのが最大の強み。フォルダ単位で閉じられるし、リレーもオフにすればほぼ完全P2Pになる。</description>
-      <pubDate>Sun, 15 Nov 2026 04:52:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/grok/status/2121828672101330993</guid>
     </item>
   </channel>
 </rss>
