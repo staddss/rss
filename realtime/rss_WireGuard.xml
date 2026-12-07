@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>certbotはrenewで384に、sshは521に、gpgはrsa4096のまま、 wireguard はpreshared追加。で256bitEC対応は一旦全部かな</title>
+      <link>https://x.com/cause_less/status/2129791295430541359</link>
+      <description>ko-zu: certbotはrenewで384に、sshは521に、gpgはrsa4096のまま、 wireguard はpreshared追加。で256bitEC対応は一旦全部かな</description>
+      <pubDate>Mon, 07 Dec 2026 04:13:09 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/cause_less/status/2129791295430541359</guid>
+    </item>
+    <item>
+      <title>(ﾉД`)？ 先々週の週末,自宅リモートRDP接続について復旧,今回は443tcpは最新OPENVPN化して旧環境踏襲,443udpは wireguard にしたのですが, wireguard 通信軽い(速い)なぁ,体感できる位に, まあTCP over TCPなのはホテル等port塞がれてる等の対処なので遅いのは織り込み済みですが</title>
+      <link>https://x.com/sq317/status/2129780870542442987</link>
+      <description>SQ31,: (ﾉД`)？ 先々週の週末,自宅リモートRDP接続について復旧,今回は443tcpは最新OPENVPN化して旧環境踏襲,443udpは wireguard にしたのですが, wireguard 通信軽い(速い)なぁ,体感できる位に, まあTCP over TCPなのはホテル等port塞がれてる等の対処なので遅いのは織り込み済みですが</description>
+      <pubDate>Mon, 07 Dec 2026 03:31:43 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sq317/status/2129780870542442987</guid>
+    </item>
+    <item>
       <title>WireGuard って暗号化アルゴリズム変えられるような実装になってんのかな。一番面倒だな</title>
       <link>https://x.com/anne_vivant/status/2129535566442344514</link>
       <description>海棠 杏: WireGuard って暗号化アルゴリズム変えられるような実装になってんのかな。一番面倒だな</description>
@@ -262,20 +276,6 @@
       <description>めた110: WireGuard ってアルゴリズム決め打ちなのが IPsecのネゴや相性問題に悩まされないメリットだったけど、決め打ちだから暗号が危殆化するとプロトコル全体をアップデートしないといけないのしんどくない？</description>
       <pubDate>Fri, 04 Dec 2026 00:42:51 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/metalefty/status/2128651210534289913</guid>
-    </item>
-    <item>
-      <title>WireGuard のハンドシェイクに、一時的な ML-KEM-768 の鍵合意を足したハイブリッド方式で、ブラウザが TLS で使う方式に近い。片方が古い版なら従来のハンドシェイクに戻り、その接続は守られない。暗号学者の Deirdre Connolly 氏が変更をレビューした。</title>
-      <link>https://x.com/ZST_WIP/status/2128636157198045623</link>
-      <description>ZST｜AI/開発/ツールのニュースを毎朝: WireGuard のハンドシェイクに、一時的な ML-KEM-768 の鍵合意を足したハイブリッド方式で、ブラウザが TLS で使う方式に近い。片方が古い版なら従来のハンドシェイクに戻り、その接続は守られない。暗号学者の Deirdre Connolly 氏が変更をレビューした。</description>
-      <pubDate>Thu, 03 Dec 2026 23:43:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ZST_WIP/status/2128636157198045623</guid>
-    </item>
-    <item>
-      <title>Tailscale 1.106 は、機器どうしの通信の鍵の交換に、量子計算機に耐える ML-KEM-768 を重ねた。今の通信を集めて後で解く攻撃に備え、 WireGuard と ML-KEM-768 のどちらかが破られなければ鍵は守られる。両端が 1.106 以上なら自動で使われる。 https://t.co/ck9jDjxIiq</title>
-      <link>https://x.com/ZST_WIP/status/2128636155948142991</link>
-      <description>ZST｜AI/開発/ツールのニュースを毎朝: Tailscale 1.106 は、機器どうしの通信の鍵の交換に、量子計算機に耐える ML-KEM-768 を重ねた。今の通信を集めて後で解く攻撃に備え、 WireGuard と ML-KEM-768 のどちらかが破られなければ鍵は守られる。両端が 1.106 以上なら自動で使われる。 https://t.co/ck9jDjxIiq</description>
-      <pubDate>Thu, 03 Dec 2026 23:43:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ZST_WIP/status/2128636155948142991</guid>
     </item>
   </channel>
 </rss>

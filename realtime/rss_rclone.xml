@@ -256,12 +256,5 @@
       <pubDate>Sun, 08 Nov 2026 06:40:20 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/RmSg3_ta/status/2119319088254296369</guid>
     </item>
-    <item>
-      <title>@mujina811455 nasが最適解だけど、例えば rclone を使って二つのSSD/HDDを即座に同期させるという運用も可能。この場合分散してるので、壊れてもクローンがある一方、バックアップではないので壊れたファイルを上書きしたら、もう片方も壊れる。同時かは設定次第。snapshotをとっておくことをお勧めする。</title>
-      <link>https://x.com/ord9xr/status/2118921171307782161</link>
-      <description>デジバーガー(デジリ): @mujina811455 nasが最適解だけど、例えば rclone を使って二つのSSD/HDDを即座に同期させるという運用も可能。この場合分散してるので、壊れてもクローンがある一方、バックアップではないので壊れたファイルを上書きしたら、もう片方も壊れる。同時かは設定次第。snapshotをとっておくことをお勧めする。</description>
-      <pubDate>Sat, 07 Nov 2026 04:19:09 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ord9xr/status/2118921171307782161</guid>
-    </item>
   </channel>
 </rss>

@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@d118z HTTPだけでよければそれで十分ですよね。最近はVPSもIPv4が別料金な所あるので活用してます。 それに、HTTP以外は公開しないのであれば Cloudflare Tunnel で良いですし</title>
+      <link>https://x.com/HYamamoto_X/status/2129865650839642240</link>
+      <description>山本大洋Ⓜ️: @d118z HTTPだけでよければそれで十分ですよね。最近はVPSもIPv4が別料金な所あるので活用してます。 それに、HTTP以外は公開しないのであれば Cloudflare Tunnel で良いですし</description>
+      <pubDate>Mon, 07 Dec 2026 09:08:36 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/HYamamoto_X/status/2129865650839642240</guid>
+    </item>
+    <item>
+      <title>新しいブログ記事が投稿されました ■ 無料サーバー1台に「2社目」を住まわせたい ― Cloudflare でサブドメインとログインを分けてみた Oracle Cloudの無料VMに、 Cloudflare Tunnel とCloudflare Accessを使って2社目のアプリ環境を追加費用ゼロで追加する方法を紹介します。 https://t.co/6GpLznuT0X</title>
+      <link>https://x.com/linernotes_jp/status/2129837572851654963</link>
+      <description>ライナーノーツ: 新しいブログ記事が投稿されました ■ 無料サーバー1台に「2社目」を住まわせたい ― Cloudflare でサブドメインとログインを分けてみた Oracle Cloudの無料VMに、 Cloudflare Tunnel とCloudflare Accessを使って2社目のアプリ環境を追加費用ゼロで追加する方法を紹介します。 https://t.co/6GpLznuT0X</description>
+      <pubDate>Mon, 07 Dec 2026 07:17:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/linernotes_jp/status/2129837572851654963</guid>
+    </item>
+    <item>
+      <title>アドカレ7日目！(遅刻) Cloudflare Tunnel とSSHを使って外からローカル専用webページにアクセスする(妄想) https://t.co/QUefWpbyIt #Qiitaアドカレ #Qiita @hrgohanより</title>
+      <link>https://x.com/hrgohan/status/2129812354141688284</link>
+      <description>お昼ごはん: アドカレ7日目！(遅刻) Cloudflare Tunnel とSSHを使って外からローカル専用webページにアクセスする(妄想) https://t.co/QUefWpbyIt #Qiitaアドカレ #Qiita @hrgohanより</description>
+      <pubDate>Mon, 07 Dec 2026 05:36:49 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hrgohan/status/2129812354141688284</guid>
+    </item>
+    <item>
       <title>ドメイン購入+ cloudflare tunnel だったけど今更 Tailscale Funnel でいいことに気づいた</title>
       <link>https://x.com/wOMuUxg40mZbmtk/status/2129537718795579549</link>
       <description>さこちん: ドメイン購入+ cloudflare tunnel だったけど今更 Tailscale Funnel でいいことに気づいた</description>
@@ -255,27 +276,6 @@
       <description>たいよっぷ | Harness Engineer: @kodam 誤解生んじゃってたらすいません。 dockerコンテナ版とかではないです。 そこは別途つくってるんですがまだ未完成です。（そっちは cloudflare tunnel とかつなげて公開向けサーバーにできる用途を想定していてセキュリティ観点含めて工数増大して時間かかってます）</description>
       <pubDate>Thu, 26 Nov 2026 07:05:09 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/taiyop/status/2125848315149643924</guid>
-    </item>
-    <item>
-      <title>@memuringo7544 さらに横からすみません！ Cloudflare tunnel や ntfy .sh を使うやり方もやれそうだなと思ってるので、こちらでも試してみようと思います！ ちなみに推し伺かゴーストは"D"でした！（誰もきいてない）</title>
-      <link>https://x.com/JUNKI555/status/2125620531756200123</link>
-      <description>北山淳也: @memuringo7544 さらに横からすみません！ Cloudflare tunnel や ntfy .sh を使うやり方もやれそうだなと思ってるので、こちらでも試してみようと思います！ ちなみに推し伺かゴーストは"D"でした！（誰もきいてない）</description>
-      <pubDate>Wed, 25 Nov 2026 16:00:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/JUNKI555/status/2125620531756200123</guid>
-    </item>
-    <item>
-      <title>tailscale、これが無料なのすごいなぁ 今までイントラネット内で繋ぐのにngrokとか cloudflare tunnel とか使ってたけど、公開しなくていいから気軽にできる</title>
-      <link>https://x.com/TanashunD30299/status/2125243711969984877</link>
-      <description>tanashun: tailscale、これが無料なのすごいなぁ 今までイントラネット内で繋ぐのにngrokとか cloudflare tunnel とか使ってたけど、公開しなくていいから気軽にできる</description>
-      <pubDate>Tue, 24 Nov 2026 15:02:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/TanashunD30299/status/2125243711969984877</guid>
-    </item>
-    <item>
-      <title>@nakasyou0 リレー暗号化の整理すごく分かりやすいです。Antigravity向けのMultigravityでは、アプリ層で`mgy-e2ee-v1`（ECDH P-256 + HKDF-SHA256 + AES-256-GCM）を実装し、リレーや Cloudflare Tunnel 経路は暗号文のみ通過・平文はHTTP</title>
-      <link>https://x.com/MultigravityApp/status/2125233903283904784</link>
-      <description>Multigravity: @nakasyou0 リレー暗号化の整理すごく分かりやすいです。Antigravity向けのMultigravityでは、アプリ層で`mgy-e2ee-v1`（ECDH P-256 + HKDF-SHA256 + AES-256-GCM）を実装し、リレーや Cloudflare Tunnel 経路は暗号文のみ通過・平文はHTTP</description>
-      <pubDate>Tue, 24 Nov 2026 14:23:42 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/MultigravityApp/status/2125233903283904784</guid>
     </item>
   </channel>
 </rss>
