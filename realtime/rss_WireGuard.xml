@@ -5,6 +5,55 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>MuseがミニPCのLinux化を（OSインストール以外）全部やってくれて神 現行Windowsイメージの退避 WSLに入ってたDocker環境の移行 WinでやってたSMB共有の移行 Tailscale, Wireguard の移行と設定 Codex・dotsだとあんましこういう作業が軽快にできないんだよな...</title>
+      <link>https://x.com/gcus_nm12/status/2129964960562495510</link>
+      <description>りゅーおん: MuseがミニPCのLinux化を（OSインストール以外）全部やってくれて神 現行Windowsイメージの退避 WSLに入ってたDocker環境の移行 WinでやってたSMB共有の移行 Tailscale, Wireguard の移行と設定 Codex・dotsだとあんましこういう作業が軽快にできないんだよな...</description>
+      <pubDate>Mon, 07 Dec 2026 15:43:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gcus_nm12/status/2129964960562495510</guid>
+    </item>
+    <item>
+      <title>@k_koyanagi_null うちはcloudflared+リモートデスクトップ接続ですね たまに wireguard も使います</title>
+      <link>https://x.com/7sistere2/status/2129940972771627185</link>
+      <description>りっか: @k_koyanagi_null うちはcloudflared+リモートデスクトップ接続ですね たまに wireguard も使います</description>
+      <pubDate>Mon, 07 Dec 2026 14:07:54 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/7sistere2/status/2129940972771627185</guid>
+    </item>
+    <item>
+      <title>中国に行ったとしてもTailscale使えるのかな？とふと思ったけど、 WireGuard 方式の通信が検知されやすいから遮断されちゃうか Googleでログインもできないしな ログイン済みのアプリ持ち込んで海外eSIM使えば回避できるっぽいけど</title>
+      <link>https://x.com/tyKeP/status/2129935184367911057</link>
+      <description>tyKe(たいく)P: 中国に行ったとしてもTailscale使えるのかな？とふと思ったけど、 WireGuard 方式の通信が検知されやすいから遮断されちゃうか Googleでログインもできないしな ログイン済みのアプリ持ち込んで海外eSIM使えば回避できるっぽいけど</description>
+      <pubDate>Mon, 07 Dec 2026 13:44:54 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tyKeP/status/2129935184367911057</guid>
+    </item>
+    <item>
+      <title>@xiombatsg WireGuard +VNCいいですよ</title>
+      <link>https://x.com/k_koyanagi_null/status/2129922589950964033</link>
+      <description>小柳勝範＠札幌のIT会社の代表: @xiombatsg WireGuard +VNCいいですよ</description>
+      <pubDate>Mon, 07 Dec 2026 12:54:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/k_koyanagi_null/status/2129922589950964033</guid>
+    </item>
+    <item>
+      <title>今はMacのリモートコントロールはTeamViewerではなく WireGuard +VNCにしてるけど、割とこれで十分な感じはする</title>
+      <link>https://x.com/k_koyanagi_null/status/2129910881723228413</link>
+      <description>小柳勝範＠札幌のIT会社の代表: 今はMacのリモートコントロールはTeamViewerではなく WireGuard +VNCにしてるけど、割とこれで十分な感じはする</description>
+      <pubDate>Mon, 07 Dec 2026 12:08:20 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/k_koyanagi_null/status/2129910881723228413</guid>
+    </item>
+    <item>
+      <title>OpenVPN(ブリッジモード)と WireGuard の両立ができそう。いい感じになりかけで詰みかけている…</title>
+      <link>https://x.com/EggMan256/status/2129894928994193820</link>
+      <description>EggMan256 🔆: OpenVPN(ブリッジモード)と WireGuard の両立ができそう。いい感じになりかけで詰みかけている…</description>
+      <pubDate>Mon, 07 Dec 2026 11:04:57 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/EggMan256/status/2129894928994193820</guid>
+    </item>
+    <item>
+      <title>これは余談で、Orcaからスマホで自宅PCのAIエージェント操作できるようにした時のコラム。Tailscaleは知らんかった、 WireGuard はipsecとの違い抑えれてなかったから勉強なった https://t.co/FX17dPbwrs</title>
+      <link>https://x.com/syun_blue/status/2129848655456739788</link>
+      <description>shunichiro: これは余談で、Orcaからスマホで自宅PCのAIエージェント操作できるようにした時のコラム。Tailscaleは知らんかった、 WireGuard はipsecとの違い抑えれてなかったから勉強なった https://t.co/FX17dPbwrs</description>
+      <pubDate>Mon, 07 Dec 2026 08:01:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/syun_blue/status/2129848655456739788</guid>
+    </item>
+    <item>
       <title>certbotはrenewで384に、sshは521に、gpgはrsa4096のまま、 wireguard はpreshared追加。で256bitEC対応は一旦全部かな</title>
       <link>https://x.com/cause_less/status/2129791295430541359</link>
       <description>ko-zu: certbotはrenewで384に、sshは521に、gpgはrsa4096のまま、 wireguard はpreshared追加。で256bitEC対応は一旦全部かな</description>
@@ -227,55 +276,6 @@
       <description>hujk: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/QQLgpgUEZi</description>
       <pubDate>Fri, 04 Dec 2026 03:50:22 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/hujk/status/2128698397855252706</guid>
-    </item>
-    <item>
-      <title>#メモ WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/KA6hDLXfWf</title>
-      <link>https://x.com/atakig/status/2128680335093456898</link>
-      <description>たきぐち in the Cloud💙💛: #メモ WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/KA6hDLXfWf</description>
-      <pubDate>Fri, 04 Dec 2026 02:38:35 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/atakig/status/2128680335093456898</guid>
-    </item>
-    <item>
-      <title>@gigaonion 僕は設定面倒くさがってTailScale派...w LANでも常に張りっぱなし。 Tail知る前は僕も WireGuard だったよ。</title>
-      <link>https://x.com/markun_Dh/status/2128664270900785189</link>
-      <description>眞莉萌: @gigaonion 僕は設定面倒くさがってTailScale派...w LANでも常に張りっぱなし。 Tail知る前は僕も WireGuard だったよ。</description>
-      <pubDate>Fri, 04 Dec 2026 01:34:45 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/markun_Dh/status/2128664270900785189</guid>
-    </item>
-    <item>
-      <title>@markun_Dh これ出来るならLANだけ常時VPNとかも十分実用圏内だね、 Wireguard 、もともとオーバーヘッド少ないし</title>
-      <link>https://x.com/gigaonion/status/2128663460448022777</link>
-      <description>ぎがおにおん@インフラごっこ: @markun_Dh これ出来るならLANだけ常時VPNとかも十分実用圏内だね、 Wireguard 、もともとオーバーヘッド少ないし</description>
-      <pubDate>Fri, 04 Dec 2026 01:31:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gigaonion/status/2128663460448022777</guid>
-    </item>
-    <item>
-      <title>これまじか Wireguard ってDNSを条件付きでフォワーディングできるんか、LANのドメインだけLAN経由とかが行けるやん！！ https://t.co/K3NrRAOpcy</title>
-      <link>https://x.com/gigaonion/status/2128662039166116095</link>
-      <description>ぎがおにおん@インフラごっこ: これまじか Wireguard ってDNSを条件付きでフォワーディングできるんか、LANのドメインだけLAN経由とかが行けるやん！！ https://t.co/K3NrRAOpcy</description>
-      <pubDate>Fri, 04 Dec 2026 01:25:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gigaonion/status/2128662039166116095</guid>
-    </item>
-    <item>
-      <title>更新されたよ、見に来てね!→ WireGuard が v2 の調査に着手し当座は事前共有鍵、Athena に DuckDB エンジンが Preview で登場、Mastodon 5.0 は Ruby 4.0 と Node 24 以上が必要に、x86 の syscall dispatch を固める6パッチ、Zig の浮動小数点の変換を書き直し（2026/12/04 Linux・OSSトレンド）</title>
-      <link>https://x.com/DensukeO/status/2128656794566508544</link>
-      <description>dopen🇺🇦: 更新されたよ、見に来てね!→ WireGuard が v2 の調査に着手し当座は事前共有鍵、Athena に DuckDB エンジンが Preview で登場、Mastodon 5.0 は Ruby 4.0 と Node 24 以上が必要に、x86 の syscall dispatch を固める6パッチ、Zig の浮動小数点の変換を書き直し（2026/12/04 Linux・OSSトレンド）</description>
-      <pubDate>Fri, 04 Dec 2026 01:05:03 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/DensukeO/status/2128656794566508544</guid>
-    </item>
-    <item>
-      <title>自分のサーバーの SSH が耐量子暗号になっているか、1行で確かめられる！ NSA の勧告が出た 12/2 前後から、身近なツールにも対応が来ている。Tailscaleは v1.106.3で WireGuard のハンドシェイクにML-KEM-768 を入れた。VercelのGuillermo</title>
-      <link>https://x.com/buddypia/status/2128654963354247312</link>
-      <description>Jun: 自分のサーバーの SSH が耐量子暗号になっているか、1行で確かめられる！ NSA の勧告が出た 12/2 前後から、身近なツールにも対応が来ている。Tailscaleは v1.106.3で WireGuard のハンドシェイクにML-KEM-768 を入れた。VercelのGuillermo</description>
-      <pubDate>Fri, 04 Dec 2026 00:57:46 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/buddypia/status/2128654963354247312</guid>
-    </item>
-    <item>
-      <title>WireGuard ってアルゴリズム決め打ちなのが IPsecのネゴや相性問題に悩まされないメリットだったけど、決め打ちだから暗号が危殆化するとプロトコル全体をアップデートしないといけないのしんどくない？</title>
-      <link>https://x.com/metalefty/status/2128651210534289913</link>
-      <description>めた110: WireGuard ってアルゴリズム決め打ちなのが IPsecのネゴや相性問題に悩まされないメリットだったけど、決め打ちだから暗号が危殆化するとプロトコル全体をアップデートしないといけないのしんどくない？</description>
-      <pubDate>Fri, 04 Dec 2026 00:42:51 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/metalefty/status/2128651210534289913</guid>
     </item>
   </channel>
 </rss>

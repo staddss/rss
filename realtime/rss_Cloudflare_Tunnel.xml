@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>2️⃣ hermes-plugin-adb-tunnel（Apache-2.0） NAT配下のAndroidへVPSから接続するReverse SSHトンネル。 ・OS sshd 変更不要（Python組み込みSSHv2） ・ Cloudflare Tunnel wss://対応 ・LTE切替時0ms Eviction ・非root(UID2000)&amp;provision-usb対応 https://t.co/WxnlKcTRvI</title>
+      <link>https://x.com/kamihicouki/status/2129962518273761615</link>
+      <description>Nishikawa Daisaku: 2️⃣ hermes-plugin-adb-tunnel（Apache-2.0） NAT配下のAndroidへVPSから接続するReverse SSHトンネル。 ・OS sshd 変更不要（Python組み込みSSHv2） ・ Cloudflare Tunnel wss://対応 ・LTE切替時0ms Eviction ・非root(UID2000)&amp;provision-usb対応 https://t.co/WxnlKcTRvI</description>
+      <pubDate>Mon, 07 Dec 2026 15:33:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kamihicouki/status/2129962518273761615</guid>
+    </item>
+    <item>
+      <title>合鍵を替えても、つながったままの接続は残る。 Cloudflare Tunnel （自宅サーバーを安全に公開する通り道）で、cloudflared（つなぎ役）の接続を画面から切断可能に。トークン（合鍵）が漏れたら交換と同時に全部切ることも。今夜、一覧を確認。 #Cloudflare https://t.co/bFk67yugFS</title>
+      <link>https://x.com/kumo3_lab/status/2129961849659826465</link>
+      <description>KUMO3｜Cloudflareを極めたい: 合鍵を替えても、つながったままの接続は残る。 Cloudflare Tunnel （自宅サーバーを安全に公開する通り道）で、cloudflared（つなぎ役）の接続を画面から切断可能に。トークン（合鍵）が漏れたら交換と同時に全部切ることも。今夜、一覧を確認。 #Cloudflare https://t.co/bFk67yugFS</description>
+      <pubDate>Mon, 07 Dec 2026 15:30:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kumo3_lab/status/2129961849659826465</guid>
+    </item>
+    <item>
+      <title>@Machapon_VRchat Cloudflare tunnel つかお</title>
+      <link>https://x.com/youkan0124/status/2129930050388771092</link>
+      <description>家猫 ようかん 🌙: @Machapon_VRchat Cloudflare tunnel つかお</description>
+      <pubDate>Mon, 07 Dec 2026 13:24:30 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/youkan0124/status/2129930050388771092</guid>
+    </item>
+    <item>
+      <title>GCPの無料枠でDocker上にFluxerサーバ立てて Cloudflare Tunnel もそこから行けるようにしたけど、ドメインがないんじゃな…Let's EncryptはIPで証明書取れるようになったとかいうトンチキ記事見たような気がしたけどホントだろうか</title>
+      <link>https://x.com/otonashixxxx/status/2129918107699597524</link>
+      <description>オトナシ: GCPの無料枠でDocker上にFluxerサーバ立てて Cloudflare Tunnel もそこから行けるようにしたけど、ドメインがないんじゃな…Let's EncryptはIPで証明書取れるようになったとかいうトンチキ記事見たような気がしたけどホントだろうか</description>
+      <pubDate>Mon, 07 Dec 2026 12:37:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/otonashixxxx/status/2129918107699597524</guid>
+    </item>
+    <item>
       <title>@d118z HTTPだけでよければそれで十分ですよね。最近はVPSもIPv4が別料金な所あるので活用してます。 それに、HTTP以外は公開しないのであれば Cloudflare Tunnel で良いですし</title>
       <link>https://x.com/HYamamoto_X/status/2129865650839642240</link>
       <description>山本大洋Ⓜ️: @d118z HTTPだけでよければそれで十分ですよね。最近はVPSもIPv4が別料金な所あるので活用してます。 それに、HTTP以外は公開しないのであれば Cloudflare Tunnel で良いですし</description>
@@ -24,6 +52,13 @@
       <description>お昼ごはん: アドカレ7日目！(遅刻) Cloudflare Tunnel とSSHを使って外からローカル専用webページにアクセスする(妄想) https://t.co/QUefWpbyIt #Qiitaアドカレ #Qiita @hrgohanより</description>
       <pubDate>Mon, 07 Dec 2026 05:36:49 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/hrgohan/status/2129812354141688284</guid>
+    </item>
+    <item>
+      <title>何らかのOSが走ってるようなIoT機器に Cloudflare Tunnel とか仕込んでおいてターゲット宅に送りつけて普通にLANケーブル繋いでもらえたら丸裸に……できちゃうよな……怖……</title>
+      <link>https://x.com/s_sasamatsu/status/2129574899513700786</link>
+      <description>笹松しいたけ🌉1日目南1p16a/3日目東7T26b: 何らかのOSが走ってるようなIoT機器に Cloudflare Tunnel とか仕込んでおいてターゲット宅に送りつけて普通にLANケーブル繋いでもらえたら丸裸に……できちゃうよな……怖……</description>
+      <pubDate>Sun, 06 Dec 2026 13:53:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/s_sasamatsu/status/2129574899513700786</guid>
     </item>
     <item>
       <title>ドメイン購入+ cloudflare tunnel だったけど今更 Tailscale Funnel でいいことに気づいた</title>
@@ -241,41 +276,6 @@
       <description>neruha: @yksr_melt https://t.co/gIg1XybgRL Cloudflare Tunnel errorで止まってるみたいです 意図的に止めてるのであればすいません🙏</description>
       <pubDate>Fri, 27 Nov 2026 02:10:41 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/neruha_jp/status/2126136599234884025</guid>
-    </item>
-    <item>
-      <title>・ Cloudflare tunnel 移植完了 ・ハートビートと自動復帰設定完了 DockerのインストールはAIに丸投げで完了。</title>
-      <link>https://x.com/Suna_gadget/status/2126116732918247442</link>
-      <description>すなガジェ: ・ Cloudflare tunnel 移植完了 ・ハートビートと自動復帰設定完了 DockerのインストールはAIに丸投げで完了。</description>
-      <pubDate>Fri, 27 Nov 2026 00:51:45 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Suna_gadget/status/2126116732918247442</guid>
-    </item>
-    <item>
-      <title>Kyvernoで cloudflare - tunnel -ingress-controllerのリソースに対応するCilium Ingressのリソースを生やしてるだけだよ</title>
-      <link>https://x.com/mai_llj/status/2126028800131760146</link>
-      <description>ちゃんまい: Kyvernoで cloudflare - tunnel -ingress-controllerのリソースに対応するCilium Ingressのリソースを生やしてるだけだよ</description>
-      <pubDate>Thu, 26 Nov 2026 19:02:20 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/mai_llj/status/2126028800131760146</guid>
-    </item>
-    <item>
-      <title>ServerOSが管理画面までOSS化。MCPと Cloudflare Tunnel にも対応し、AIによるサーバー管理が身近になった。 便利になる一方、既存のIT企業には新たな競争圧力が生まれる。 https://t.co/2XahxC7nk3</title>
-      <link>https://x.com/superdoccimo/status/2125954117197775338</link>
-      <description>美濃加茂まむ: ServerOSが管理画面までOSS化。MCPと Cloudflare Tunnel にも対応し、AIによるサーバー管理が身近になった。 便利になる一方、既存のIT企業には新たな競争圧力が生まれる。 https://t.co/2XahxC7nk3</description>
-      <pubDate>Thu, 26 Nov 2026 14:05:34 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/superdoccimo/status/2125954117197775338</guid>
-    </item>
-    <item>
-      <title>手前味噌なのですが、弊社サーバーは cloudflare tunnel の後ろ側に隠れてポート全部閉じてます。 これが結構効きます。 子どもの成績や月謝、口座番号など最大5万件漏えいか 学習塾「ベスト個別」運営元に不正アクセス(ITmedia NEWS) #Yahooニュース https://t.co/LOh8drM9BB</title>
-      <link>https://x.com/iju_jukujin/status/2125888089860305109</link>
-      <description>移住塾人: 手前味噌なのですが、弊社サーバーは cloudflare tunnel の後ろ側に隠れてポート全部閉じてます。 これが結構効きます。 子どもの成績や月謝、口座番号など最大5万件漏えいか 学習塾「ベスト個別」運営元に不正アクセス(ITmedia NEWS) #Yahooニュース https://t.co/LOh8drM9BB</description>
-      <pubDate>Thu, 26 Nov 2026 09:43:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/iju_jukujin/status/2125888089860305109</guid>
-    </item>
-    <item>
-      <title>@kodam 誤解生んじゃってたらすいません。 dockerコンテナ版とかではないです。 そこは別途つくってるんですがまだ未完成です。（そっちは cloudflare tunnel とかつなげて公開向けサーバーにできる用途を想定していてセキュリティ観点含めて工数増大して時間かかってます）</title>
-      <link>https://x.com/taiyop/status/2125848315149643924</link>
-      <description>たいよっぷ | Harness Engineer: @kodam 誤解生んじゃってたらすいません。 dockerコンテナ版とかではないです。 そこは別途つくってるんですがまだ未完成です。（そっちは cloudflare tunnel とかつなげて公開向けサーバーにできる用途を想定していてセキュリティ観点含めて工数増大して時間かかってます）</description>
-      <pubDate>Thu, 26 Nov 2026 07:05:09 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/taiyop/status/2125848315149643924</guid>
     </item>
   </channel>
 </rss>
