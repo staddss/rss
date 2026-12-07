@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>WireGuard って暗号化アルゴリズム変えられるような実装になってんのかな。一番面倒だな</title>
+      <link>https://x.com/anne_vivant/status/2129535566442344514</link>
+      <description>海棠 杏: WireGuard って暗号化アルゴリズム変えられるような実装になってんのかな。一番面倒だな</description>
+      <pubDate>Sun, 06 Dec 2026 11:16:58 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/anne_vivant/status/2129535566442344514</guid>
+    </item>
+    <item>
       <title>重い腰を上げてようやく脱ベンダーVPNから wireguard サーバ構築して自作VPNつくった。うぃ〜〜。</title>
       <link>https://x.com/yuranky/status/2129529458554241224</link>
       <description>ゆーらん: 重い腰を上げてようやく脱ベンダーVPNから wireguard サーバ構築して自作VPNつくった。うぃ〜〜。</description>
@@ -269,13 +276,6 @@
       <description>ZST｜AI/開発/ツールのニュースを毎朝: Tailscale 1.106 は、機器どうしの通信の鍵の交換に、量子計算機に耐える ML-KEM-768 を重ねた。今の通信を集めて後で解く攻撃に備え、 WireGuard と ML-KEM-768 のどちらかが破られなければ鍵は守られる。両端が 1.106 以上なら自動で使われる。 https://t.co/ck9jDjxIiq</description>
       <pubDate>Thu, 03 Dec 2026 23:43:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ZST_WIP/status/2128636155948142991</guid>
-    </item>
-    <item>
-      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/FtFfQe7Xhi #kzm</title>
-      <link>https://x.com/kzbrain/status/2128631879608021002</link>
-      <description>Kazuhide Senda (^-^ゞ: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/FtFfQe7Xhi #kzm</description>
-      <pubDate>Thu, 03 Dec 2026 23:26:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kzbrain/status/2128631879608021002</guid>
     </item>
   </channel>
 </rss>
