@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>ホテルやカフェのフリーWi-FiでMillenVPNが繋がらないときは、手順を絞って切り分けるとすぐ復旧できます。 ・先にVPNをオフにしてWi-Fiのブラウザ利用規約同意を済ませます ・アプリの接続プロトコルを WireGuard やOpenVPNへ変えます https://t.co/AM4tWPYGF2</title>
+      <link>https://x.com/gadgeshield/status/2130266043788718271</link>
+      <description>ガジェシールド｜外出先PC・スマホの安全防衛ナビ: ホテルやカフェのフリーWi-FiでMillenVPNが繋がらないときは、手順を絞って切り分けるとすぐ復旧できます。 ・先にVPNをオフにしてWi-Fiのブラウザ利用規約同意を済ませます ・アプリの接続プロトコルを WireGuard やOpenVPNへ変えます https://t.co/AM4tWPYGF2</description>
+      <pubDate>Tue, 08 Dec 2026 11:39:37 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gadgeshield/status/2130266043788718271</guid>
+    </item>
+    <item>
       <title>@riverleaf88 我站 wireguard 😆</title>
       <link>https://x.com/heyjo_Z/status/2130232328743948680</link>
       <description>Joy: @riverleaf88 我站 wireguard 😆</description>
       <pubDate>Tue, 08 Dec 2026 09:25:39 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/heyjo_Z/status/2130232328743948680</guid>
+    </item>
+    <item>
+      <title>ハイブリッド方式の守りが効くのは、両方のデバイスがv1.106以降の接続です。 片方だけ更新しても、古い版との接続は標準の WireGuard ハンドシェイクのままです。 tailnetのデバイスの版をそろえていますか。 https://t.co/eaEIo38KAS</title>
+      <link>https://x.com/takehora/status/2130184916855877723</link>
+      <description>Yoichiro Takehora (竹洞 陽一郎) | 株式会社Spelldata: ハイブリッド方式の守りが効くのは、両方のデバイスがv1.106以降の接続です。 片方だけ更新しても、古い版との接続は標準の WireGuard ハンドシェイクのままです。 tailnetのデバイスの版をそろえていますか。 https://t.co/eaEIo38KAS</description>
+      <pubDate>Tue, 08 Dec 2026 06:17:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/takehora/status/2130184916855877723</guid>
     </item>
     <item>
       <title>Tailscaleのブログ「Post-quantum key exchange in Tailscale v1.106」の翻訳を公開しました。 v1.106以降のデバイス同士では、 WireGuard のハンドシェイクにML-KEM-768を加えたハイブリッド方式を自動で使います。 https://t.co/2Op16k8he2</title>
@@ -262,20 +276,6 @@
       <description>しーな: WireGuard v2か。耐量子暗号対応が計画されている。それまではPSKを有効にしろ、と。 https://t.co/k1H0TzzCgw</description>
       <pubDate>Fri, 04 Dec 2026 12:28:10 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sina_ht/status/2128828710006726700</guid>
-    </item>
-    <item>
-      <title>VPNを使っている組織へ。 WireGuard v2は設計公表前。被害の多くは管理画面の穴。 外から開けないかを確認 https://t.co/qTOatLnXEb #VPN # WireGuard</title>
-      <link>https://x.com/PacketPilot_X/status/2128794007920955497</link>
-      <description>Packet Pilot Official: VPNを使っている組織へ。 WireGuard v2は設計公表前。被害の多くは管理画面の穴。 外から開けないかを確認 https://t.co/qTOatLnXEb #VPN # WireGuard</description>
-      <pubDate>Fri, 04 Dec 2026 10:10:17 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/PacketPilot_X/status/2128794007920955497</guid>
-    </item>
-    <item>
-      <title>【速報】Tailscale v1.106.3公開＆DAZN海外視聴対策を更新！ ・TailscaleがML-KEM-768耐量子暗号に対応 ・ WireGuard v2検討開始とPSK推奨 ・DAZN規制時はブラウザ＋別番号接続が有効 おうちサーバー最新ガイド▼ https://t.co/tKarf68FCC #VPNハック #Tailscale https://t.co/Vdoe4k7PUp</title>
-      <link>https://x.com/VPNHACK_JPN/status/2128781600402100428</link>
-      <description>空野シオン｜VPNハック: 【速報】Tailscale v1.106.3公開＆DAZN海外視聴対策を更新！ ・TailscaleがML-KEM-768耐量子暗号に対応 ・ WireGuard v2検討開始とPSK推奨 ・DAZN規制時はブラウザ＋別番号接続が有効 おうちサーバー最新ガイド▼ https://t.co/tKarf68FCC #VPNハック #Tailscale https://t.co/Vdoe4k7PUp</description>
-      <pubDate>Fri, 04 Dec 2026 09:20:59 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/VPNHACK_JPN/status/2128781600402100428</guid>
     </item>
   </channel>
 </rss>

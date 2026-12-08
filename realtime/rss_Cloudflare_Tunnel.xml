@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>tailscale funnelだとweb版geminiからMCPが死にまくりなのは既知だと思うけど、 Cloudflare Tunnel だと全然切れない。というか最初にスキルメンションすらいらないくらい(要検証?)</title>
+      <link>https://x.com/lighter_mt/status/2130248140498539006</link>
+      <description>らいたー: tailscale funnelだとweb版geminiからMCPが死にまくりなのは既知だと思うけど、 Cloudflare Tunnel だと全然切れない。というか最初にスキルメンションすらいらないくらい(要検証?)</description>
+      <pubDate>Tue, 08 Dec 2026 10:28:29 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/lighter_mt/status/2130248140498539006</guid>
+    </item>
+    <item>
+      <title>Cloudflare Tunnel 使ってると 530 が結構出るな？</title>
+      <link>https://x.com/aliyome/status/2130133470072709334</link>
+      <description>aliyome: Cloudflare Tunnel 使ってると 530 が結構出るな？</description>
+      <pubDate>Tue, 08 Dec 2026 02:52:49 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/aliyome/status/2130133470072709334</guid>
+    </item>
+    <item>
       <title>【おうちサーバー最新検証】 今朝のVPN＆おうちサーバー走査を完了しました！ Tailscale v1.106の耐量子鍵交換や Cloudflare Tunnel 2026.12の最新挙動を検証し、自宅サーバー入門記事を最新化▼ https://t.co/tKarf68FCC #VPNハック #Tailscale</title>
       <link>https://x.com/VPNHACK_JPN/status/2130079855828176939</link>
       <description>空野シオン｜VPNハック: 【おうちサーバー最新検証】 今朝のVPN＆おうちサーバー走査を完了しました！ Tailscale v1.106の耐量子鍵交換や Cloudflare Tunnel 2026.12の最新挙動を検証し、自宅サーバー入門記事を最新化▼ https://t.co/tKarf68FCC #VPNハック #Tailscale</description>
@@ -262,20 +276,6 @@
       <description>ひろ / hir0ctave: 自宅LLM（DSH）に外から繋ぐのにTailscaleや Cloudflare Tunnel , Accessが人気だけど、前者はVPNなので、本来Web完結する技術スタックには入れたくない。 後者は暗号化をCFが終端するためCFに平文見えちゃうのが嫌だったので、純粋なWebのエンドツーエンド暗号化をVPSが中継する感じにしてる</description>
       <pubDate>Sun, 29 Nov 2026 03:02:08 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/hir0ctave/status/2126874321314599173</guid>
-    </item>
-    <item>
-      <title>Cloudflare Tunnel 使ってるという情報から、無料プランだとファイルサイズの上限があるよって教えてくれて、チャンク分割アップロードまでやってくれた。</title>
-      <link>https://x.com/pieroid/status/2126834968143995229</link>
-      <description>kehra(ピエロ): Cloudflare Tunnel 使ってるという情報から、無料プランだとファイルサイズの上限があるよって教えてくれて、チャンク分割アップロードまでやってくれた。</description>
-      <pubDate>Sun, 29 Nov 2026 00:25:45 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/pieroid/status/2126834968143995229</guid>
-    </item>
-    <item>
-      <title>サーバー監視用にBeszelってのを入れてみたけど、かなりいい感じ。ワンライナーで導入も簡単だし、サーバーとの通信は公開鍵認証でやってくれるから、外部の公開サーバとも安心して通信できる。 おうちのルーターLinuxを Cloudflare Tunnel 経由で公開して自分専用のダッシュボードを作っちゃった。 https://t.co/RSbuKx12Ua</title>
-      <link>https://x.com/visvirial/status/2126540305084432786</link>
-      <description>びりある#全財産DeFi@𝐜𝐫𝐲𝐩𝐭𝐨𝐠𝐫𝐚𝐩𝐡𝐞𝐫: サーバー監視用にBeszelってのを入れてみたけど、かなりいい感じ。ワンライナーで導入も簡単だし、サーバーとの通信は公開鍵認証でやってくれるから、外部の公開サーバとも安心して通信できる。 おうちのルーターLinuxを Cloudflare Tunnel 経由で公開して自分専用のダッシュボードを作っちゃった。 https://t.co/RSbuKx12Ua</description>
-      <pubDate>Sat, 28 Nov 2026 04:54:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/visvirial/status/2126540305084432786</guid>
     </item>
   </channel>
 </rss>
