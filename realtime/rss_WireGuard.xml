@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@riverleaf88 我站 wireguard 😆</title>
+      <link>https://x.com/heyjo_Z/status/2130232328743948680</link>
+      <description>Joy: @riverleaf88 我站 wireguard 😆</description>
+      <pubDate>Tue, 08 Dec 2026 09:25:39 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/heyjo_Z/status/2130232328743948680</guid>
+    </item>
+    <item>
+      <title>Tailscaleのブログ「Post-quantum key exchange in Tailscale v1.106」の翻訳を公開しました。 v1.106以降のデバイス同士では、 WireGuard のハンドシェイクにML-KEM-768を加えたハイブリッド方式を自動で使います。 https://t.co/2Op16k8he2</title>
+      <link>https://x.com/velumesh_jp/status/2130183169668161791</link>
+      <description>Velumesh - Tailscale日本正規代理店: Tailscaleのブログ「Post-quantum key exchange in Tailscale v1.106」の翻訳を公開しました。 v1.106以降のデバイス同士では、 WireGuard のハンドシェイクにML-KEM-768を加えたハイブリッド方式を自動で使います。 https://t.co/2Op16k8he2</description>
+      <pubDate>Tue, 08 Dec 2026 06:10:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/velumesh_jp/status/2130183169668161791</guid>
+    </item>
+    <item>
+      <title>@World_Hacker_L タイミングが良く、 Wireguard とかのGatewayを作ろうとしてたから丁度いいかも（）</title>
+      <link>https://x.com/gigaonion/status/2130178966124363923</link>
+      <description>ぎがおにおん@インフラごっこ: @World_Hacker_L タイミングが良く、 Wireguard とかのGatewayを作ろうとしてたから丁度いいかも（）</description>
+      <pubDate>Tue, 08 Dec 2026 05:53:36 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gigaonion/status/2130178966124363923</guid>
+    </item>
+    <item>
+      <title>Tailscaleと自前の WireGuard 両方張ってる🤔 https://t.co/h2nfdWJUeX</title>
+      <link>https://x.com/amondo1227/status/2130106930932961537</link>
+      <description>御堂丸あもんど: Tailscaleと自前の WireGuard 両方張ってる🤔 https://t.co/h2nfdWJUeX</description>
+      <pubDate>Tue, 08 Dec 2026 01:07:22 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/amondo1227/status/2130106930932961537</guid>
+    </item>
+    <item>
       <title>TailRemote は、macOS と Windows の画面をブラウザーで見て操作できる、0.5MB のリモートデスクトップのホスト。見る側にアプリは要らず、Tailscale・LAN・ WireGuard の上で、中継サーバーを通さず P2P でつなぐ。自分の Mac や PC に外から入りたい人向け。AGPL-3.0。 https://t.co/LjxyajmRJU</title>
       <link>https://x.com/ZST_WIP/status/2130084196525752773</link>
       <description>ZST｜AI/開発/ツールのニュースを毎朝: TailRemote は、macOS と Windows の画面をブラウザーで見て操作できる、0.5MB のリモートデスクトップのホスト。見る側にアプリは要らず、Tailscale・LAN・ WireGuard の上で、中継サーバーを通さず P2P でつなぐ。自分の Mac や PC に外から入りたい人向け。AGPL-3.0。 https://t.co/LjxyajmRJU</description>
@@ -248,34 +276,6 @@
       <description>空野シオン｜VPNハック: 【速報】Tailscale v1.106.3公開＆DAZN海外視聴対策を更新！ ・TailscaleがML-KEM-768耐量子暗号に対応 ・ WireGuard v2検討開始とPSK推奨 ・DAZN規制時はブラウザ＋別番号接続が有効 おうちサーバー最新ガイド▼ https://t.co/tKarf68FCC #VPNハック #Tailscale https://t.co/Vdoe4k7PUp</description>
       <pubDate>Fri, 04 Dec 2026 09:20:59 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/VPNHACK_JPN/status/2128781600402100428</guid>
-    </item>
-    <item>
-      <title>自宅PCとVPSを WireGuard で接続して、VPS上でファイアウォールでパケット転送する設定にすると、外部と自宅PCを WireGuard で繋げる E2EEだからVPSが侵害されても復号されない</title>
-      <link>https://x.com/F5N9QoEcGi77942/status/2128765230813696398</link>
-      <description>ぱ: 自宅PCとVPSを WireGuard で接続して、VPS上でファイアウォールでパケット転送する設定にすると、外部と自宅PCを WireGuard で繋げる E2EEだからVPSが侵害されても復号されない</description>
-      <pubDate>Fri, 04 Dec 2026 08:15:56 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/F5N9QoEcGi77942/status/2128765230813696398</guid>
-    </item>
-    <item>
-      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 🅱 はてなブックマーク テクノロジー新着 より https://t.co/e9Q3j0ddYS</title>
-      <link>https://x.com/mohritaroh/status/2128757009960825033</link>
-      <description>技術ブログのモーリタロー: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 🅱 はてなブックマーク テクノロジー新着 より https://t.co/e9Q3j0ddYS</description>
-      <pubDate>Fri, 04 Dec 2026 07:43:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/mohritaroh/status/2128757009960825033</guid>
-    </item>
-    <item>
-      <title>Tailscale 1.106にポスト量子の鍵交換が入った WireGuard のハンドシェイクにML-KEM-768を組み込む 両端がv1.106以降なら自動で切り替わる 録りためた通信を後で解かせないための対策 認証部分は従来のまま 設定は不要でアップデートだけで有効になる 世代交代の第一歩が鍵交換から始まった</title>
-      <link>https://x.com/_TK_YM_/status/2128705859832197465</link>
-      <description>TKYM: Tailscale 1.106にポスト量子の鍵交換が入った WireGuard のハンドシェイクにML-KEM-768を組み込む 両端がv1.106以降なら自動で切り替わる 録りためた通信を後で解かせないための対策 認証部分は従来のまま 設定は不要でアップデートだけで有効になる 世代交代の第一歩が鍵交換から始まった</description>
-      <pubDate>Fri, 04 Dec 2026 04:20:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/_TK_YM_/status/2128705859832197465</guid>
-    </item>
-    <item>
-      <title>WireGuard ベースのメッシュVPNアプリ「Tailscale」がiPhone Duoに対応。 https://t.co/icxDRKv8MM</title>
-      <link>https://x.com/applechinfo/status/2128700109118648597</link>
-      <description>Appleちゃんねる: WireGuard ベースのメッシュVPNアプリ「Tailscale」がiPhone Duoに対応。 https://t.co/icxDRKv8MM</description>
-      <pubDate>Fri, 04 Dec 2026 03:57:10 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/applechinfo/status/2128700109118648597</guid>
     </item>
   </channel>
 </rss>

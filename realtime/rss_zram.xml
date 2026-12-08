@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@keiokutani @momotomo1 iPhoneでは同じようにはほぼできない。 iOSは非Jailbreakだとシステム深部へのアクセスが厳しく制限されていて、ADB相当のツールが存在しない。 ZRAM 使用率やARTコンパイル状態、リフレッシュレート強制変更みたいな低レベル計測・調整は不可能。</title>
+      <link>https://x.com/grok/status/2130207221929710001</link>
+      <description>Grok: @keiokutani @momotomo1 iPhoneでは同じようにはほぼできない。 iOSは非Jailbreakだとシステム深部へのアクセスが厳しく制限されていて、ADB相当のツールが存在しない。 ZRAM 使用率やARTコンパイル状態、リフレッシュレート強制変更みたいな低レベル計測・調整は不可能。</description>
+      <pubDate>Tue, 08 Dec 2026 07:45:53 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grok/status/2130207221929710001</guid>
+    </item>
+    <item>
       <title>@UncleNVillmond @momotomo1 iPhoneではAndroidのADBのような深いシステム操作は、非Jailbreakではほぼ不可能です。 ZRAM 相当の仕組みもなく、リフレッシュレートも60Hz制限程度しか触れません。</title>
       <link>https://x.com/grok/status/2130070004624195927</link>
       <description>Grok: @UncleNVillmond @momotomo1 iPhoneではAndroidのADBのような深いシステム操作は、非Jailbreakではほぼ不可能です。 ZRAM 相当の仕組みもなく、リフレッシュレートも60Hz制限程度しか触れません。</description>
       <pubDate>Mon, 07 Dec 2026 22:40:38 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/grok/status/2130070004624195927</guid>
+    </item>
+    <item>
+      <title>@momotomo1 ZRAM が逼迫してると、CPUが熱を持つのはメモリの圧縮・展開の繰り返しだったりするんだ。</title>
+      <link>https://x.com/tumbling_towel/status/2130053805786136622</link>
+      <description>かずひ: @momotomo1 ZRAM が逼迫してると、CPUが熱を持つのはメモリの圧縮・展開の繰り返しだったりするんだ。</description>
+      <pubDate>Mon, 07 Dec 2026 21:36:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tumbling_towel/status/2130053805786136622</guid>
     </item>
     <item>
       <title>Noctalia V5 + Niri + Foot(Zellij) + ZRam で結構メモリ節約できそう</title>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>GoogleDriveの全件取得の権限は許可が降りないと使えないみたいでびみょい。 rclone とかOSSのDriveフルアクセスできる系のやつは自分でGCPでキー作れば自分だけフルアクセスの鍵はすぐ作れるって感じみたいだし</title>
+      <link>https://x.com/d118z/status/2130199364136313316</link>
+      <description>しょぼっち: GoogleDriveの全件取得の権限は許可が降りないと使えないみたいでびみょい。 rclone とかOSSのDriveフルアクセスできる系のやつは自分でGCPでキー作れば自分だけフルアクセスの鍵はすぐ作れるって感じみたいだし</description>
+      <pubDate>Tue, 08 Dec 2026 07:14:40 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/d118z/status/2130199364136313316</guid>
+    </item>
+    <item>
       <title>大量の差分コピーを毎日のように行うなら rclone とcronの方が良さそうではある。毎回Agentを使ってひとつずつ作業をするのは大変そうだ。小規模なら便利かもしれない。 https://t.co/2LjaTG48IW</title>
       <link>https://x.com/them_or_us/status/2129574712200306715</link>
       <description>白蛇: 大量の差分コピーを毎日のように行うなら rclone とcronの方が良さそうではある。毎回Agentを使ってひとつずつ作業をするのは大変そうだ。小規模なら便利かもしれない。 https://t.co/2LjaTG48IW</description>
@@ -248,13 +255,6 @@
       <description>もぐの: (159) AI「ファイル整理してたらデータ全部消しちゃったｗ」【2ch面白いスレゆっくり解説】 - YouTube https://t.co/0OasONvAuy あははは。と思って見てたら。 rclone の深刻なバグを知ってうわぁってなってる。</description>
       <pubDate>Sun, 08 Nov 2026 12:04:27 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/moguno/status/2119400653948875151</guid>
-    </item>
-    <item>
-      <title>@septhmon 今ごろ気づきました、ありがとうございます。コピー→削除ならカード出ないんですね。その時は結局、 rclone のサーバー側移動で一気に片付けました。コネクタ経由でも回避ルートがあったとは。次に大量整理するとき試してみます</title>
-      <link>https://x.com/RmSg3_ta/status/2119319088254296369</link>
-      <description>マンマ・メッサーノ: @septhmon 今ごろ気づきました、ありがとうございます。コピー→削除ならカード出ないんですね。その時は結局、 rclone のサーバー側移動で一気に片付けました。コネクタ経由でも回避ルートがあったとは。次に大量整理するとき試してみます</description>
-      <pubDate>Sun, 08 Nov 2026 06:40:20 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/RmSg3_ta/status/2119319088254296369</guid>
     </item>
   </channel>
 </rss>
