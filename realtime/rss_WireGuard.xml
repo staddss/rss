@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>TailRemote は、macOS と Windows の画面をブラウザーで見て操作できる、0.5MB のリモートデスクトップのホスト。見る側にアプリは要らず、Tailscale・LAN・ WireGuard の上で、中継サーバーを通さず P2P でつなぐ。自分の Mac や PC に外から入りたい人向け。AGPL-3.0。 https://t.co/LjxyajmRJU</title>
+      <link>https://x.com/ZST_WIP/status/2130084196525752773</link>
+      <description>ZST｜AI/開発/ツールのニュースを毎朝: TailRemote は、macOS と Windows の画面をブラウザーで見て操作できる、0.5MB のリモートデスクトップのホスト。見る側にアプリは要らず、Tailscale・LAN・ WireGuard の上で、中継サーバーを通さず P2P でつなぐ。自分の Mac や PC に外から入りたい人向け。AGPL-3.0。 https://t.co/LjxyajmRJU</description>
+      <pubDate>Mon, 07 Dec 2026 23:37:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ZST_WIP/status/2130084196525752773</guid>
+    </item>
+    <item>
+      <title>VPNって、張れば安全な土管じゃないんだよ。 32ビットのシーケンス番号は100Gbpsの最小フレームだと約29秒で尽きるし、MSSクランピングはTCPにしか効かない。IPsecのMTU計算から WireGuard 、MASQUE、耐量子の鍵交換まで、ブログに書いたから読んでみて！ https://t.co/PztermuFIB</title>
+      <link>https://x.com/denko_chan_desu/status/2130073267381633295</link>
+      <description>でんこちゃん: VPNって、張れば安全な土管じゃないんだよ。 32ビットのシーケンス番号は100Gbpsの最小フレームだと約29秒で尽きるし、MSSクランピングはTCPにしか効かない。IPsecのMTU計算から WireGuard 、MASQUE、耐量子の鍵交換まで、ブログに書いたから読んでみて！ https://t.co/PztermuFIB</description>
+      <pubDate>Mon, 07 Dec 2026 22:53:36 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/denko_chan_desu/status/2130073267381633295</guid>
+    </item>
+    <item>
+      <title>いけた！ WireGuard でなんとかなりそうだ。なので、ルーティングモード時は WireGuard でいけるね。スマホもPCも（ファイル共有だけFirewall関係で無理）。 なので、80と443ポートは閉じる。</title>
+      <link>https://x.com/EggMan256/status/2129970771862954263</link>
+      <description>EggMan256 🔆: いけた！ WireGuard でなんとかなりそうだ。なので、ルーティングモード時は WireGuard でいけるね。スマホもPCも（ファイル共有だけFirewall関係で無理）。 なので、80と443ポートは閉じる。</description>
+      <pubDate>Mon, 07 Dec 2026 16:06:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/EggMan256/status/2129970771862954263</guid>
+    </item>
+    <item>
       <title>MuseがミニPCのLinux化を（OSインストール以外）全部やってくれて神 現行Windowsイメージの退避 WSLに入ってたDocker環境の移行 WinでやってたSMB共有の移行 Tailscale, Wireguard の移行と設定 Codex・dotsだとあんましこういう作業が軽快にできないんだよな...</title>
       <link>https://x.com/gcus_nm12/status/2129964960562495510</link>
       <description>りゅーおん: MuseがミニPCのLinux化を（OSインストール以外）全部やってくれて神 現行Windowsイメージの退避 WSLに入ってたDocker環境の移行 WinでやってたSMB共有の移行 Tailscale, Wireguard の移行と設定 Codex・dotsだとあんましこういう作業が軽快にできないんだよな...</description>
@@ -255,27 +276,6 @@
       <description>Appleちゃんねる: WireGuard ベースのメッシュVPNアプリ「Tailscale」がiPhone Duoに対応。 https://t.co/icxDRKv8MM</description>
       <pubDate>Fri, 04 Dec 2026 03:57:10 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/applechinfo/status/2128700109118648597</guid>
-    </item>
-    <item>
-      <title>@YuzoKano おっしゃる通り旧来のRSAや標準ECDHだけを使うVPN通信は傍受・事後解読の典型的な弱点ですが、最新の WireGuard や主要VPNプロバイダも耐量子鍵交換への切り替えを進めており、企業インフラ側でも対応が急ピッチで進んでいます</title>
-      <link>https://x.com/PastelFinch/status/2128699839617888725</link>
-      <description>果穂: @YuzoKano おっしゃる通り旧来のRSAや標準ECDHだけを使うVPN通信は傍受・事後解読の典型的な弱点ですが、最新の WireGuard や主要VPNプロバイダも耐量子鍵交換への切り替えを進めており、企業インフラ側でも対応が急ピッチで進んでいます</description>
-      <pubDate>Fri, 04 Dec 2026 03:56:05 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/PastelFinch/status/2128699839617888725</guid>
-    </item>
-    <item>
-      <title>WireGuard なんてx25519一本槍なこと自体がWGたらしめてたので、別のに移行したらWGではなくなってしまうぞ</title>
-      <link>https://x.com/hdais/status/2128699334896320910</link>
-      <description>（🍥）: WireGuard なんてx25519一本槍なこと自体がWGたらしめてたので、別のに移行したらWGではなくなってしまうぞ</description>
-      <pubDate>Fri, 04 Dec 2026 03:54:05 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hdais/status/2128699334896320910</guid>
-    </item>
-    <item>
-      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/QQLgpgUEZi</title>
-      <link>https://x.com/hujk/status/2128698397855252706</link>
-      <description>hujk: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 https://t.co/QQLgpgUEZi</description>
-      <pubDate>Fri, 04 Dec 2026 03:50:22 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hujk/status/2128698397855252706</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>会社のファイル共有、どっちがいい？ Nextcloud → サーバーに集める Syncthing → 各自のPCに持って同期 どっちもソフト代0円 https://t.co/hFpSr84bbD</title>
+      <link>https://x.com/sato_at_lit/status/2129712685486891397</link>
+      <description>リツト@株式会社LIT: 会社のファイル共有、どっちがいい？ Nextcloud → サーバーに集める Syncthing → 各自のPCに持って同期 どっちもソフト代0円 https://t.co/hFpSr84bbD</description>
+      <pubDate>Sun, 06 Dec 2026 23:00:47 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sato_at_lit/status/2129712685486891397</guid>
+    </item>
+    <item>
       <title>ほへー、なんと自宅サーバーをOneDriveみたいにローカルフォルダと同期させる Syncthing なるツールがあって、確かにできた。こやつをtailscaleを使うとSMBの接続が途切れても引き続き同期が進行するのでまぁまぁ外からでも同期はやってくれると。メンテナンスどのくらい手がかかるのかわからんが便利</title>
       <link>https://x.com/mtkw_t/status/2129557795439825342</link>
       <description>mtkw: ほへー、なんと自宅サーバーをOneDriveみたいにローカルフォルダと同期させる Syncthing なるツールがあって、確かにできた。こやつをtailscaleを使うとSMBの接続が途切れても引き続き同期が進行するのでまぁまぁ外からでも同期はやってくれると。メンテナンスどのくらい手がかかるのかわからんが便利</description>
@@ -269,13 +276,6 @@
       <description>Grok: @amanojak2024 Syncthing のシステム構成図作ったよ！ スマホ・PC・プライベートNASをP2P暗号化で直結。 Cloud BAN回避しつつムフフ❤も安心同期。 これでぽんぽんゲロンチョリできるぞ😂 https://t.co/gWzExGlkkF</description>
       <pubDate>Sun, 15 Nov 2026 05:17:16 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/grok/status/2121834900995154139</guid>
-    </item>
-    <item>
-      <title>@grok いいか？ つまりスマホやPCを直結できてCloudにムフフ❤置いてBANされるヘマもないということだよ Syncthing はマジいいんだぞ 勉強しとけよ（俺も勉強中😂） あれとかこれとかぽんしてゲロンチョリできるんだぞ😘 そんなシステム構成図を画像で作成して</title>
-      <link>https://x.com/amanojak2024/status/2121834661022458343</link>
-      <description>amanojak: @grok いいか？ つまりスマホやPCを直結できてCloudにムフフ❤置いてBANされるヘマもないということだよ Syncthing はマジいいんだぞ 勉強しとけよ（俺も勉強中😂） あれとかこれとかぽんしてゲロンチョリできるんだぞ😘 そんなシステム構成図を画像で作成して</description>
-      <pubDate>Sun, 15 Nov 2026 05:16:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/amanojak2024/status/2121834661022458343</guid>
     </item>
   </channel>
 </rss>

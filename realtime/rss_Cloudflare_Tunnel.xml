@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>【おうちサーバー最新検証】 今朝のVPN＆おうちサーバー走査を完了しました！ Tailscale v1.106の耐量子鍵交換や Cloudflare Tunnel 2026.12の最新挙動を検証し、自宅サーバー入門記事を最新化▼ https://t.co/tKarf68FCC #VPNハック #Tailscale</title>
+      <link>https://x.com/VPNHACK_JPN/status/2130079855828176939</link>
+      <description>空野シオン｜VPNハック: 【おうちサーバー最新検証】 今朝のVPN＆おうちサーバー走査を完了しました！ Tailscale v1.106の耐量子鍵交換や Cloudflare Tunnel 2026.12の最新挙動を検証し、自宅サーバー入門記事を最新化▼ https://t.co/tKarf68FCC #VPNハック #Tailscale</description>
+      <pubDate>Mon, 07 Dec 2026 23:19:47 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/VPNHACK_JPN/status/2130079855828176939</guid>
+    </item>
+    <item>
+      <title>GeminiでMCP接続機能使えるようになっていたからOAuthきちんと作って Cloudflare Tunnel 経由で公開して見事ツールコール成功したので勝ち これでGeminiチャット枠でゴリゴリ開発できるね https://t.co/klDXUeop8s</title>
+      <link>https://x.com/khu/status/2129980872346812486</link>
+      <description>kenhou: GeminiでMCP接続機能使えるようになっていたからOAuthきちんと作って Cloudflare Tunnel 経由で公開して見事ツールコール成功したので勝ち これでGeminiチャット枠でゴリゴリ開発できるね https://t.co/klDXUeop8s</description>
+      <pubDate>Mon, 07 Dec 2026 16:46:27 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/khu/status/2129980872346812486</guid>
+    </item>
+    <item>
       <title>2️⃣ hermes-plugin-adb-tunnel（Apache-2.0） NAT配下のAndroidへVPSから接続するReverse SSHトンネル。 ・OS sshd 変更不要（Python組み込みSSHv2） ・ Cloudflare Tunnel wss://対応 ・LTE切替時0ms Eviction ・非root(UID2000)&amp;provision-usb対応 https://t.co/WxnlKcTRvI</title>
       <link>https://x.com/kamihicouki/status/2129962518273761615</link>
       <description>Nishikawa Daisaku: 2️⃣ hermes-plugin-adb-tunnel（Apache-2.0） NAT配下のAndroidへVPSから接続するReverse SSHトンネル。 ・OS sshd 変更不要（Python組み込みSSHv2） ・ Cloudflare Tunnel wss://対応 ・LTE切替時0ms Eviction ・非root(UID2000)&amp;provision-usb対応 https://t.co/WxnlKcTRvI</description>
@@ -262,20 +276,6 @@
       <description>びりある#全財産DeFi@𝐜𝐫𝐲𝐩𝐭𝐨𝐠𝐫𝐚𝐩𝐡𝐞𝐫: サーバー監視用にBeszelってのを入れてみたけど、かなりいい感じ。ワンライナーで導入も簡単だし、サーバーとの通信は公開鍵認証でやってくれるから、外部の公開サーバとも安心して通信できる。 おうちのルーターLinuxを Cloudflare Tunnel 経由で公開して自分専用のダッシュボードを作っちゃった。 https://t.co/RSbuKx12Ua</description>
       <pubDate>Sat, 28 Nov 2026 04:54:52 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/visvirial/status/2126540305084432786</guid>
-    </item>
-    <item>
-      <title>【支援士R5のPコネクター、実体は Cloudflare Tunnel 】 社内FWのインバウンドポートを全閉にしたまま、社内から外向きのトンネルを張ってリモートアクセスを通す仕組み。試験の丸暗記で止めるのは惜しいので、通信構造とゼロトラスト実務の対応を図解で整理しました。 https://t.co/dVexBZjEnd https://t.co/RNidxaCmtd</title>
-      <link>https://x.com/ai_biz_office/status/2126164012182434238</link>
-      <description>有紗｜Antigravity×Gemini4個人開発工房 Jet Studio: 【支援士R5のPコネクター、実体は Cloudflare Tunnel 】 社内FWのインバウンドポートを全閉にしたまま、社内から外向きのトンネルを張ってリモートアクセスを通す仕組み。試験の丸暗記で止めるのは惜しいので、通信構造とゼロトラスト実務の対応を図解で整理しました。 https://t.co/dVexBZjEnd https://t.co/RNidxaCmtd</description>
-      <pubDate>Fri, 27 Nov 2026 03:59:37 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ai_biz_office/status/2126164012182434238</guid>
-    </item>
-    <item>
-      <title>@yksr_melt https://t.co/gIg1XybgRL Cloudflare Tunnel errorで止まってるみたいです 意図的に止めてるのであればすいません🙏</title>
-      <link>https://x.com/neruha_jp/status/2126136599234884025</link>
-      <description>neruha: @yksr_melt https://t.co/gIg1XybgRL Cloudflare Tunnel errorで止まってるみたいです 意図的に止めてるのであればすいません🙏</description>
-      <pubDate>Fri, 27 Nov 2026 02:10:41 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/neruha_jp/status/2126136599234884025</guid>
     </item>
   </channel>
 </rss>
