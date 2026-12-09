@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Googlebook%22</link>
     <description>Latest search results for '"Googlebook"' on Yahoo! Realtime Search</description>
     <item>
-      <title>Android上でSAI2を動かすやつ ARM64系SoCだけじゃなくてx86_64系でも動くようにしたので Googlebook OS上でも動作している たぶんChromebook上でも動くんじゃないかと思うんだけど、ペン先の描画遅延がどうなるか？ https://t.co/3DzmhaNJiG https://t.co/VoMn8UkuQR</title>
-      <link>https://x.com/osakanataro2/status/2130480987301884080</link>
-      <description>OSAKANA TARO: Android上でSAI2を動かすやつ ARM64系SoCだけじゃなくてx86_64系でも動くようにしたので Googlebook OS上でも動作している たぶんChromebook上でも動くんじゃないかと思うんだけど、ペン先の描画遅延がどうなるか？ https://t.co/3DzmhaNJiG https://t.co/VoMn8UkuQR</description>
-      <pubDate>Wed, 09 Dec 2026 01:53:44 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/osakanataro2/status/2130480987301884080</guid>
+      <title>Googlebook の Chrome にアップデートが来たから 159 になるかと思ったんだけど、Chrome 158.0.8127.125 へのマイナーアップデートだった…</title>
+      <link>https://x.com/Helen_Tech/status/2130518696691130652</link>
+      <description>おむらまさひで(HelenTech): Googlebook の Chrome にアップデートが来たから 159 になるかと思ったんだけど、Chrome 158.0.8127.125 へのマイナーアップデートだった…</description>
+      <pubDate>Wed, 09 Dec 2026 04:23:35 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Helen_Tech/status/2130518696691130652</guid>
+    </item>
+    <item>
+      <title>うーん、画面の大きな Lenovo Googlebook のほうが見やすくて楽ではあるけど、Dell XPS Googlebook でもなんとかなるし、軽い・小さいから扱いやすくていいんだよね。</title>
+      <link>https://x.com/Helen_Tech/status/2130517568301793741</link>
+      <description>おむらまさひで(HelenTech): うーん、画面の大きな Lenovo Googlebook のほうが見やすくて楽ではあるけど、Dell XPS Googlebook でもなんとかなるし、軽い・小さいから扱いやすくていいんだよね。</description>
+      <pubDate>Wed, 09 Dec 2026 04:19:06 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Helen_Tech/status/2130517568301793741</guid>
+    </item>
+    <item>
+      <title>なお、うちの Googlebook OSマシンはSurface Pro 7です https://t.co/WVhxvTxGaQ</title>
+      <link>https://x.com/osakanataro2/status/2130491731334570119</link>
+      <description>OSAKANA TARO: なお、うちの Googlebook OSマシンはSurface Pro 7です https://t.co/WVhxvTxGaQ</description>
+      <pubDate>Wed, 09 Dec 2026 02:36:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/osakanataro2/status/2130491731334570119</guid>
     </item>
     <item>
       <title>そうだ、 Googlebook でファイルを選択するとき、複数選択を Shift + カーソルで一括選択しても、ちゃんと◯個選択中と表示されているのに選択されたと見なされない。複数選択するときは Ctrl + クリックを使う必要がある。修正されないかな。 # Googlebook</title>
@@ -262,20 +276,6 @@
       <description>おむらまさひで(HelenTech): 明後日、東京に行くんだけども、Dell XPS Googlebook を持っていこうかな〜</description>
       <pubDate>Sun, 06 Dec 2026 12:39:08 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Helen_Tech/status/2129556244444963187</guid>
-    </item>
-    <item>
-      <title>GrokbotがXに統合されたのありがたい。 Googlebook でも使えるようになった。 チャットから使える。 グループも表示。 https://t.co/4kB6HSoYzu</title>
-      <link>https://x.com/pcefancom/status/2129542863914733613</link>
-      <description>タケイマコト: GrokbotがXに統合されたのありがたい。 Googlebook でも使えるようになった。 チャットから使える。 グループも表示。 https://t.co/4kB6HSoYzu</description>
-      <pubDate>Sun, 06 Dec 2026 11:45:58 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/pcefancom/status/2129542863914733613</guid>
-    </item>
-    <item>
-      <title>老眼が進んで8インチタブでA4サイズの電子書籍みるのがつらくなってきたので surface pro7に Googlebook OS 入れて使い始め バッテリー消費が高いなぁ…と調べたら省電力系が上手く動いてなかった</title>
-      <link>https://x.com/osakanataro2/status/2129481432582222030</link>
-      <description>OSAKANA TARO: 老眼が進んで8インチタブでA4サイズの電子書籍みるのがつらくなってきたので surface pro7に Googlebook OS 入れて使い始め バッテリー消費が高いなぁ…と調べたら省電力系が上手く動いてなかった</description>
-      <pubDate>Sun, 06 Dec 2026 07:41:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/osakanataro2/status/2129481432582222030</guid>
     </item>
   </channel>
 </rss>
