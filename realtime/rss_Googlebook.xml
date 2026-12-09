@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Googlebook%22</link>
     <description>Latest search results for '"Googlebook"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Android上でSAI2を動かすやつ ARM64系SoCだけじゃなくてx86_64系でも動くようにしたので Googlebook OS上でも動作している たぶんChromebook上でも動くんじゃないかと思うんだけど、ペン先の描画遅延がどうなるか？ https://t.co/3DzmhaNJiG https://t.co/VoMn8UkuQR</title>
+      <link>https://x.com/osakanataro2/status/2130480987301884080</link>
+      <description>OSAKANA TARO: Android上でSAI2を動かすやつ ARM64系SoCだけじゃなくてx86_64系でも動くようにしたので Googlebook OS上でも動作している たぶんChromebook上でも動くんじゃないかと思うんだけど、ペン先の描画遅延がどうなるか？ https://t.co/3DzmhaNJiG https://t.co/VoMn8UkuQR</description>
+      <pubDate>Wed, 09 Dec 2026 01:53:44 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/osakanataro2/status/2130480987301884080</guid>
+    </item>
+    <item>
       <title>そうだ、 Googlebook でファイルを選択するとき、複数選択を Shift + カーソルで一括選択しても、ちゃんと◯個選択中と表示されているのに選択されたと見なされない。複数選択するときは Ctrl + クリックを使う必要がある。修正されないかな。 # Googlebook</title>
       <link>https://x.com/Helen_Tech/status/2130464777130672283</link>
       <description>おむらまさひで(HelenTech): そうだ、 Googlebook でファイルを選択するとき、複数選択を Shift + カーソルで一括選択しても、ちゃんと◯個選択中と表示されているのに選択されたと見なされない。複数選択するときは Ctrl + クリックを使う必要がある。修正されないかな。 # Googlebook</description>
@@ -269,13 +276,6 @@
       <description>OSAKANA TARO: 老眼が進んで8インチタブでA4サイズの電子書籍みるのがつらくなってきたので surface pro7に Googlebook OS 入れて使い始め バッテリー消費が高いなぁ…と調べたら省電力系が上手く動いてなかった</description>
       <pubDate>Sun, 06 Dec 2026 07:41:52 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/osakanataro2/status/2129481432582222030</guid>
-    </item>
-    <item>
-      <title>タッチ向けAndroidゲームを、 Googlebook のゲームパッドで操作できます。画面のタップへ割り当てます。反映は順次で、日本の開始日は未確認。触らず遊びたい人には便利かも。 公式発表（12/5時点） https://t.co/EVmlcdSBWL https://t.co/pRKspjTuJb</title>
-      <link>https://x.com/kurashi_digi/status/2129477695146786859</link>
-      <description>くらしのデジタル便｜AI・スマホ・アプリ: タッチ向けAndroidゲームを、 Googlebook のゲームパッドで操作できます。画面のタップへ割り当てます。反映は順次で、日本の開始日は未確認。触らず遊びたい人には便利かも。 公式発表（12/5時点） https://t.co/EVmlcdSBWL https://t.co/pRKspjTuJb</description>
-      <pubDate>Sun, 06 Dec 2026 07:27:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kurashi_digi/status/2129477695146786859</guid>
     </item>
   </channel>
 </rss>
