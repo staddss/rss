@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>cloudflare tunnel だとすれば合点がいくが</title>
+      <link>https://x.com/DNFH_jp/status/2130457598604570898</link>
+      <description>DNFH: cloudflare tunnel だとすれば合点がいくが</description>
+      <pubDate>Wed, 09 Dec 2026 00:20:48 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/DNFH_jp/status/2130457598604570898</guid>
+    </item>
+    <item>
+      <title>@stardustosusi シグナリングはhttpの上で行われるので、 cloudflare tunnel で直接外に出すのもおすすめです！</title>
+      <link>https://x.com/Reto9900TN/status/2130264537521918062</link>
+      <description>RetoRuto9900K: @stardustosusi シグナリングはhttpの上で行われるので、 cloudflare tunnel で直接外に出すのもおすすめです！</description>
+      <pubDate>Tue, 08 Dec 2026 11:33:38 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Reto9900TN/status/2130264537521918062</guid>
+    </item>
+    <item>
       <title>tailscale funnelだとweb版geminiからMCPが死にまくりなのは既知だと思うけど、 Cloudflare Tunnel だと全然切れない。というか最初にスキルメンションすらいらないくらい(要検証?)</title>
       <link>https://x.com/lighter_mt/status/2130248140498539006</link>
       <description>らいたー: tailscale funnelだとweb版geminiからMCPが死にまくりなのは既知だと思うけど、 Cloudflare Tunnel だと全然切れない。というか最初にスキルメンションすらいらないくらい(要検証?)</description>
@@ -262,20 +276,6 @@
       <description>Awe Morris: @SeahalJa Cloudflare Tunnel が好きです。でも世間的にはTailscaleなのかも。</description>
       <pubDate>Sun, 29 Nov 2026 23:19:31 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/awe_morris/status/2127180685194784916</guid>
-    </item>
-    <item>
-      <title>「 Cloudflare Tunnel あれば固定IPいらんやん！」と思って調べたら、SSHは手元のPCにもcloudflared入れる必要あった。 でも一回設定すれば終わりだし、ポートを世界に晒さなくていい安心感の方がでかい。 固定IP代を払い続ける理由、なくなりました🥲</title>
-      <link>https://x.com/dT________Tb/status/2126976009157374334</link>
-      <description>あきゆき: 「 Cloudflare Tunnel あれば固定IPいらんやん！」と思って調べたら、SSHは手元のPCにもcloudflared入れる必要あった。 でも一回設定すれば終わりだし、ポートを世界に晒さなくていい安心感の方がでかい。 固定IP代を払い続ける理由、なくなりました🥲</description>
-      <pubDate>Sun, 29 Nov 2026 09:46:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/dT________Tb/status/2126976009157374334</guid>
-    </item>
-    <item>
-      <title>自宅LLM（DSH）に外から繋ぐのにTailscaleや Cloudflare Tunnel , Accessが人気だけど、前者はVPNなので、本来Web完結する技術スタックには入れたくない。 後者は暗号化をCFが終端するためCFに平文見えちゃうのが嫌だったので、純粋なWebのエンドツーエンド暗号化をVPSが中継する感じにしてる</title>
-      <link>https://x.com/hir0ctave/status/2126874321314599173</link>
-      <description>ひろ / hir0ctave: 自宅LLM（DSH）に外から繋ぐのにTailscaleや Cloudflare Tunnel , Accessが人気だけど、前者はVPNなので、本来Web完結する技術スタックには入れたくない。 後者は暗号化をCFが終端するためCFに平文見えちゃうのが嫌だったので、純粋なWebのエンドツーエンド暗号化をVPSが中継する感じにしてる</description>
-      <pubDate>Sun, 29 Nov 2026 03:02:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hir0ctave/status/2126874321314599173</guid>
     </item>
   </channel>
 </rss>
