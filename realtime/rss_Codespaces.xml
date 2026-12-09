@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Codespaces%22</link>
     <description>Latest search results for '"Codespaces"' on Yahoo! Realtime Search</description>
     <item>
+      <title>GitHub Codespaces にLinuxデスクトップとMCPを置いてみた話。無料のクラウドに置いて、ハマりどころ5つも書きました。 https://t.co/kGiUTE56d5 #情シス #社内SE #AI活用 #生成AI #Muse</title>
+      <link>https://x.com/nkekekekekeken/status/2130634320004215053</link>
+      <description>けん: GitHub Codespaces にLinuxデスクトップとMCPを置いてみた話。無料のクラウドに置いて、ハマりどころ5つも書きました。 https://t.co/kGiUTE56d5 #情シス #社内SE #AI活用 #生成AI #Muse</description>
+      <pubDate>Wed, 09 Dec 2026 12:03:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nkekekekekeken/status/2130634320004215053</guid>
+    </item>
+    <item>
       <title>【新着記事】GitHub Codespaces vs Gitpod vs AWS Cloud9：用途別の選び方・PoC手順と運用チェックリスト（エンジニア向け） https://t.co/PUymPz7XpC #エンジニア #ChatGPT #AI</title>
       <link>https://x.com/NearEngi/status/2130455272489435284</link>
       <description>EngiNear: 【新着記事】GitHub Codespaces vs Gitpod vs AWS Cloud9：用途別の選び方・PoC手順と運用チェックリスト（エンジニア向け） https://t.co/PUymPz7XpC #エンジニア #ChatGPT #AI</description>
       <pubDate>Wed, 09 Dec 2026 00:11:33 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NearEngi/status/2130455272489435284</guid>
+    </item>
+    <item>
+      <title>Androidアプリを、GitHub Codespaces とClaude Codeで作った環境の話です。ブラウザだけで作れる設定と、つまずいた点をまとめました。 https://t.co/Tko4TBzCXM</title>
+      <link>https://x.com/studioclan_app/status/2130256087647662373</link>
+      <description>STUDIO CLAN: Androidアプリを、GitHub Codespaces とClaude Codeで作った環境の話です。ブラウザだけで作れる設定と、つまずいた点をまとめました。 https://t.co/Tko4TBzCXM</description>
+      <pubDate>Tue, 08 Dec 2026 11:00:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/studioclan_app/status/2130256087647662373</guid>
     </item>
     <item>
       <title>【新着記事】結論ファーストで選ぶクラウドIDE：GitHub Codespaces ・Gitpod・AWS Cloud9 の最短導入ガイド（PoCテンプレ付） https://t.co/WkxkoYjLpV #エンジニア #ChatGPT #AI</title>
@@ -262,20 +276,6 @@
       <description>きなこPDF: 3位 GitHub Codespaces （公式確認済み） 月120コア時間まで無料です。GitHubアカウントがあればそのまま使えて、カードを登録していなければ上限で止まるだけなので安心です。 ブラウザで開く開発環境なので、Chromebookでもテストや開発ができます。</description>
       <pubDate>Sat, 21 Nov 2026 00:24:33 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kinakopdf/status/2123935563216797852</guid>
-    </item>
-    <item>
-      <title>Museに調べてもらった、無料で使えるクラウドサービスのランキングです。実験用マシン探しの参考にどうぞ。 1位 InstaBox 2位 Altare 3位 GitHub Codespaces 4位 Oracle Cloud 5位 Simular Box 特徴はこの下につなげます。 #クラウド #無料 #AI活用</title>
-      <link>https://x.com/kinakopdf/status/2123935557080563890</link>
-      <description>きなこPDF: Museに調べてもらった、無料で使えるクラウドサービスのランキングです。実験用マシン探しの参考にどうぞ。 1位 InstaBox 2位 Altare 3位 GitHub Codespaces 4位 Oracle Cloud 5位 Simular Box 特徴はこの下につなげます。 #クラウド #無料 #AI活用</description>
-      <pubDate>Sat, 21 Nov 2026 00:24:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kinakopdf/status/2123935557080563890</guid>
-    </item>
-    <item>
-      <title>【新着記事】クラウドIDE比較： Codespaces ・Gitpod・Cloud9 の選び方と導入手順（PoCチェックリスト付き） https://t.co/wdDDKMnrUo #エンジニア #ChatGPT #AI</title>
-      <link>https://x.com/NearEngi/status/2123932250613948782</link>
-      <description>EngiNear: 【新着記事】クラウドIDE比較： Codespaces ・Gitpod・Cloud9 の選び方と導入手順（PoCチェックリスト付き） https://t.co/wdDDKMnrUo #エンジニア #ChatGPT #AI</description>
-      <pubDate>Sat, 21 Nov 2026 00:11:23 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NearEngi/status/2123932250613948782</guid>
     </item>
   </channel>
 </rss>

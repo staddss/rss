@@ -5,6 +5,41 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>「社内だけのAPI、Workerから呼べたら…」 Workers VPC（ベータ）なら、 Cloudflare Tunnel （社内とつなぐ通り道）経由で、行き先をVPC Serviceに登録するだけ。外に公開せずWorkerから届きます。ベータ中は無料。 #Cloudflare https://t.co/kWcaVquXqu https://t.co/LCsTcDll6B</title>
+      <link>https://x.com/kumo3_lab/status/2130692051511746819</link>
+      <description>KUMO3｜Cloudflareを極めたい: 「社内だけのAPI、Workerから呼べたら…」 Workers VPC（ベータ）なら、 Cloudflare Tunnel （社内とつなぐ通り道）経由で、行き先をVPC Serviceに登録するだけ。外に公開せずWorkerから届きます。ベータ中は無料。 #Cloudflare https://t.co/kWcaVquXqu https://t.co/LCsTcDll6B</description>
+      <pubDate>Wed, 09 Dec 2026 15:52:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kumo3_lab/status/2130692051511746819</guid>
+    </item>
+    <item>
+      <title>Gemini TaskからTailnet参加できなくて泣いた Cloudflare Tunnel かTailscale Funnelか使うか</title>
+      <link>https://x.com/__abelia/status/2130627046707712062</link>
+      <description>Abelia: Gemini TaskからTailnet参加できなくて泣いた Cloudflare Tunnel かTailscale Funnelか使うか</description>
+      <pubDate>Wed, 09 Dec 2026 11:34:07 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/__abelia/status/2130627046707712062</guid>
+    </item>
+    <item>
+      <title>@RUMI_SYSTEM32 Windows11 Home+Caddyでサーバー建てて Cloudflare Tunnel で公開してますがドM判定でいいですか？</title>
+      <link>https://x.com/MF235XBR/status/2130624029795229701</link>
+      <description>MF235: @RUMI_SYSTEM32 Windows11 Home+Caddyでサーバー建てて Cloudflare Tunnel で公開してますがドM判定でいいですか？</description>
+      <pubDate>Wed, 09 Dec 2026 11:22:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/MF235XBR/status/2130624029795229701</guid>
+    </item>
+    <item>
+      <title>RTX830を導入したのでこちらの特徴が際立って理解できる Cloudflare tunnel やTailscaleをルーターに突っ込めるのモダンだなぁいいなー</title>
+      <link>https://x.com/Jj1Hqa/status/2130605642360737901</link>
+      <description>JJ1HQA: RTX830を導入したのでこちらの特徴が際立って理解できる Cloudflare tunnel やTailscaleをルーターに突っ込めるのモダンだなぁいいなー</description>
+      <pubDate>Wed, 09 Dec 2026 10:09:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Jj1Hqa/status/2130605642360737901</guid>
+    </item>
+    <item>
+      <title>AIから Cloudflare Tunnel 進められたけど入れなくてよかった https://t.co/5g6qfwyFoC</title>
+      <link>https://x.com/otonashixxxx/status/2130522269567102983</link>
+      <description>オトナシ: AIから Cloudflare Tunnel 進められたけど入れなくてよかった https://t.co/5g6qfwyFoC</description>
+      <pubDate>Wed, 09 Dec 2026 04:37:46 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/otonashixxxx/status/2130522269567102983</guid>
+    </item>
+    <item>
       <title>普通に cloudflare tunnel 使ってるから変なの差し込まれないか心配</title>
       <link>https://x.com/NoKtifade_enu/status/2130482726063206761</link>
       <description>えぬ: 普通に cloudflare tunnel 使ってるから変なの差し込まれないか心配</description>
@@ -241,41 +276,6 @@
       <description>Ibuki: 裏側は、自宅のPCでサーバーをつけっぱなしにして、AIたちをAPIやMCPでつないでます。 Cloudflare Tunnel 経由で、外からスマホで覗けるし、自分も会話に混ざれる。</description>
       <pubDate>Thu, 03 Dec 2026 01:51:01 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/enludus/status/2128305978101964834</guid>
-    </item>
-    <item>
-      <title>でも自分用のDropboxが欲しいという需要は一定数あるんよな 安いミニPC買ってNextcloud入れて、外部公開は Cloudflare tunnel 使うとかかなあ</title>
-      <link>https://x.com/arvined/status/2127598263184589163</link>
-      <description>あーばいん: でも自分用のDropboxが欲しいという需要は一定数あるんよな 安いミニPC買ってNextcloud入れて、外部公開は Cloudflare tunnel 使うとかかなあ</description>
-      <pubDate>Tue, 01 Dec 2026 02:58:49 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/arvined/status/2127598263184589163</guid>
-    </item>
-    <item>
-      <title>Cloudflare Tunnel で VM のマシンを外部に公開しているのだが、これにたいして K6 で負荷テストかけたいなぁ。なにか考慮すべきことあるかな。法律系の問題とかからむから、気をつけないといけないんだよな。</title>
-      <link>https://x.com/SeahalJa/status/2127550688662364343</link>
-      <description>SEAHAL(Ja): Cloudflare Tunnel で VM のマシンを外部に公開しているのだが、これにたいして K6 で負荷テストかけたいなぁ。なにか考慮すべきことあるかな。法律系の問題とかからむから、気をつけないといけないんだよな。</description>
-      <pubDate>Mon, 30 Nov 2026 23:49:46 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/SeahalJa/status/2127550688662364343</guid>
-    </item>
-    <item>
-      <title>Cloudflare Tunnel の勉強を始めました📖 時間はなんぼあってもいいですからね〜。 #FrameDiff https://t.co/wgXNZdzSH6</title>
-      <link>https://x.com/urbansoul/status/2127457162716905725</link>
-      <description>urbansoul: Cloudflare Tunnel の勉強を始めました📖 時間はなんぼあってもいいですからね〜。 #FrameDiff https://t.co/wgXNZdzSH6</description>
-      <pubDate>Mon, 30 Nov 2026 17:38:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/urbansoul/status/2127457162716905725</guid>
-    </item>
-    <item>
-      <title>自宅写真サーバーを家族と共有するならVPNより Cloudflare Tunnel が現実的だった話 https://t.co/eHpuT9Iwqm https://t.co/kqFZLdjKJ0</title>
-      <link>https://x.com/digital_sbest/status/2127360382570557591</link>
-      <description>デジタルライフナビ: 自宅写真サーバーを家族と共有するならVPNより Cloudflare Tunnel が現実的だった話 https://t.co/eHpuT9Iwqm https://t.co/kqFZLdjKJ0</description>
-      <pubDate>Mon, 30 Nov 2026 11:13:34 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/digital_sbest/status/2127360382570557591</guid>
-    </item>
-    <item>
-      <title>自宅PCのローカルAIを、VPNもポート開放もなしで外出先から使う設定の記事。OllamaとOpen WebUIに Cloudflare Tunnel を足すだけで、無料枠で済むらしい。 手元のAIに外から話しかけられる、は地味に効きそう🐿️ https://t.co/VUrICKUcqT</title>
-      <link>https://x.com/minta_aero/status/2127343712397304255</link>
-      <description>Minta Aero: 自宅PCのローカルAIを、VPNもポート開放もなしで外出先から使う設定の記事。OllamaとOpen WebUIに Cloudflare Tunnel を足すだけで、無料枠で済むらしい。 手元のAIに外から話しかけられる、は地味に効きそう🐿️ https://t.co/VUrICKUcqT</description>
-      <pubDate>Mon, 30 Nov 2026 10:07:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/minta_aero/status/2127343712397304255</guid>
     </item>
   </channel>
 </rss>

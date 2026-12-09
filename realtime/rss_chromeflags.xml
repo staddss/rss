@@ -243,20 +243,6 @@
       <guid isPermaLink="true">https://x.com/vuitton_tenbai/status/2120322286280642588</guid>
     </item>
     <item>
-      <title>Chromeブラウザがアップデートしたら拡張機能のホバーカード（アクセス権がうんたん）が消えずに、しかもクソデカ表示されるので chrome :// flags / Extensions Menu Access Control #extensions-menu-access-control を Disable にすることでもとに戻した。 こんなクソUIを作ったバカの顔が見たいわ</title>
-      <link>https://x.com/ppp200x/status/2119832260241400201</link>
-      <description>KINA: Chromeブラウザがアップデートしたら拡張機能のホバーカード（アクセス権がうんたん）が消えずに、しかもクソデカ表示されるので chrome :// flags / Extensions Menu Access Control #extensions-menu-access-control を Disable にすることでもとに戻した。 こんなクソUIを作ったバカの顔が見たいわ</description>
-      <pubDate>Mon, 09 Nov 2026 16:39:30 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ppp200x/status/2119832260241400201</guid>
-    </item>
-    <item>
-      <title>Chromeアプリのアップデートで下に「質問する」「タブ」「全てのタブ」のエリアが出現して画面が狭くなる問題の解決法 Chromeのアドレスバーに「 chrome :// flags 」と入力してアクセス →出てきたページで「ChromeNextIa」を検索し、「Disabled」を選択 →Chromeを再起動 https://t.co/BuLjp95nAU</title>
-      <link>https://x.com/me_2ki/status/2119600136691314896</link>
-      <description>美月もも: Chromeアプリのアップデートで下に「質問する」「タブ」「全てのタブ」のエリアが出現して画面が狭くなる問題の解決法 Chromeのアドレスバーに「 chrome :// flags 」と入力してアクセス →出てきたページで「ChromeNextIa」を検索し、「Disabled」を選択 →Chromeを再起動 https://t.co/BuLjp95nAU</description>
-      <pubDate>Mon, 09 Nov 2026 01:17:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/me_2ki/status/2119600136691314896</guid>
-    </item>
-    <item>
       <title>iOS版Chromeで戻るボタンが上に移動して使いにくいと思ってたやつ、隠し設定で元に戻せた！ アドレスに下記入力して開いた画面で、ChromeNextIaをDisabledに変更してアプリ再起動 chrome :// flags /#chrome-next-ia ちなみにこの設定に勝手になってる人とそうじゃない人といるみたい https://t.co/XKATAfmgZD</title>
       <link>https://x.com/awd4wd/status/2112361500627341540</link>
       <description>こ〜け: iOS版Chromeで戻るボタンが上に移動して使いにくいと思ってたやつ、隠し設定で元に戻せた！ アドレスに下記入力して開いた画面で、ChromeNextIaをDisabledに変更してアプリ再起動 chrome :// flags /#chrome-next-ia ちなみにこの設定に勝手になってる人とそうじゃない人といるみたい https://t.co/XKATAfmgZD</description>
@@ -276,6 +262,13 @@
       <description>さらしる: 備忘録 chromeの右クリックのGeminiに相談を消す方法 chrome :// flags でGlicを検索してDisabledにして再起動</description>
       <pubDate>Fri, 10 Jul 2026 02:48:47 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sarasiru/status/2075411887454556649</guid>
+    </item>
+    <item>
+      <title>Google Chromeの右クリックから「Geminiに相談」をOFFにする方法 1. chrome :// flags にアクセス 2.「glic」を探して無効(Disabled) ブラウザ再起動 3. 右クリックメニューから[Geminiに相談]が削除される https://t.co/sbbAhuHqG8</title>
+      <link>https://x.com/cotodaman/status/2065536945976140248</link>
+      <description>ことだま: Google Chromeの右クリックから「Geminiに相談」をOFFにする方法 1. chrome :// flags にアクセス 2.「glic」を探して無効(Disabled) ブラウザ再起動 3. 右クリックメニューから[Geminiに相談]が削除される https://t.co/sbbAhuHqG8</description>
+      <pubDate>Fri, 12 Jun 2026 20:49:18 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/cotodaman/status/2065536945976140248</guid>
     </item>
   </channel>
 </rss>

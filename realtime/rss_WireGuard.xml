@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>スマホからでも WireGuard 経由で全てのサーバーにアクセスできるようになったから、しばらくこれで様子見るか。 ホンマは買ってきたRZ6（vPro対応）でUbuntu＋SoftetherでL2 VPN構築しようと思ったけど…</title>
+      <link>https://x.com/EggMan256/status/2130618926640034044</link>
+      <description>EggMan256 🔆: スマホからでも WireGuard 経由で全てのサーバーにアクセスできるようになったから、しばらくこれで様子見るか。 ホンマは買ってきたRZ6（vPro対応）でUbuntu＋SoftetherでL2 VPN構築しようと思ったけど…</description>
+      <pubDate>Wed, 09 Dec 2026 11:01:51 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/EggMan256/status/2130618926640034044</guid>
+    </item>
+    <item>
       <title>【Amazonで話題】＜評価数100件超＞GL.iNet WiFi6 トラベル ルーター VPN 無線LANルーター 2.5Gbps WANポート ギガビット AdGuard Home |VPN Client |OpenVPN | Wireguard … 🗃️パソコン・周辺機器 » 無線LAN・ネットワーク機器 » 無線・有線LANルーター ＜広告＞ https://t.co/N9CrPnrwSq</title>
       <link>https://x.com/dIRcSXym9/status/2130576180226957610</link>
       <description>恋愛禁止: 【Amazonで話題】＜評価数100件超＞GL.iNet WiFi6 トラベル ルーター VPN 無線LANルーター 2.5Gbps WANポート ギガビット AdGuard Home |VPN Client |OpenVPN | Wireguard … 🗃️パソコン・周辺機器 » 無線LAN・ネットワーク機器 » 無線・有線LANルーター ＜広告＞ https://t.co/N9CrPnrwSq</description>
       <pubDate>Wed, 09 Dec 2026 08:12:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/dIRcSXym9/status/2130576180226957610</guid>
+    </item>
+    <item>
+      <title>wireguard のセットアップするの忘れてた。 時間ある時にやらないとな。</title>
+      <link>https://x.com/agisay/status/2130571753386860759</link>
+      <description>あぎさい: wireguard のセットアップするの忘れてた。 時間ある時にやらないとな。</description>
+      <pubDate>Wed, 09 Dec 2026 07:54:24 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/agisay/status/2130571753386860759</guid>
     </item>
     <item>
       <title>@kumoha683 普通に保守回線と変わらんような... それか WireGuard を使ってる仕組みとかでもええのかなぁと思ったり。</title>
@@ -262,20 +276,6 @@
       <description>鈴緒さん: @Keelfar @realNyarime 但據說 WireGuard 在大陸很容易被屏蔽的、我上次由回大陸只要不用香港卡Tailscale 就已經不能用了 大陸的人通常在說用別的protocol隠閉性會比 WireGuard 好</description>
       <pubDate>Fri, 04 Dec 2026 19:50:18 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/leokochiya/status/2128939975752470728</guid>
-    </item>
-    <item>
-      <title>「今すぐ破られる」わけではないが、「今のまま使い続ける猶予はもう短い」 既存のWeb（TLS）、SSH、VPN（IPsec / WireGuard ）などが今日明日で一斉に破られるわけではない。RSAや楕円曲線暗号（ECDSA / ECDH / Curve25519）を前提とした現行インフラを「そのまま延命し続ける」のは難しい。</title>
-      <link>https://x.com/jQWM557756gptj/status/2128874829529116685</link>
-      <description>MOONligh10: 「今すぐ破られる」わけではないが、「今のまま使い続ける猶予はもう短い」 既存のWeb（TLS）、SSH、VPN（IPsec / WireGuard ）などが今日明日で一斉に破られるわけではない。RSAや楕円曲線暗号（ECDSA / ECDH / Curve25519）を前提とした現行インフラを「そのまま延命し続ける」のは難しい。</description>
-      <pubDate>Fri, 04 Dec 2026 15:31:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/jQWM557756gptj/status/2128874829529116685</guid>
-    </item>
-    <item>
-      <title>身近なところでは、個人開発PJでRadSec・プライベートCA・ Wireguard ・SSHを見直さないとだな。 Wireguard は事前共有鍵入れ込むとして、他は鍵更新して証明書チェーンも作り直しだ。</title>
-      <link>https://x.com/oyaguma3/status/2128843687530787179</link>
-      <description>おやぐまさん: 身近なところでは、個人開発PJでRadSec・プライベートCA・ Wireguard ・SSHを見直さないとだな。 Wireguard は事前共有鍵入れ込むとして、他は鍵更新して証明書チェーンも作り直しだ。</description>
-      <pubDate>Fri, 04 Dec 2026 13:27:41 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/oyaguma3/status/2128843687530787179</guid>
     </item>
   </channel>
 </rss>

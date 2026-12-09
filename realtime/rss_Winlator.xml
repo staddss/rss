@@ -12,13 +12,6 @@
       <guid isPermaLink="true">https://x.com/azumaxpixiv/status/2130591939204645121</guid>
     </item>
     <item>
-      <title>@azumaxpixiv 外付けペンタブレットとして認識されている場合のAndroid OS内部の取り扱いが違うっぽいので winlator 設定あたりにある「Capture pointer on external mouse」のチェックを外したりすると動作が変わるかも？</title>
-      <link>https://x.com/osakanataro2/status/2130570670056837554</link>
-      <description>OSAKANA TARO: @azumaxpixiv 外付けペンタブレットとして認識されている場合のAndroid OS内部の取り扱いが違うっぽいので winlator 設定あたりにある「Capture pointer on external mouse」のチェックを外したりすると動作が変わるかも？</description>
-      <pubDate>Wed, 09 Dec 2026 07:50:06 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/osakanataro2/status/2130570670056837554</guid>
-    </item>
-    <item>
       <title>@namorchan09 筆圧が有効になったWineというか Winlator だと思っているんだけど、それはそれとして気になる 動的バイナリ変換はiPadOSじゃ許可されてないから待ってても絶対にiPadOSじゃできないし、iPad Proがぶっ壊れた今、Androidタブに切り替える大きな理由になる...</title>
       <link>https://x.com/xyx0no646/status/2130414719655944532</link>
       <description>蜜柑風鈴@火 東3 モ－39a: @namorchan09 筆圧が有効になったWineというか Winlator だと思っているんだけど、それはそれとして気になる 動的バイナリ変換はiPadOSじゃ許可されてないから待ってても絶対にiPadOSじゃできないし、iPad Proがぶっ壊れた今、Androidタブに切り替える大きな理由になる...</description>
@@ -66,6 +59,13 @@
       <description>かぐや(4人目): なるほどSAIをAndroidで動かすやつ Winlator のカスタムなのか</description>
       <pubDate>Mon, 07 Dec 2026 03:06:57 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kaguya_4th/status/2129774639031411174</guid>
+    </item>
+    <item>
+      <title>SAI PENってこれか https://t.co/95EdUryv1d Boxエミュレータ由来の Winlator を ペン対応に特化したもの、と https://t.co/CnQGeh0RSY https://t.co/iERztRfekH</title>
+      <link>https://x.com/osakanataro2/status/2129767047504724358</link>
+      <description>OSAKANA TARO: SAI PENってこれか https://t.co/95EdUryv1d Boxエミュレータ由来の Winlator を ペン対応に特化したもの、と https://t.co/CnQGeh0RSY https://t.co/iERztRfekH</description>
+      <pubDate>Mon, 07 Dec 2026 02:36:47 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/osakanataro2/status/2129767047504724358</guid>
     </item>
     <item>
       <title>古いWinソフトを Winlator を使えばスマホで動かせる事が出来る が、まずそのままでは起動しない。 起動したとしても文字化け さらにセーブ出来てもセーブデータが破損したり、ゲームがクラッシュしたりする。 これらの原因を探るのは人力でも出来るが大抵根気のいる作業で、museにやらせてる。</title>
