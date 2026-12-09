@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>はあはあ、やっと Syncthing が OpenBSD で動くようになった気がする。too many open files エラーに対する設定値の加減がわからなかった</title>
+      <link>https://x.com/mmy_/status/2130356864831660116</link>
+      <description>mmy: はあはあ、やっと Syncthing が OpenBSD で動くようになった気がする。too many open files エラーに対する設定値の加減がわからなかった</description>
+      <pubDate>Tue, 08 Dec 2026 17:40:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mmy_/status/2130356864831660116</guid>
+    </item>
+    <item>
       <title>Syncthing がすこぶる便利！</title>
       <link>https://x.com/NagWeb/status/2130149319101845792</link>
       <description>ぺったん@XRPArmy: Syncthing がすこぶる便利！</description>
@@ -269,13 +276,6 @@
       <description>レトロゲームで遊ぼう！: Miyoo Miniシリーズ向けの非公式カスタム環境『RedOnion 4.5.1』のテストビルドが公開されました。 セーブデータや設定をZIPにまとめてバックアップ・復元できるほか、 Syncthing を利用したフォルダー同期にも新たに対応しています。 https://t.co/T5Q3Vebq5H https://t.co/3QREpe4uTP</description>
       <pubDate>Sun, 15 Nov 2026 08:44:51 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Retoro_Gamer/status/2121887140477055058</guid>
-    </item>
-    <item>
-      <title>syncthing いいかもな</title>
-      <link>https://x.com/KaitoTiamat/status/2121870794779496479</link>
-      <description>Kaito Kk: syncthing いいかもな</description>
-      <pubDate>Sun, 15 Nov 2026 07:39:54 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/KaitoTiamat/status/2121870794779496479</guid>
     </item>
   </channel>
 </rss>
