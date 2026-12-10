@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>SideInstallerってのを見つけたけど標準の WireGuard 使ってるw https://t.co/UDox1LjUWO</title>
+      <link>https://x.com/glyzinienet/status/2131049303817019413</link>
+      <description>Wis (Glyzinie): SideInstallerってのを見つけたけど標準の WireGuard 使ってるw https://t.co/UDox1LjUWO</description>
+      <pubDate>Thu, 10 Dec 2026 15:32:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/glyzinienet/status/2131049303817019413</guid>
+    </item>
+    <item>
+      <title>早速 wireguard 経由のやり方が出てきたがAppleは wireguard をAppStoreから消すのか、あるいは wireguard がループバックを封じるのか・・・</title>
+      <link>https://x.com/grace_chan_x/status/2131046615058419886</link>
+      <description>グレイスchan: 早速 wireguard 経由のやり方が出てきたがAppleは wireguard をAppStoreから消すのか、あるいは wireguard がループバックを封じるのか・・・</description>
+      <pubDate>Thu, 10 Dec 2026 15:21:20 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grace_chan_x/status/2131046615058419886</guid>
+    </item>
+    <item>
+      <title>ネットワーク力が乏しいわい。はじめて WireGuard を設定してたんだけど、これはすごいのだわ。ここ数年で知ったカーネルの機能の中で一番感動したかもしれん。</title>
+      <link>https://x.com/38sayasayaka/status/2131027202729001172</link>
+      <description>さやさやさやか: ネットワーク力が乏しいわい。はじめて WireGuard を設定してたんだけど、これはすごいのだわ。ここ数年で知ったカーネルの機能の中で一番感動したかもしれん。</description>
+      <pubDate>Thu, 10 Dec 2026 14:04:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/38sayasayaka/status/2131027202729001172</guid>
+    </item>
+    <item>
       <title>IPsecか WireGuard なら受け付けてるので、他にも誰か繋ぎませんか？</title>
       <link>https://x.com/shunrin824/status/2130943134683324424</link>
       <description>しゅんりん＠世に文月のあらんことを: IPsecか WireGuard なら受け付けてるので、他にも誰か繋ぎませんか？</description>
@@ -255,27 +276,6 @@
       <description>S.greenerys: https://t.co/Ba8XVydPfq （🟥 AIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表。🚨 https://t.co/BIQZegjvwq</description>
       <pubDate>Sat, 05 Dec 2026 08:44:19 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/SGreenea738S/status/2129134762950635655</guid>
-    </item>
-    <item>
-      <title>PQC対応、証明書だけの問題じゃなかったわ ・パケットデカすぎてMTUブラックホール頻発 ・UDPのVPNが厳しい 前者はMTUやMSSの設定回りでどうにかなりそうだが、後者は簡単には行かなそうだな。 WireGuard からMASQUEへ移行が増えそう https://t.co/bPBkileluh</title>
-      <link>https://x.com/Mr_tamura/status/2129109242795930036</link>
-      <description>まるまる: PQC対応、証明書だけの問題じゃなかったわ ・パケットデカすぎてMTUブラックホール頻発 ・UDPのVPNが厳しい 前者はMTUやMSSの設定回りでどうにかなりそうだが、後者は簡単には行かなそうだな。 WireGuard からMASQUEへ移行が増えそう https://t.co/bPBkileluh</description>
-      <pubDate>Sat, 05 Dec 2026 07:02:55 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Mr_tamura/status/2129109242795930036</guid>
-    </item>
-    <item>
-      <title>wireguard への量子耐性を与えるtailscaleの更新、wgとしてはpre-shared key使えば良いがはず。ただ定期的なrekey処理もtailscale側で実装してるのかな</title>
-      <link>https://x.com/m_akihiro/status/2129048876762153381</link>
-      <description>まきひろ: wireguard への量子耐性を与えるtailscaleの更新、wgとしてはpre-shared key使えば良いがはず。ただ定期的なrekey処理もtailscale側で実装してるのかな</description>
-      <pubDate>Sat, 05 Dec 2026 03:03:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/m_akihiro/status/2129048876762153381</guid>
-    </item>
-    <item>
-      <title>WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/Qt73VmfQ2d</title>
-      <link>https://x.com/naost3rn/status/2129036590144254139</link>
-      <description>nao: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/Qt73VmfQ2d</description>
-      <pubDate>Sat, 05 Dec 2026 02:14:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/naost3rn/status/2129036590144254139</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>上書きで消えたファイル、過去版を残せたら… Syncthing のバージョン管理を端末・フォルダーごとに設定する方法と確認手順を解説します。 https://t.co/93hvqwFG0A #無料ツール #ファイル同期</title>
+      <link>https://x.com/tadahako/status/2130996416109596801</link>
+      <description>タダハコ: 上書きで消えたファイル、過去版を残せたら… Syncthing のバージョン管理を端末・フォルダーごとに設定する方法と確認手順を解説します。 https://t.co/93hvqwFG0A #無料ツール #ファイル同期</description>
+      <pubDate>Thu, 10 Dec 2026 12:01:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tadahako/status/2130996416109596801</guid>
+    </item>
+    <item>
       <title>オープンソースのファイル同期ソフト Syncthing がv2.2.0を公開し、共有範囲外のデータが漏えいする恐れのある脆弱性CVE-2026-147690を修正した https://t.co/2HhVIOzTis 影響範囲は1.12.0以上2.2.0未満。 https://t.co/ns3ZXm66n5</title>
       <link>https://x.com/joho_no_todai/status/2130905356452966873</link>
       <description>情報の灯台: オープンソースのファイル同期ソフト Syncthing がv2.2.0を公開し、共有範囲外のデータが漏えいする恐れのある脆弱性CVE-2026-147690を修正した https://t.co/2HhVIOzTis 影響範囲は1.12.0以上2.2.0未満。 https://t.co/ns3ZXm66n5</description>
@@ -269,13 +276,6 @@
       <description>二榴トモル: flacそのまま syncthing でスマホに飛ばしてるので、音楽ファイルだけで40GB近くストレージ食ってるのさすがにアホすぎる💦</description>
       <pubDate>Sat, 21 Nov 2026 07:16:42 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/futatsutjitomor/status/2124039283573199360</guid>
-    </item>
-    <item>
-      <title>「クラウドを使わない同期」なら、 Syncthing という選択肢もあります。 ShareOrBackupは同じWi-Fiの中で、アプリ同士だけでなくNASやPCの共有フォルダにも直接つなげます。 https://t.co/QpJphuDdV4</title>
-      <link>https://x.com/367ftaF5Sj63Qhx/status/2122652081614193043</link>
-      <description>ActiveJ: 「クラウドを使わない同期」なら、 Syncthing という選択肢もあります。 ShareOrBackupは同じWi-Fiの中で、アプリ同士だけでなくNASやPCの共有フォルダにも直接つなげます。 https://t.co/QpJphuDdV4</description>
-      <pubDate>Tue, 17 Nov 2026 11:24:27 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/367ftaF5Sj63Qhx/status/2122652081614193043</guid>
     </item>
   </channel>
 </rss>
