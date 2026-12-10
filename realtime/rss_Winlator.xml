@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Winlator%22</link>
     <description>Latest search results for '"Winlator"' on Yahoo! Realtime Search</description>
     <item>
+      <title>トロピコ1 日本語版を Winlator 使ってAndroidで動くようになった。文字化けはなかったが、NoCDパッチが海外版しかなかったのでmuseが自作する。動作は快適。ステータスのフォントが小さすぎるが設定で変えた。一応アプリ側にズーム機能があるので、そっちかな。 https://t.co/gUlDpVxe7R</title>
+      <link>https://x.com/amazonbotcom/status/2130910690164797457</link>
+      <description>まそっぷ: トロピコ1 日本語版を Winlator 使ってAndroidで動くようになった。文字化けはなかったが、NoCDパッチが海外版しかなかったのでmuseが自作する。動作は快適。ステータスのフォントが小さすぎるが設定で変えた。一応アプリ側にズーム機能があるので、そっちかな。 https://t.co/gUlDpVxe7R</description>
+      <pubDate>Thu, 10 Dec 2026 06:21:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/amazonbotcom/status/2130910690164797457</guid>
+    </item>
+    <item>
       <title>@osakanataro2 ありがとうございます、 winlator の指定されたチェック部分を外してみましたが、特に変化はなかったです SAI側も設定を変更してみましたが同じ結果でした また、指で絵を描こうとしても丸い点が画面にポンと置かれるだけで線が引けなかったのでセンサーの感度も関係しているかもしれません？</title>
       <link>https://x.com/azumaxpixiv/status/2130591939204645121</link>
       <description>あずま: @osakanataro2 ありがとうございます、 winlator の指定されたチェック部分を外してみましたが、特に変化はなかったです SAI側も設定を変更してみましたが同じ結果でした また、指で絵を描こうとしても丸い点が画面にポンと置かれるだけで線が引けなかったのでセンサーの感度も関係しているかもしれません？</description>
       <pubDate>Wed, 09 Dec 2026 09:14:37 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/azumaxpixiv/status/2130591939204645121</guid>
+    </item>
+    <item>
+      <title>@azumaxpixiv 外付けペンタブレットとして認識されている場合のAndroid OS内部の取り扱いが違うっぽいので winlator 設定あたりにある「Capture pointer on external mouse」のチェックを外したりすると動作が変わるかも？</title>
+      <link>https://x.com/osakanataro2/status/2130570670056837554</link>
+      <description>OSAKANA TARO: @azumaxpixiv 外付けペンタブレットとして認識されている場合のAndroid OS内部の取り扱いが違うっぽいので winlator 設定あたりにある「Capture pointer on external mouse」のチェックを外したりすると動作が変わるかも？</description>
+      <pubDate>Wed, 09 Dec 2026 07:50:06 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/osakanataro2/status/2130570670056837554</guid>
     </item>
     <item>
       <title>@namorchan09 筆圧が有効になったWineというか Winlator だと思っているんだけど、それはそれとして気になる 動的バイナリ変換はiPadOSじゃ許可されてないから待ってても絶対にiPadOSじゃできないし、iPad Proがぶっ壊れた今、Androidタブに切り替える大きな理由になる...</title>
@@ -59,13 +73,6 @@
       <description>かぐや(4人目): なるほどSAIをAndroidで動かすやつ Winlator のカスタムなのか</description>
       <pubDate>Mon, 07 Dec 2026 03:06:57 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kaguya_4th/status/2129774639031411174</guid>
-    </item>
-    <item>
-      <title>SAI PENってこれか https://t.co/95EdUryv1d Boxエミュレータ由来の Winlator を ペン対応に特化したもの、と https://t.co/CnQGeh0RSY https://t.co/iERztRfekH</title>
-      <link>https://x.com/osakanataro2/status/2129767047504724358</link>
-      <description>OSAKANA TARO: SAI PENってこれか https://t.co/95EdUryv1d Boxエミュレータ由来の Winlator を ペン対応に特化したもの、と https://t.co/CnQGeh0RSY https://t.co/iERztRfekH</description>
-      <pubDate>Mon, 07 Dec 2026 02:36:47 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/osakanataro2/status/2129767047504724358</guid>
     </item>
     <item>
       <title>古いWinソフトを Winlator を使えばスマホで動かせる事が出来る が、まずそのままでは起動しない。 起動したとしても文字化け さらにセーブ出来てもセーブデータが破損したり、ゲームがクラッシュしたりする。 これらの原因を探るのは人力でも出来るが大抵根気のいる作業で、museにやらせてる。</title>
@@ -269,13 +276,6 @@
       <description>りょは: Androidタブレットで動かしてる winlator のパフォーマンスチューニングを6.2 Astraにはやらせてて難しいことはのは理解できるんだけど、ずっとおんなじようなことをグルグル言ってたり非本質改善を入れててなんでなんとなる</description>
       <pubDate>Wed, 18 Nov 2026 10:37:08 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ryoha_otaku/status/2123002558692347972</guid>
-    </item>
-    <item>
-      <title>Android向けゲーム管理アプリ『Socket』v0.10.0で、Steam向けの『GameNative』『GameHub』や、Windowsゲーム用の『 Winlator 』との連携に対応。レトロゲームとPCゲームを同じライブラリーに並べて管理できます。実際の起動には外部アプリが必要で、最新版はPatreon支援者向けです。 https://t.co/iXSRXXWgnq</title>
-      <link>https://x.com/Retoro_Gamer/status/2122951555125248119</link>
-      <description>レトロゲームで遊ぼう！: Android向けゲーム管理アプリ『Socket』v0.10.0で、Steam向けの『GameNative』『GameHub』や、Windowsゲーム用の『 Winlator 』との連携に対応。レトロゲームとPCゲームを同じライブラリーに並べて管理できます。実際の起動には外部アプリが必要で、最新版はPatreon支援者向けです。 https://t.co/iXSRXXWgnq</description>
-      <pubDate>Wed, 18 Nov 2026 07:14:27 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Retoro_Gamer/status/2122951555125248119</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>オープンソースのファイル同期ソフト Syncthing がv2.2.0を公開し、共有範囲外のデータが漏えいする恐れのある脆弱性CVE-2026-147690を修正した https://t.co/2HhVIOzTis 影響範囲は1.12.0以上2.2.0未満。 https://t.co/ns3ZXm66n5</title>
+      <link>https://x.com/joho_no_todai/status/2130905356452966873</link>
+      <description>情報の灯台: オープンソースのファイル同期ソフト Syncthing がv2.2.0を公開し、共有範囲外のデータが漏えいする恐れのある脆弱性CVE-2026-147690を修正した https://t.co/2HhVIOzTis 影響範囲は1.12.0以上2.2.0未満。 https://t.co/ns3ZXm66n5</description>
+      <pubDate>Thu, 10 Dec 2026 06:00:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/joho_no_todai/status/2130905356452966873</guid>
+    </item>
+    <item>
       <title>価格の出典（Dropbox公式・月1,500円×12） https://t.co/fYJNO262Go 画面画像（Wikimedia Commons） Nextcloud: Valerio Bozzolan（AGPL） / Syncthing : Jakob Borg and the Syncthing project（MPL 2）</title>
       <link>https://x.com/sato_at_lit/status/2130799921770922027</link>
       <description>リツト@株式会社LIT: 価格の出典（Dropbox公式・月1,500円×12） https://t.co/fYJNO262Go 画面画像（Wikimedia Commons） Nextcloud: Valerio Bozzolan（AGPL） / Syncthing : Jakob Borg and the Syncthing project（MPL 2）</description>
@@ -24,6 +31,13 @@
       <description>リツト@株式会社LIT: Dropboxの代わりになる 無料のファイル共有2選 1. Nextcloud 社内向けファイル共有 2. Syncthing 端末どうしで同期 日本語対応 Standardはひとり年18,000円 ↓ ソフト代0円 違いと注意点はリプ欄👇 https://t.co/8qxmiqrwWK</description>
       <pubDate>Wed, 09 Dec 2026 23:01:03 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sato_at_lit/status/2130799919715745811</guid>
+    </item>
+    <item>
+      <title>Linuxも含めた共有知識の保管方法は Syncthing が良さそう。Obsidian界隈では聞いたことがあったけど、Google Driveでいいじゃんと思ってたので、今までスルーだった。ローカルLLMやるのにGoogle Driveはちょっとプライバシー設定がめんどさそうだったのでちょうど良い。 https://t.co/8E6qhFpdXY</title>
+      <link>https://x.com/AIDev25/status/2130627120443600936</link>
+      <description>AI Dev Cat: Linuxも含めた共有知識の保管方法は Syncthing が良さそう。Obsidian界隈では聞いたことがあったけど、Google Driveでいいじゃんと思ってたので、今までスルーだった。ローカルLLMやるのにGoogle Driveはちょっとプライバシー設定がめんどさそうだったのでちょうど良い。 https://t.co/8E6qhFpdXY</description>
+      <pubDate>Wed, 09 Dec 2026 11:34:25 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/AIDev25/status/2130627120443600936</guid>
     </item>
     <item>
       <title>ObsidianのVaultを、Muse・パソコン・iPhoneで三角同期完了。 Museに指示を出せば、調べた内容をMarkdownファイルとしてVaultに保存できる。 メモはスマホで取って、調査と整理はAIに任せる。 これで「メモアプリ＋AI」として完璧になった。 同期は Syncthing 系アプリで無料。 オススメ！ #Obsidian</title>
@@ -262,20 +276,6 @@
       <description>ActiveJ: 「クラウドを使わない同期」なら、 Syncthing という選択肢もあります。 ShareOrBackupは同じWi-Fiの中で、アプリ同士だけでなくNASやPCの共有フォルダにも直接つなげます。 https://t.co/QpJphuDdV4</description>
       <pubDate>Tue, 17 Nov 2026 11:24:27 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/367ftaF5Sj63Qhx/status/2122652081614193043</guid>
-    </item>
-    <item>
-      <title>PCとNASに Syncthing 入れて同期するようにしたがなかなか便利</title>
-      <link>https://x.com/LunaTsukinashi/status/2122581207171109295</link>
-      <description>Luna Tsukinashi@技術書典21く04: PCとNASに Syncthing 入れて同期するようにしたがなかなか便利</description>
-      <pubDate>Tue, 17 Nov 2026 06:42:50 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/LunaTsukinashi/status/2122581207171109295</guid>
-    </item>
-    <item>
-      <title>@shotovim 端末間同期を Syncthing に寄せて体験が良くなったというお話、気になっていました。クラウド経由が当たり前になっている分、こうした選択肢を知らないまま不便を抱えている方も多そうですし、入門記事があると試しやすいですね。</title>
-      <link>https://x.com/tsu_0283/status/2122537980128886859</link>
-      <description>Tsu｜AI×セキュリティ: @shotovim 端末間同期を Syncthing に寄せて体験が良くなったというお話、気になっていました。クラウド経由が当たり前になっている分、こうした選択肢を知らないまま不便を抱えている方も多そうですし、入門記事があると試しやすいですね。</description>
-      <pubDate>Tue, 17 Nov 2026 03:51:03 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tsu_0283/status/2122537980128886859</guid>
     </item>
   </channel>
 </rss>

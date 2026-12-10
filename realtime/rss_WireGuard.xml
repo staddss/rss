@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>IPsecか WireGuard なら受け付けてるので、他にも誰か繋ぎませんか？</title>
+      <link>https://x.com/shunrin824/status/2130943134683324424</link>
+      <description>しゅんりん＠世に文月のあらんことを: IPsecか WireGuard なら受け付けてるので、他にも誰か繋ぎませんか？</description>
+      <pubDate>Thu, 10 Dec 2026 08:30:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shunrin824/status/2130943134683324424</guid>
+    </item>
+    <item>
+      <title>Peer Relaysは、tailnet内のノードをUDPで中継するリレーに指定する機能で、通信は WireGuard で暗号化されたまま中継されます。 使うには、リレーのUDPポートに外から届くようにし、グラントで利用を制御します。 記事の12.5倍は、筆者の1つの環境での計測値です。 https://t.co/y1TdPEXeur</title>
+      <link>https://x.com/spelldata/status/2130908435952681137</link>
+      <description>株式会社Spelldata | ITシステムの非機能要件（性能・信頼性・セキュリティ）の専門企業: Peer Relaysは、tailnet内のノードをUDPで中継するリレーに指定する機能で、通信は WireGuard で暗号化されたまま中継されます。 使うには、リレーのUDPポートに外から届くようにし、グラントで利用を制御します。 記事の12.5倍は、筆者の1つの環境での計測値です。 https://t.co/y1TdPEXeur</description>
+      <pubDate>Thu, 10 Dec 2026 06:12:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/spelldata/status/2130908435952681137</guid>
+    </item>
+    <item>
+      <title>@afkk1000 @riverleaf88 no. 思想已經被禁錮了. netbird 開源程度更高. 底層都是 WireGuard ，netbird 自我可控最高</title>
+      <link>https://x.com/liudaddyr7ay/status/2130881776625307719</link>
+      <description>liu daddy: @afkk1000 @riverleaf88 no. 思想已經被禁錮了. netbird 開源程度更高. 底層都是 WireGuard ，netbird 自我可控最高</description>
+      <pubDate>Thu, 10 Dec 2026 04:26:20 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/liudaddyr7ay/status/2130881776625307719</guid>
+    </item>
+    <item>
+      <title>自宅鯖にmuse用のVM立ててtailscaleで繋いでmuseが自由に使えるようにした 最初普通に WireGuard でやろうとしたけどMuse側でUDP止められるらしくTCPでいけるTailscaleになった</title>
+      <link>https://x.com/flyan495/status/2130845596114370578</link>
+      <description>ふりゃん / Tsuβaki: 自宅鯖にmuse用のVM立ててtailscaleで繋いでmuseが自由に使えるようにした 最初普通に WireGuard でやろうとしたけどMuse側でUDP止められるらしくTCPでいけるTailscaleになった</description>
+      <pubDate>Thu, 10 Dec 2026 02:02:33 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/flyan495/status/2130845596114370578</guid>
+    </item>
+    <item>
       <title>とりあえずLinodeにおいて置いた WireGuard VPNのハブサーバーを撤収し、Tailscaleで全面的に再構築してみた。 スマホ用VPN兼Tailscale内ノード用DNSはRPi5で用意し、アクセスルーター直結にしたことでパフォーマンスもよい感じ。 後はTailscale本体が攻撃されたときの対策でTailnet Lockをセットする。</title>
       <link>https://x.com/my04337/status/2130820501048283403</link>
       <description>εχα / tomoteru: とりあえずLinodeにおいて置いた WireGuard VPNのハブサーバーを撤収し、Tailscaleで全面的に再構築してみた。 スマホ用VPN兼Tailscale内ノード用DNSはRPi5で用意し、アクセスルーター直結にしたことでパフォーマンスもよい感じ。 後はTailscale本体が攻撃されたときの対策でTailnet Lockをセットする。</description>
@@ -248,34 +276,6 @@
       <description>nao: WireGuard がAIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表 - GIGAZINE https://t.co/Qt73VmfQ2d</description>
       <pubDate>Sat, 05 Dec 2026 02:14:13 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/naost3rn/status/2129036590144254139</guid>
-    </item>
-    <item>
-      <title>うーむ。 自宅PC前提で作った勝手アプリ、外と繋げられるようになってしまった。 ホールパンチングで、さくらレン鯖ライトをランデブーサーバーとして、 WireGuard 接続、NICではなくプロセスに紐付け ローカルでのみ鍵登録やクッキー発行可能 で、VPN。 仕様策定は私がしたけど、AIさんすげぇな。</title>
-      <link>https://x.com/hetsu256/status/2129007807320228228</link>
-      <description>へつ: うーむ。 自宅PC前提で作った勝手アプリ、外と繋げられるようになってしまった。 ホールパンチングで、さくらレン鯖ライトをランデブーサーバーとして、 WireGuard 接続、NICではなくプロセスに紐付け ローカルでのみ鍵登録やクッキー発行可能 で、VPN。 仕様策定は私がしたけど、AIさんすげぇな。</description>
-      <pubDate>Sat, 05 Dec 2026 00:19:50 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hetsu256/status/2129007807320228228</guid>
-    </item>
-    <item>
-      <title>VPNの通信が、今は読めなくても将来まとめて解読されるかもしれない。その備えがTailscaleに入りました。 ■ ポイント ・v1.106で WireGuard のハンドシェイクにポスト量子の鍵交換が追加 ・両端末がv1.106以降のとき、ハイブリッド方式のハンドシェイクが使われる https://t.co/EpeN9eQ1r7</title>
-      <link>https://x.com/hajimeseike/status/2128991546922115373</link>
-      <description>はじめ@チョコの散歩係＠情シス東京在住: VPNの通信が、今は読めなくても将来まとめて解読されるかもしれない。その備えがTailscaleに入りました。 ■ ポイント ・v1.106で WireGuard のハンドシェイクにポスト量子の鍵交換が追加 ・両端末がv1.106以降のとき、ハイブリッド方式のハンドシェイクが使われる https://t.co/EpeN9eQ1r7</description>
-      <pubDate>Fri, 04 Dec 2026 23:15:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hajimeseike/status/2128991546922115373</guid>
-    </item>
-    <item>
-      <title>@simbafs 1. 同樣走 Wireguard 的 Netbird : 是早已支援 2. 我在公司遠端回家中其中一台設備時，RDP 有時直接糊掉 https://t.co/T60zRsFnBd</title>
-      <link>https://x.com/neko_0xFF/status/2128989956463009983</link>
-      <description>Neko ◣ 0xFF: @simbafs 1. 同樣走 Wireguard 的 Netbird : 是早已支援 2. 我在公司遠端回家中其中一台設備時，RDP 有時直接糊掉 https://t.co/T60zRsFnBd</description>
-      <pubDate>Fri, 04 Dec 2026 23:08:54 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/neko_0xFF/status/2128989956463009983</guid>
-    </item>
-    <item>
-      <title>耐量子計算機暗号対応の WireGuard 、 WireGuard v2、AI分野で進む新たな発見など https://t.co/qlwb8sDid1 要約: WireGuard 開発者は、AIによる暗号解読技術の進歩を受け、耐量子暗号に対応する WireGuard</title>
-      <link>https://x.com/DerkiesAd001/status/2128980964982636584</link>
-      <description>HackerNews要約※非公式: 耐量子計算機暗号対応の WireGuard 、 WireGuard v2、AI分野で進む新たな発見など https://t.co/qlwb8sDid1 要約: WireGuard 開発者は、AIによる暗号解読技術の進歩を受け、耐量子暗号に対応する WireGuard</description>
-      <pubDate>Fri, 04 Dec 2026 22:33:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/DerkiesAd001/status/2128980964982636584</guid>
     </item>
   </channel>
 </rss>

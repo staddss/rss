@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@c_o_z_i_c_a_o G400ならこのHACSを使えば簡単に実装できました！ https://t.co/jPS5DihdCP ただ、UDPを通す必要があって Cloudflare Tunnel ではできないので、DDNSを構築してそちらから通すようにしています🫠</title>
+      <link>https://x.com/nana4devel/status/2130869167834476999</link>
+      <description>AKI: @c_o_z_i_c_a_o G400ならこのHACSを使えば簡単に実装できました！ https://t.co/jPS5DihdCP ただ、UDPを通す必要があって Cloudflare Tunnel ではできないので、DDNSを構築してそちらから通すようにしています🫠</description>
+      <pubDate>Thu, 10 Dec 2026 03:36:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nana4devel/status/2130869167834476999</guid>
+    </item>
+    <item>
       <title>「社内だけのAPI、Workerから呼べたら…」 Workers VPC（ベータ）なら、 Cloudflare Tunnel （社内とつなぐ通り道）経由で、行き先をVPC Serviceに登録するだけ。外に公開せずWorkerから届きます。ベータ中は無料。 #Cloudflare https://t.co/kWcaVquXqu https://t.co/LCsTcDll6B</title>
       <link>https://x.com/kumo3_lab/status/2130692051511746819</link>
       <description>KUMO3｜Cloudflareを極めたい: 「社内だけのAPI、Workerから呼べたら…」 Workers VPC（ベータ）なら、 Cloudflare Tunnel （社内とつなぐ通り道）経由で、行き先をVPC Serviceに登録するだけ。外に公開せずWorkerから届きます。ベータ中は無料。 #Cloudflare https://t.co/kWcaVquXqu https://t.co/LCsTcDll6B</description>
@@ -269,13 +276,6 @@
       <description>もいずる(もみじ): URLがスマートになるのとGaraxyのVPNの安定性が死んでるので順次Tailscaleから Cloudflare Tunnel +Accessに移行してる https://t.co/3oUjpGMeLH</description>
       <pubDate>Thu, 03 Dec 2026 07:53:28 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/moizlu/status/2128397190058164430</guid>
-    </item>
-    <item>
-      <title>サーバーは元気なのに、サイトが開いたり開かなかったり。 11/18 の夜、 Cloudflare Tunnel 越しの自宅サーバーで起きたことを、どこまで届いているか順番に確かめて切り分けた記録です #自宅サーバー #Cloudflare https://t.co/pOIS8z1V4W</title>
-      <link>https://x.com/falled_can/status/2128323342960648216</link>
-      <description>落ちていたビール缶: サーバーは元気なのに、サイトが開いたり開かなかったり。 11/18 の夜、 Cloudflare Tunnel 越しの自宅サーバーで起きたことを、どこまで届いているか順番に確かめて切り分けた記録です #自宅サーバー #Cloudflare https://t.co/pOIS8z1V4W</description>
-      <pubDate>Thu, 03 Dec 2026 03:00:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/falled_can/status/2128323342960648216</guid>
     </item>
   </channel>
 </rss>
