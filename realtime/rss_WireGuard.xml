@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>とりあえずLinodeにおいて置いた WireGuard VPNのハブサーバーを撤収し、Tailscaleで全面的に再構築してみた。 スマホ用VPN兼Tailscale内ノード用DNSはRPi5で用意し、アクセスルーター直結にしたことでパフォーマンスもよい感じ。 後はTailscale本体が攻撃されたときの対策でTailnet Lockをセットする。</title>
+      <link>https://x.com/my04337/status/2130820501048283403</link>
+      <description>εχα / tomoteru: とりあえずLinodeにおいて置いた WireGuard VPNのハブサーバーを撤収し、Tailscaleで全面的に再構築してみた。 スマホ用VPN兼Tailscale内ノード用DNSはRPi5で用意し、アクセスルーター直結にしたことでパフォーマンスもよい感じ。 後はTailscale本体が攻撃されたときの対策でTailnet Lockをセットする。</description>
+      <pubDate>Thu, 10 Dec 2026 00:22:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/my04337/status/2130820501048283403</guid>
+    </item>
+    <item>
+      <title>有料RPCコストを90〜99%節約出来る技術アルヨ... あとeRPC使うのもいい WireGuard メッシュ組むのもいい OCI使って自分でインフラ組むのもイイヨ 100円の有料noteでも出すか...</title>
+      <link>https://x.com/kasousekai2/status/2130674967058788561</link>
+      <description>せっか: 有料RPCコストを90〜99%節約出来る技術アルヨ... あとeRPC使うのもいい WireGuard メッシュ組むのもいい OCI使って自分でインフラ組むのもイイヨ 100円の有料noteでも出すか...</description>
+      <pubDate>Wed, 09 Dec 2026 14:44:32 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kasousekai2/status/2130674967058788561</guid>
+    </item>
+    <item>
       <title>スマホからでも WireGuard 経由で全てのサーバーにアクセスできるようになったから、しばらくこれで様子見るか。 ホンマは買ってきたRZ6（vPro対応）でUbuntu＋SoftetherでL2 VPN構築しようと思ったけど…</title>
       <link>https://x.com/EggMan256/status/2130618926640034044</link>
       <description>EggMan256 🔆: スマホからでも WireGuard 経由で全てのサーバーにアクセスできるようになったから、しばらくこれで様子見るか。 ホンマは買ってきたRZ6（vPro対応）でUbuntu＋SoftetherでL2 VPN構築しようと思ったけど…</description>
@@ -262,20 +276,6 @@
       <description>HackerNews要約※非公式: 耐量子計算機暗号対応の WireGuard 、 WireGuard v2、AI分野で進む新たな発見など https://t.co/qlwb8sDid1 要約: WireGuard 開発者は、AIによる暗号解読技術の進歩を受け、耐量子暗号に対応する WireGuard</description>
       <pubDate>Fri, 04 Dec 2026 22:33:11 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/DerkiesAd001/status/2128980964982636584</guid>
-    </item>
-    <item>
-      <title>VPNプロトコルの WireGuard がv2に向けた暗号設計の検討を開始した。AIによる数学研究の進展を踏まえた対応で、現行版でも256ビットの事前共有鍵（PSK）を活用した耐量子対策が可能 https://t.co/rBdvpneLg2 https://t.co/nV0mLQv2lN</title>
-      <link>https://x.com/joho_no_todai/status/2128955752979284182</link>
-      <description>情報の灯台: VPNプロトコルの WireGuard がv2に向けた暗号設計の検討を開始した。AIによる数学研究の進展を踏まえた対応で、現行版でも256ビットの事前共有鍵（PSK）を活用した耐量子対策が可能 https://t.co/rBdvpneLg2 https://t.co/nV0mLQv2lN</description>
-      <pubDate>Fri, 04 Dec 2026 20:53:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/joho_no_todai/status/2128955752979284182</guid>
-    </item>
-    <item>
-      <title>@Keelfar @realNyarime 但據說 WireGuard 在大陸很容易被屏蔽的、我上次由回大陸只要不用香港卡Tailscale 就已經不能用了 大陸的人通常在說用別的protocol隠閉性會比 WireGuard 好</title>
-      <link>https://x.com/leokochiya/status/2128939975752470728</link>
-      <description>鈴緒さん: @Keelfar @realNyarime 但據說 WireGuard 在大陸很容易被屏蔽的、我上次由回大陸只要不用香港卡Tailscale 就已經不能用了 大陸的人通常在說用別的protocol隠閉性會比 WireGuard 好</description>
-      <pubDate>Fri, 04 Dec 2026 19:50:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/leokochiya/status/2128939975752470728</guid>
     </item>
   </channel>
 </rss>

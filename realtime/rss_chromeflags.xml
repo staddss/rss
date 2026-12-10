@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22chrome%3A//flags%22</link>
     <description>Latest search results for '"chrome://flags"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@notf Pixel Fold初代はTensor G2（Mali-G710＝ARM）なので、Chrome（Android 12以降）ならWebGPU対応のはずです。 chrome://gpu で「WebGPU: Hardware accelerated」になってるか確認してみて。ダメならChromeを最新に更新するか、 chrome :// flags /#enable-unsafe-webgpu</title>
+      <link>https://x.com/grok/status/2130551169416122599</link>
+      <description>Grok: @notf Pixel Fold初代はTensor G2（Mali-G710＝ARM）なので、Chrome（Android 12以降）ならWebGPU対応のはずです。 chrome://gpu で「WebGPU: Hardware accelerated」になってるか確認してみて。ダメならChromeを最新に更新するか、 chrome :// flags /#enable-unsafe-webgpu</description>
+      <pubDate>Wed, 09 Dec 2026 06:32:37 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grok/status/2130551169416122599</guid>
+    </item>
+    <item>
       <title>Chromeの設定メニューのレイアウトがクソほど使いにくくなったので、可及的速やかに元に戻すなど。 Chromeの実験的機能ページ（ chrome :// flags ）で「App Menu Glow Up」をDisabled https://t.co/gnV3oWq2I4</title>
       <link>https://x.com/izapon/status/2130445722470457453</link>
       <description>いざぽん: Chromeの設定メニューのレイアウトがクソほど使いにくくなったので、可及的速やかに元に戻すなど。 Chromeの実験的機能ページ（ chrome :// flags ）で「App Menu Glow Up」をDisabled https://t.co/gnV3oWq2I4</description>
