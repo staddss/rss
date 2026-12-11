@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://x.com/satoweb/status/2131002351872053735</guid>
     </item>
     <item>
+      <title>Qwen4-35B-A3Bを Ryzen AI Max + 395のミニPCで動かす推論エンジン対決の記事がある 4種のエンジンで100万トークンの台帳から伝票3件を引く試験をした 新しいエンジンGufoは10分47秒で3件とも正解した llama.cppはVulkanで1時間6分41秒かかった HIP版だと2時間14分まで延びた</title>
+      <link>https://x.com/_TK_YM_/status/2130958295732990430</link>
+      <description>TKYM: Qwen4-35B-A3Bを Ryzen AI Max + 395のミニPCで動かす推論エンジン対決の記事がある 4種のエンジンで100万トークンの台帳から伝票3件を引く試験をした 新しいエンジンGufoは10分47秒で3件とも正解した llama.cppはVulkanで1時間6分41秒かかった HIP版だと2時間14分まで延びた</description>
+      <pubDate>Thu, 10 Dec 2026 09:30:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_TK_YM_/status/2130958295732990430</guid>
+    </item>
+    <item>
       <title>@1namaiki 機種：GMKtec EVO-X2 CPU：AMD Ryzen AI Max + 395（16コア32スレッド） GPU：AMD Radeon 8060S（RDNA 3.5 / gfx1151） メモリ：128GB LPDDR5X-8000 OS：Windows 11 Pro ストレージ：NVMe SSD 4TB（2TB×2） NPU：50 TOPS マックではないですが、、</title>
       <link>https://x.com/URS81699716/status/2130816453880557636</link>
       <description>URS: @1namaiki 機種：GMKtec EVO-X2 CPU：AMD Ryzen AI Max + 395（16コア32スレッド） GPU：AMD Radeon 8060S（RDNA 3.5 / gfx1151） メモリ：128GB LPDDR5X-8000 OS：Windows 11 Pro ストレージ：NVMe SSD 4TB（2TB×2） NPU：50 TOPS マックではないですが、、</description>
@@ -269,13 +276,6 @@
       <description>【學】: 300B LLMが動くGMKtecの Ryzen AI Max + PRO搭載AIミニPCが入荷、価格は125万円 - AKIBA PC Hotline! https://t.co/QlkPDfpjLY</description>
       <pubDate>Mon, 30 Nov 2026 09:46:04 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/manabu2111/status/2127338361711206591</guid>
-    </item>
-    <item>
-      <title>300B LLMが動くGMKtecの Ryzen AI Max + PRO搭載AIミニPCが入荷、価格は125万円 - AKIBA PC Hotline! https://t.co/LshYkBpXqT ひょえぇぇぇぇ～ｗ</title>
-      <link>https://x.com/wing_ghost/status/2127290905736646874</link>
-      <description>WING☆: 300B LLMが動くGMKtecの Ryzen AI Max + PRO搭載AIミニPCが入荷、価格は125万円 - AKIBA PC Hotline! https://t.co/LshYkBpXqT ひょえぇぇぇぇ～ｗ</description>
-      <pubDate>Mon, 30 Nov 2026 06:37:29 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/wing_ghost/status/2127290905736646874</guid>
     </item>
   </channel>
 </rss>
