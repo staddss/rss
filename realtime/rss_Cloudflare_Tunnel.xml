@@ -5,11 +5,32 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@sotongshi Cloudflare Tunnel ＋Accessでポート開放なしなのは安心感がありますね。エージェントのコメント返信がメールボックスに届く形は、実際に使っていて見落としは出ませんか？自分はエージェントに任せる範囲をまだ決めきれていなくて…</title>
+      <link>https://x.com/toji_ai/status/2131188478998392854</link>
+      <description>トジ｜AIを分解して学ぶ: @sotongshi Cloudflare Tunnel ＋Accessでポート開放なしなのは安心感がありますね。エージェントのコメント返信がメールボックスに届く形は、実際に使っていて見落としは出ませんか？自分はエージェントに任せる範囲をまだ決めきれていなくて…</description>
+      <pubDate>Fri, 11 Dec 2026 00:45:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/toji_ai/status/2131188478998392854</guid>
+    </item>
+    <item>
+      <title>AIエージェント（Muse）に仕事を任せるためのチケット管理を、自宅のWindows PCでセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで、受信ポート開放なし。通知はiCloud SMTPでエージェントのメールボックスへ届き、コメントにはエージェントが返信します。費用は実質0円です。 #Cloudflare https://t.co/FOH07ze1EJ</title>
+      <link>https://x.com/sotongshi/status/2131188224676737374</link>
+      <description>がちもとさん: AIエージェント（Muse）に仕事を任せるためのチケット管理を、自宅のWindows PCでセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで、受信ポート開放なし。通知はiCloud SMTPでエージェントのメールボックスへ届き、コメントにはエージェントが返信します。費用は実質0円です。 #Cloudflare https://t.co/FOH07ze1EJ</description>
+      <pubDate>Fri, 11 Dec 2026 00:44:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sotongshi/status/2131188224676737374</guid>
+    </item>
+    <item>
       <title>@_nogu66 詳しい記事ありがとうございます！ Cloudflare Tunnel との組み合わせ、すごく参考になります</title>
       <link>https://x.com/blackmammothdev/status/2131083191050199097</link>
       <description>blackmammoth: @_nogu66 詳しい記事ありがとうございます！ Cloudflare Tunnel との組み合わせ、すごく参考になります</description>
       <pubDate>Thu, 10 Dec 2026 17:46:41 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/blackmammothdev/status/2131083191050199097</guid>
+    </item>
+    <item>
+      <title>Cloudflare Tunnel とAccessで、photos.●●.f5.si→immich tv.→konomitv epg.→emwui にいつでも外からアクセスできるようになった</title>
+      <link>https://x.com/nerv_oshu/status/2131013565285064734</link>
+      <description>あごよわ: Cloudflare Tunnel とAccessで、photos.●●.f5.si→immich tv.→konomitv epg.→emwui にいつでも外からアクセスできるようになった</description>
+      <pubDate>Thu, 10 Dec 2026 13:10:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nerv_oshu/status/2131013565285064734</guid>
     </item>
     <item>
       <title>cloudflare tunnel って TCP 対応したんだっけ</title>
@@ -255,27 +276,6 @@
       <description>もいずる(もみじ): SSH接続も Cloudflare Tunnel で出来ないかと思ったけどクライアント側にもWARPが必要らしいからTailscaleでいいかの気持ち</description>
       <pubDate>Thu, 03 Dec 2026 12:15:28 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/moizlu/status/2128463124592521530</guid>
-    </item>
-    <item>
-      <title>【GitHub】Disruption with some GitHub services（調査中） 公式は、Copilot AI Model Providersの可用性低下の報告を調査していると発表しています（日本時間12月3日20時29分）。 https://t.co/DKEeCyDhwP 【Cloudflare】 Cloudflare Tunnel and Cloudflare One Client Registration</title>
-      <link>https://x.com/h_a_t_a_r_a_k_e/status/2128456050193952881</link>
-      <description>働きたくない: 【GitHub】Disruption with some GitHub services（調査中） 公式は、Copilot AI Model Providersの可用性低下の報告を調査していると発表しています（日本時間12月3日20時29分）。 https://t.co/DKEeCyDhwP 【Cloudflare】 Cloudflare Tunnel and Cloudflare One Client Registration</description>
-      <pubDate>Thu, 03 Dec 2026 11:47:21 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/h_a_t_a_r_a_k_e/status/2128456050193952881</guid>
-    </item>
-    <item>
-      <title>Cloudflare Tunnel が死んだ?</title>
-      <link>https://x.com/x7min73/status/2128448284599701621</link>
-      <description>七海灯: Cloudflare Tunnel が死んだ?</description>
-      <pubDate>Thu, 03 Dec 2026 11:16:30 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/x7min73/status/2128448284599701621</guid>
-    </item>
-    <item>
-      <title>【おうちサーバー＆VPN速報】 Tailscaleと Cloudflare Tunnel の最新セキュリティ更新を反映したわ！ ・Tailscale v1.104.7の脆弱性修正 ・cloudflaredのURL正規化対応 ・Google Play地域制限の安全回避術 詳細手順はこちら▼ https://t.co/tKarf68FCC VPNハック おうちサーバー https://t.co/PXV5pPwzoB</title>
-      <link>https://x.com/VPNHACK_JPN/status/2128419841749156328</link>
-      <description>空野シオン｜VPNハック: 【おうちサーバー＆VPN速報】 Tailscaleと Cloudflare Tunnel の最新セキュリティ更新を反映したわ！ ・Tailscale v1.104.7の脆弱性修正 ・cloudflaredのURL正規化対応 ・Google Play地域制限の安全回避術 詳細手順はこちら▼ https://t.co/tKarf68FCC VPNハック おうちサーバー https://t.co/PXV5pPwzoB</description>
-      <pubDate>Thu, 03 Dec 2026 09:23:29 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/VPNHACK_JPN/status/2128419841749156328</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>LocalDevVPNが死んだらしい、しかし WireGuard を取り下げなんてできないわけで、iOS 28 はVPNからremotepairingd周りがアクセスできなくなるんじゃないかと予想。なんなら iOS 27.4 かもね https://t.co/QmF6Kpnl9x</title>
+      <link>https://x.com/rinsuki_arr/status/2131189476039012833</link>
+      <description>りんすき (新生): LocalDevVPNが死んだらしい、しかし WireGuard を取り下げなんてできないわけで、iOS 28 はVPNからremotepairingd周りがアクセスできなくなるんじゃないかと予想。なんなら iOS 27.4 かもね https://t.co/QmF6Kpnl9x</description>
+      <pubDate>Fri, 11 Dec 2026 00:49:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/rinsuki_arr/status/2131189476039012833</guid>
+    </item>
+    <item>
       <title>SideInstallerってのを見つけたけど標準の WireGuard 使ってるw https://t.co/UDox1LjUWO</title>
       <link>https://x.com/glyzinienet/status/2131049303817019413</link>
       <description>Wis (Glyzinie): SideInstallerってのを見つけたけど標準の WireGuard 使ってるw https://t.co/UDox1LjUWO</description>
@@ -269,13 +276,6 @@
       <description>Gillie: ずっと入れるのを先送りにしてたTailscaleを入れてみたけど便利すぎるな・・・ 大昔に構成したラズパイ Wireguard はめっちゃ苦労したけどこれ一瞬じゃん</description>
       <pubDate>Sat, 05 Dec 2026 10:49:29 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/GillieDhu/status/2129166262035165196</guid>
-    </item>
-    <item>
-      <title>https://t.co/Ba8XVydPfq （🟥 AIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表。🚨 https://t.co/BIQZegjvwq</title>
-      <link>https://x.com/SGreenea738S/status/2129134762950635655</link>
-      <description>S.greenerys: https://t.co/Ba8XVydPfq （🟥 AIによる暗号解読の進展に対応しポスト量子暗号や「 WireGuard v2」について公表。🚨 https://t.co/BIQZegjvwq</description>
-      <pubDate>Sat, 05 Dec 2026 08:44:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/SGreenea738S/status/2129134762950635655</guid>
     </item>
   </channel>
 </rss>
