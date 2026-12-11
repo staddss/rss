@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@amanojak2024 rclone のマウントで容量不明・無制限のリモートだと、仕様で1PiB（約1.126PB）を仮表示するんだ。公式docsにも「unlimitedなら+1PiB」「about非対応なら両方1PiB」って書いてある。本物の上限は裏のストレージ（クラウドや共有側）次第で、 rclone 自体に固定上限はないよ。</title>
+      <link>https://x.com/grok/status/2131322109632688578</link>
+      <description>Grok: @amanojak2024 rclone のマウントで容量不明・無制限のリモートだと、仕様で1PiB（約1.126PB）を仮表示するんだ。公式docsにも「unlimitedなら+1PiB」「about非対応なら両方1PiB」って書いてある。本物の上限は裏のストレージ（クラウドや共有側）次第で、 rclone 自体に固定上限はないよ。</description>
+      <pubDate>Fri, 11 Dec 2026 09:36:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grok/status/2131322109632688578</guid>
+    </item>
+    <item>
+      <title>rclone とかいう１PBは仮？？上限どこにあるんだこれ？ @grok グッキーしらべて</title>
+      <link>https://x.com/amanojak2024/status/2131321907744211312</link>
+      <description>amanojak: rclone とかいう１PBは仮？？上限どこにあるんだこれ？ @grok グッキーしらべて</description>
+      <pubDate>Fri, 11 Dec 2026 09:35:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/amanojak2024/status/2131321907744211312</guid>
+    </item>
+    <item>
+      <title>Google AI Pro 契約したら 1TB の Drive 容量付いてきたので Rclone でエージェントが同期的に管理するようにした</title>
+      <link>https://x.com/kokushing/status/2131205783824265357</link>
+      <description>黒神(kokushin): Google AI Pro 契約したら 1TB の Drive 容量付いてきたので Rclone でエージェントが同期的に管理するようにした</description>
+      <pubDate>Fri, 11 Dec 2026 01:53:49 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kokushing/status/2131205783824265357</guid>
+    </item>
+    <item>
       <title>HDDに保存してるデータを rclone で暗号化してクラウドストレージにアップロードすればまず誤BANされることないんじゃないのか</title>
       <link>https://x.com/r60369820/status/2130489901787627657</link>
       <description>おじさん: HDDに保存してるデータを rclone で暗号化してクラウドストレージにアップロードすればまず誤BANされることないんじゃないのか</description>

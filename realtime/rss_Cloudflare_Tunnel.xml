@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>GitHub（MIT / npm依存0 / Custom GPTs用のopenapi.yaml同梱）： https://t.co/gPzxDOpSwd 出し元（Gemini / Muse / GPTs / iPhoneショートカット）× 中継（Tailscale / Cloudflare Tunnel ）× 出し先（Claude / Codex / OpenCode）のどの組み合わせでも動きます。Starもらえると励みになります！</title>
+      <link>https://x.com/keiokutani/status/2131353469659574323</link>
+      <description>Kei Okutani: GitHub（MIT / npm依存0 / Custom GPTs用のopenapi.yaml同梱）： https://t.co/gPzxDOpSwd 出し元（Gemini / Muse / GPTs / iPhoneショートカット）× 中継（Tailscale / Cloudflare Tunnel ）× 出し先（Claude / Codex / OpenCode）のどの組み合わせでも動きます。Starもらえると励みになります！</description>
+      <pubDate>Fri, 11 Dec 2026 11:40:40 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/keiokutani/status/2131353469659574323</guid>
+    </item>
+    <item>
+      <title>AIエージェントの仕事をチケット管理するために、Tasklogを自宅PCにセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで受信ポート開放なし、通知はiCloud</title>
+      <link>https://x.com/sotongshi/status/2131200620283773139</link>
+      <description>がちもとさん: AIエージェントの仕事をチケット管理するために、Tasklogを自宅PCにセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで受信ポート開放なし、通知はiCloud</description>
+      <pubDate>Fri, 11 Dec 2026 01:33:18 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sotongshi/status/2131200620283773139</guid>
+    </item>
+    <item>
       <title>@sotongshi Cloudflare Tunnel ＋Accessでポート開放なしなのは安心感がありますね。エージェントのコメント返信がメールボックスに届く形は、実際に使っていて見落としは出ませんか？自分はエージェントに任せる範囲をまだ決めきれていなくて…</title>
       <link>https://x.com/toji_ai/status/2131188478998392854</link>
       <description>トジ｜AIを分解して学ぶ: @sotongshi Cloudflare Tunnel ＋Accessでポート開放なしなのは安心感がありますね。エージェントのコメント返信がメールボックスに届く形は、実際に使っていて見落としは出ませんか？自分はエージェントに任せる範囲をまだ決めきれていなくて…</description>
@@ -262,20 +276,6 @@
       <description>ZST｜AI/開発/ツールのニュースを毎朝: 訪問者との通信は 2022 年から標準で耐量子暗号化済み。オリジンが未対応でも Cloudflare Tunnel を使えば今すぐ守れる。次は Merkle Tree Certificates で、2027 年 Q1 に耐量子の証明書の発行を準備し、年末までに全製品を移す。追加の料金はかからない。</description>
       <pubDate>Thu, 03 Dec 2026 23:17:03 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ZST_WIP/status/2128629618659799205</guid>
-    </item>
-    <item>
-      <title>Releasebot更新：38件 2026年12月2〜3日の更新では、Claude Code、Cloudflare、Firebase、GitHub、Google Meet、OpenAI関連… 注目：Basin Catalogがオブジェクト単位のRBACに対応 / Cloudflare Tunnel レプリカをダッシュボードか… #Releasebot #ソフトウェア更新 https://t.co/TreX1zDxmZ</title>
-      <link>https://x.com/sangojpn/status/2128613196655415330</link>
-      <description>SangoJPN: Releasebot更新：38件 2026年12月2〜3日の更新では、Claude Code、Cloudflare、Firebase、GitHub、Google Meet、OpenAI関連… 注目：Basin Catalogがオブジェクト単位のRBACに対応 / Cloudflare Tunnel レプリカをダッシュボードか… #Releasebot #ソフトウェア更新 https://t.co/TreX1zDxmZ</description>
-      <pubDate>Thu, 03 Dec 2026 22:11:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sangojpn/status/2128613196655415330</guid>
-    </item>
-    <item>
-      <title>SSH接続も Cloudflare Tunnel で出来ないかと思ったけどクライアント側にもWARPが必要らしいからTailscaleでいいかの気持ち</title>
-      <link>https://x.com/moizlu/status/2128463124592521530</link>
-      <description>もいずる(もみじ): SSH接続も Cloudflare Tunnel で出来ないかと思ったけどクライアント側にもWARPが必要らしいからTailscaleでいいかの気持ち</description>
-      <pubDate>Thu, 03 Dec 2026 12:15:28 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/moizlu/status/2128463124592521530</guid>
     </item>
   </channel>
 </rss>

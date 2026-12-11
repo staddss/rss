@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Codespaces%22</link>
     <description>Latest search results for '"Codespaces"' on Yahoo! Realtime Search</description>
     <item>
+      <title>音声を送るとローカル文字起こししてくれるLINE Botを作ってみた。 文字起こしに国産の音声認識モデルKanaria、議事録化はTinySwallow。どっちもローカルモデルで、外部AIサービスには送らず。GitHub Codespaces のデフォルト環境（CPU 2コア / RAM https://t.co/5jhQngAiAD https://t.co/XofKCQDe5F</title>
+      <link>https://x.com/n0bisuke/status/2131339420930597146</link>
+      <description>菅原のびすけ: 音声を送るとローカル文字起こししてくれるLINE Botを作ってみた。 文字起こしに国産の音声認識モデルKanaria、議事録化はTinySwallow。どっちもローカルモデルで、外部AIサービスには送らず。GitHub Codespaces のデフォルト環境（CPU 2コア / RAM https://t.co/5jhQngAiAD https://t.co/XofKCQDe5F</description>
+      <pubDate>Fri, 11 Dec 2026 10:44:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/n0bisuke/status/2131339420930597146</guid>
+    </item>
+    <item>
+      <title>Claude CodeなどのAIエージェント、自分のパソコン内で動かしてますか？ 私は怖いのでgithubのリポジトリ上のファイルだけを、クラウド上かgithubの codespaces の上でAIエージェント動かして触ってもらってます でもcodespaceでの音声入力、windows標準の音声入力しか使えなくて精度が悪い😭</title>
+      <link>https://x.com/hinanote_life/status/2131219913708863569</link>
+      <description>ひな🐣50代から人生再起動|hinanote: Claude CodeなどのAIエージェント、自分のパソコン内で動かしてますか？ 私は怖いのでgithubのリポジトリ上のファイルだけを、クラウド上かgithubの codespaces の上でAIエージェント動かして触ってもらってます でもcodespaceでの音声入力、windows標準の音声入力しか使えなくて精度が悪い😭</description>
+      <pubDate>Fri, 11 Dec 2026 02:49:58 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hinanote_life/status/2131219913708863569</guid>
+    </item>
+    <item>
       <title>【新着記事】結論先出し：GitHub Codespaces ・Gitpod・AWS Cloud9 の最短選定ガイド（PoC手順＋コスト見積テンプレ付き） https://t.co/HCKEOqi2jk #エンジニア #ChatGPT #AI</title>
       <link>https://x.com/NearEngi/status/2131181225725309311</link>
       <description>EngiNear: 【新着記事】結論先出し：GitHub Codespaces ・Gitpod・AWS Cloud9 の最短選定ガイド（PoC手順＋コスト見積テンプレ付き） https://t.co/HCKEOqi2jk #エンジニア #ChatGPT #AI</description>
@@ -262,20 +276,6 @@
       <description>EngiNear: 【新着記事】クラウドIDEの最短選定ガイド： Codespaces ・Gitpod・Cloud9 の実務比較と15分PoC手順 https://t.co/ki3Kqv8J11 #エンジニア #ChatGPT #AI</description>
       <pubDate>Sun, 22 Nov 2026 04:11:30 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NearEngi/status/2124355065951437008</guid>
-    </item>
-    <item>
-      <title>【新着記事】クラウドIDE比較レビュー：GitHub Codespaces ・Gitpod・AWS Cloud9 の最適解と導入テンプレ付き https://t.co/CSmlmL5uY7 #エンジニア #ChatGPT #AI</title>
-      <link>https://x.com/NearEngi/status/2124293405828141323</link>
-      <description>EngiNear: 【新着記事】クラウドIDE比較レビュー：GitHub Codespaces ・Gitpod・AWS Cloud9 の最適解と導入テンプレ付き https://t.co/CSmlmL5uY7 #エンジニア #ChatGPT #AI</description>
-      <pubDate>Sun, 22 Nov 2026 00:06:30 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NearEngi/status/2124293405828141323</guid>
-    </item>
-    <item>
-      <title>GitHubのアカウントだけで無料の開発マシンが持てます。 Codespaces は月120コア時間まで無料（2コア機なら月60時間）。無操作30分で自動停止するので、置きっぱなしの常駐サーバーにはなりません。</title>
-      <link>https://x.com/shao26ia/status/2124125118733680877</link>
-      <description>星奈⭐: GitHubのアカウントだけで無料の開発マシンが持てます。 Codespaces は月120コア時間まで無料（2コア機なら月60時間）。無操作30分で自動停止するので、置きっぱなしの常駐サーバーにはなりません。</description>
-      <pubDate>Sat, 21 Nov 2026 12:57:47 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shao26ia/status/2124125118733680877</guid>
     </item>
   </channel>
 </rss>

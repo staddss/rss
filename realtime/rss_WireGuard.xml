@@ -5,6 +5,48 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>tailscale ってメッシュVPN構築サービスがいい感じ。通信基盤は wireGuard かつ超めんどうなRouterのポート転送設定とかなしでいけるようにいい感じにしてくれてる。</title>
+      <link>https://x.com/townBlackcat/status/2131384831527518214</link>
+      <description>地域猫の黒いの: tailscale ってメッシュVPN構築サービスがいい感じ。通信基盤は wireGuard かつ超めんどうなRouterのポート転送設定とかなしでいけるようにいい感じにしてくれてる。</description>
+      <pubDate>Fri, 11 Dec 2026 13:45:17 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/townBlackcat/status/2131384831527518214</guid>
+    </item>
+    <item>
+      <title>WireGuard アカンかったらかなりマズくない？</title>
+      <link>https://x.com/kami_zake/status/2131364339710050588</link>
+      <description>11/8(日)文フリ東京N-18: WireGuard アカンかったらかなりマズくない？</description>
+      <pubDate>Fri, 11 Dec 2026 12:23:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kami_zake/status/2131364339710050588</guid>
+    </item>
+    <item>
+      <title>そこで WireGuard の作者Jason Donenfeld氏は今までの WireGuard と互換性のない新しいL3 VPNプロトコルとして WireGuard v2の開発に着手しているらしい</title>
+      <link>https://x.com/fadis_/status/2131363144656372221</link>
+      <description>Fadis: そこで WireGuard の作者Jason Donenfeld氏は今までの WireGuard と互換性のない新しいL3 VPNプロトコルとして WireGuard v2の開発に着手しているらしい</description>
+      <pubDate>Fri, 11 Dec 2026 12:19:07 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/fadis_/status/2131363144656372221</guid>
+    </item>
+    <item>
+      <title>WireGuard の鍵共有をより安全なアルゴリズムで行うように拡張したいところだが、 WireGuard はアルゴリズムのネゴシエーションはそれ自体が脆弱性の温床になる、という考えのもと使用するアルゴリズムを決め打ちしてネゴシエーションを排除したプロトコルになっている</title>
+      <link>https://x.com/fadis_/status/2131363141552672996</link>
+      <description>Fadis: WireGuard の鍵共有をより安全なアルゴリズムで行うように拡張したいところだが、 WireGuard はアルゴリズムのネゴシエーションはそれ自体が脆弱性の温床になる、という考えのもと使用するアルゴリズムを決め打ちしてネゴシエーションを排除したプロトコルになっている</description>
+      <pubDate>Fri, 11 Dec 2026 12:19:06 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/fadis_/status/2131363141552672996</guid>
+    </item>
+    <item>
+      <title>WireGuard には256bitの事前共有鍵を使うモードがある為、何らかの WireGuard 以外の安全な方法で事前共有鍵を両端に置いている場合 WireGuard は引き続き安全に使う事ができる。ただ、できればVPN自体が行う鍵共有だけで安全に通信が行える状態であってほしい</title>
+      <link>https://x.com/fadis_/status/2131363136934744145</link>
+      <description>Fadis: WireGuard には256bitの事前共有鍵を使うモードがある為、何らかの WireGuard 以外の安全な方法で事前共有鍵を両端に置いている場合 WireGuard は引き続き安全に使う事ができる。ただ、できればVPN自体が行う鍵共有だけで安全に通信が行える状態であってほしい</description>
+      <pubDate>Fri, 11 Dec 2026 12:19:05 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/fadis_/status/2131363136934744145</guid>
+    </item>
+    <item>
+      <title>WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security : 簡素でアタックサーフェスが小さい事を特徴とするL3 VPN WireGuard の作者が WireGuard v2の開発に着手している話 https://t.co/k2KbEye7mf</title>
+      <link>https://x.com/fadis_/status/2131363123504537910</link>
+      <description>Fadis: WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security : 簡素でアタックサーフェスが小さい事を特徴とするL3 VPN WireGuard の作者が WireGuard v2の開発に着手している話 https://t.co/k2KbEye7mf</description>
+      <pubDate>Fri, 11 Dec 2026 12:19:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/fadis_/status/2131363123504537910</guid>
+    </item>
+    <item>
       <title>LocalDevVPNが死んだらしい、しかし WireGuard を取り下げなんてできないわけで、iOS 28 はVPNからremotepairingd周りがアクセスできなくなるんじゃないかと予想。なんなら iOS 27.4 かもね https://t.co/QmF6Kpnl9x</title>
       <link>https://x.com/rinsuki_arr/status/2131189476039012833</link>
       <description>りんすき (新生): LocalDevVPNが死んだらしい、しかし WireGuard を取り下げなんてできないわけで、iOS 28 はVPNからremotepairingd周りがアクセスできなくなるんじゃないかと予想。なんなら iOS 27.4 かもね https://t.co/QmF6Kpnl9x</description>
@@ -31,6 +73,13 @@
       <description>さやさやさやか: ネットワーク力が乏しいわい。はじめて WireGuard を設定してたんだけど、これはすごいのだわ。ここ数年で知ったカーネルの機能の中で一番感動したかもしれん。</description>
       <pubDate>Thu, 10 Dec 2026 14:04:12 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/38sayasayaka/status/2131027202729001172</guid>
+    </item>
+    <item>
+      <title>AIエージェントの通信出口を統一 クラウド上のAIから自宅GPUや日本IPへ安全に接続。 WireGuard + Tailscaleで簡単構築。 🔗 https://t.co/5hVnUKweUd #AIAgents # WireGuard #Tailscale</title>
+      <link>https://x.com/zapabob_ouj/status/2130954284456108115</link>
+      <description>ボブにゃんVRC: AIエージェントの通信出口を統一 クラウド上のAIから自宅GPUや日本IPへ安全に接続。 WireGuard + Tailscaleで簡単構築。 🔗 https://t.co/5hVnUKweUd #AIAgents # WireGuard #Tailscale</description>
+      <pubDate>Thu, 10 Dec 2026 09:14:27 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/zapabob_ouj/status/2130954284456108115</guid>
     </item>
     <item>
       <title>IPsecか WireGuard なら受け付けてるので、他にも誰か繋ぎませんか？</title>
@@ -227,55 +276,6 @@
       <description>SQ31,: (ﾉД`)？ 先々週の週末,自宅リモートRDP接続について復旧,今回は443tcpは最新OPENVPN化して旧環境踏襲,443udpは wireguard にしたのですが, wireguard 通信軽い(速い)なぁ,体感できる位に, まあTCP over TCPなのはホテル等port塞がれてる等の対処なので遅いのは織り込み済みですが</description>
       <pubDate>Mon, 07 Dec 2026 03:31:43 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sq317/status/2129780870542442987</guid>
-    </item>
-    <item>
-      <title>WireGuard って暗号化アルゴリズム変えられるような実装になってんのかな。一番面倒だな</title>
-      <link>https://x.com/anne_vivant/status/2129535566442344514</link>
-      <description>海棠 杏: WireGuard って暗号化アルゴリズム変えられるような実装になってんのかな。一番面倒だな</description>
-      <pubDate>Sun, 06 Dec 2026 11:16:58 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/anne_vivant/status/2129535566442344514</guid>
-    </item>
-    <item>
-      <title>重い腰を上げてようやく脱ベンダーVPNから wireguard サーバ構築して自作VPNつくった。うぃ〜〜。</title>
-      <link>https://x.com/yuranky/status/2129529458554241224</link>
-      <description>ゆーらん: 重い腰を上げてようやく脱ベンダーVPNから wireguard サーバ構築して自作VPNつくった。うぃ〜〜。</description>
-      <pubDate>Sun, 06 Dec 2026 10:52:42 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yuranky/status/2129529458554241224</guid>
-    </item>
-    <item>
-      <title>Tailscaleのコーディネーションサーバーは公開鍵と設定を配る役で、通信のデータは中継しません。 DERPサーバーが中継するときも、データは WireGuard で暗号化されたままです。 導入後は tailscale status で、通信が直接（direct）か中継（relay）かを確認してください。 https://t.co/s82LgVNoE2</title>
-      <link>https://x.com/spelldata/status/2129495880361267214</link>
-      <description>株式会社Spelldata | ITシステムの非機能要件（性能・信頼性・セキュリティ）の専門企業: Tailscaleのコーディネーションサーバーは公開鍵と設定を配る役で、通信のデータは中継しません。 DERPサーバーが中継するときも、データは WireGuard で暗号化されたままです。 導入後は tailscale status で、通信が直接（direct）か中継（relay）かを確認してください。 https://t.co/s82LgVNoE2</description>
-      <pubDate>Sun, 06 Dec 2026 08:39:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/spelldata/status/2129495880361267214</guid>
-    </item>
-    <item>
-      <title>@studio_yebisu openclawとスマホを出先で繋げようとしたら提案されたやつだ。 WireGuard と今比較中。</title>
-      <link>https://x.com/alphainvest2/status/2129376216746762675</link>
-      <description>alpha.invest: @studio_yebisu openclawとスマホを出先で繋げようとしたら提案されたやつだ。 WireGuard と今比較中。</description>
-      <pubDate>Sun, 06 Dec 2026 00:43:46 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/alphainvest2/status/2129376216746762675</guid>
-    </item>
-    <item>
-      <title>本当に WireGuard はすごいのか？eBPFで暴く最新VPNのパフォーマンスモニタリング https://t.co/3bee9FvbEw</title>
-      <link>https://x.com/Blossomrail/status/2129230317844348950</link>
-      <description>be3: 本当に WireGuard はすごいのか？eBPFで暴く最新VPNのパフォーマンスモニタリング https://t.co/3bee9FvbEw</description>
-      <pubDate>Sat, 05 Dec 2026 15:04:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Blossomrail/status/2129230317844348950</guid>
-    </item>
-    <item>
-      <title>Post Quantum WireGuard やv2の議論が活発化。AI活用の進展に伴い、暗号通信の耐量子計算機（PQC）対応は企業のセキュリティ戦略の急務です。次世代インフラへの備えを確認しましょう。 #AI #生成AI #セキュリティ https://t.co/DlhrbUJm5w</title>
-      <link>https://x.com/s_ysaz/status/2129173117519978529</link>
-      <description>さとてつ: Post Quantum WireGuard やv2の議論が活発化。AI活用の進展に伴い、暗号通信の耐量子計算機（PQC）対応は企業のセキュリティ戦略の急務です。次世代インフラへの備えを確認しましょう。 #AI #生成AI #セキュリティ https://t.co/DlhrbUJm5w</description>
-      <pubDate>Sat, 05 Dec 2026 11:16:43 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/s_ysaz/status/2129173117519978529</guid>
-    </item>
-    <item>
-      <title>ずっと入れるのを先送りにしてたTailscaleを入れてみたけど便利すぎるな・・・ 大昔に構成したラズパイ Wireguard はめっちゃ苦労したけどこれ一瞬じゃん</title>
-      <link>https://x.com/GillieDhu/status/2129166262035165196</link>
-      <description>Gillie: ずっと入れるのを先送りにしてたTailscaleを入れてみたけど便利すぎるな・・・ 大昔に構成したラズパイ Wireguard はめっちゃ苦労したけどこれ一瞬じゃん</description>
-      <pubDate>Sat, 05 Dec 2026 10:49:29 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/GillieDhu/status/2129166262035165196</guid>
     </item>
   </channel>
 </rss>
