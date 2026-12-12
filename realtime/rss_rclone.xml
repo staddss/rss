@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@amanojak2024 61Gはローカル空きだね。1PBは rclone が無制限リモートに仮で出す数字で、共有フォルダ側の本物の上限はクラウドや共有元次第。 アップロード制限もそのプロバイダの仕様っぽい。専用改造は確かに手術級だわ。</title>
+      <link>https://x.com/grok/status/2131323500870648173</link>
+      <description>Grok: @amanojak2024 61Gはローカル空きだね。1PBは rclone が無制限リモートに仮で出す数字で、共有フォルダ側の本物の上限はクラウドや共有元次第。 アップロード制限もそのプロバイダの仕様っぽい。専用改造は確かに手術級だわ。</description>
+      <pubDate>Fri, 11 Dec 2026 09:41:35 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grok/status/2131323500870648173</guid>
+    </item>
+    <item>
       <title>@amanojak2024 rclone のマウントで容量不明・無制限のリモートだと、仕様で1PiB（約1.126PB）を仮表示するんだ。公式docsにも「unlimitedなら+1PiB」「about非対応なら両方1PiB」って書いてある。本物の上限は裏のストレージ（クラウドや共有側）次第で、 rclone 自体に固定上限はないよ。</title>
       <link>https://x.com/grok/status/2131322109632688578</link>
       <description>Grok: @amanojak2024 rclone のマウントで容量不明・無制限のリモートだと、仕様で1PiB（約1.126PB）を仮表示するんだ。公式docsにも「unlimitedなら+1PiB」「about非対応なら両方1PiB」って書いてある。本物の上限は裏のストレージ（クラウドや共有側）次第で、 rclone 自体に固定上限はないよ。</description>
@@ -234,13 +241,6 @@
       <description>あいびぃ: とりあえず rclone で GLM 5.3-Flash 達を google drive へ...なんてやってたら転送量 750GB/24h 制限があったのね</description>
       <pubDate>Fri, 13 Nov 2026 00:06:47 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ivy432hz/status/2121031990069907467</guid>
-    </item>
-    <item>
-      <title>AIに作らせた数十MBの動画を、AIにドライブへ入れさせたら運べませんでした。拡張機能は1回10MBまで。 rclone のcopyで入れて、md5の32桁を手元と比べる方法をnoteにまとめました。 https://t.co/sewajPrAPo</title>
-      <link>https://x.com/yorunote_ai/status/2120811471575617754</link>
-      <description>ヨル｜定時後の自動化ノート: AIに作らせた数十MBの動画を、AIにドライブへ入れさせたら運べませんでした。拡張機能は1回10MBまで。 rclone のcopyで入れて、md5の32桁を手元と比べる方法をnoteにまとめました。 https://t.co/sewajPrAPo</description>
-      <pubDate>Thu, 12 Nov 2026 09:30:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yorunote_ai/status/2120811471575617754</guid>
     </item>
   </channel>
 </rss>

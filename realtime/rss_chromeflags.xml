@@ -250,20 +250,6 @@
       <guid isPermaLink="true">https://x.com/fuoeba/status/2121098617863987572</guid>
     </item>
     <item>
-      <title>ブラウザでそのまま触れます（9言語対応） https://t.co/8ysJgjjrTR Chromeで chrome :// flags /#canvas-draw-element を有効にすると、本来のHTML-in-Canvasモードで動きます #ゲーム開発 #個人開発 #gamedev</title>
-      <link>https://x.com/uimemocho/status/2120845311723888668</link>
-      <description>めも: ブラウザでそのまま触れます（9言語対応） https://t.co/8ysJgjjrTR Chromeで chrome :// flags /#canvas-draw-element を有効にすると、本来のHTML-in-Canvasモードで動きます #ゲーム開発 #個人開発 #gamedev</description>
-      <pubDate>Thu, 12 Nov 2026 11:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/uimemocho/status/2120845311723888668</guid>
-    </item>
-    <item>
-      <title>やり方： chrome :// flags /を開く →"Enable toolbar Gemini button on horizontal tab strip"を"Enabled"に →"Glic Toolbar Button Location"をお好みの場所指定に。Left of Profileあたりがしっくりくるかも あとは「Geminiに相談」とかいうふざけたテキストさえ消せれば…</title>
-      <link>https://x.com/adkins_gz/status/2120818335877349610</link>
-      <description>ドキンさん: やり方： chrome :// flags /を開く →"Enable toolbar Gemini button on horizontal tab strip"を"Enabled"に →"Glic Toolbar Button Location"をお好みの場所指定に。Left of Profileあたりがしっくりくるかも あとは「Geminiに相談」とかいうふざけたテキストさえ消せれば…</description>
-      <pubDate>Thu, 12 Nov 2026 09:57:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/adkins_gz/status/2120818335877349610</guid>
-    </item>
-    <item>
       <title>iOS版Chromeで戻るボタンが上に移動して使いにくいと思ってたやつ、隠し設定で元に戻せた！ アドレスに下記入力して開いた画面で、ChromeNextIaをDisabledに変更してアプリ再起動 chrome :// flags /#chrome-next-ia ちなみにこの設定に勝手になってる人とそうじゃない人といるみたい https://t.co/XKATAfmgZD</title>
       <link>https://x.com/awd4wd/status/2112361500627341540</link>
       <description>こ〜け: iOS版Chromeで戻るボタンが上に移動して使いにくいと思ってたやつ、隠し設定で元に戻せた！ アドレスに下記入力して開いた画面で、ChromeNextIaをDisabledに変更してアプリ再起動 chrome :// flags /#chrome-next-ia ちなみにこの設定に勝手になってる人とそうじゃない人といるみたい https://t.co/XKATAfmgZD</description>
@@ -276,6 +262,20 @@
       <description>酒輪おん🐈🍶板前Vtuber: Chromeが更新されて戻るボタンが左上に移動しちゃって困ってる方 質問する が邪魔すぎる方 chrome :// flags / を検索 ↓ ページ内検索で ChromeNextIa を探す ↓ Default から Disabledに変えてChromeを再起動 でこれまでのUIに戻ります！ https://t.co/vVGX9ULaZY</description>
       <pubDate>Tue, 15 Sep 2026 23:14:34 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sakawa_on/status/2100000352791863316</guid>
+    </item>
+    <item>
+      <title>備忘録 chromeの右クリックのGeminiに相談を消す方法 chrome :// flags でGlicを検索してDisabledにして再起動</title>
+      <link>https://x.com/sarasiru/status/2075411887454556649</link>
+      <description>さらしる: 備忘録 chromeの右クリックのGeminiに相談を消す方法 chrome :// flags でGlicを検索してDisabledにして再起動</description>
+      <pubDate>Fri, 10 Jul 2026 02:48:47 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sarasiru/status/2075411887454556649</guid>
+    </item>
+    <item>
+      <title>Google Chromeの右クリックから「Geminiに相談」をOFFにする方法 1. chrome :// flags にアクセス 2.「glic」を探して無効(Disabled) ブラウザ再起動 3. 右クリックメニューから[Geminiに相談]が削除される https://t.co/sbbAhuHqG8</title>
+      <link>https://x.com/cotodaman/status/2065536945976140248</link>
+      <description>ことだま: Google Chromeの右クリックから「Geminiに相談」をOFFにする方法 1. chrome :// flags にアクセス 2.「glic」を探して無効(Disabled) ブラウザ再起動 3. 右クリックメニューから[Geminiに相談]が削除される https://t.co/sbbAhuHqG8</description>
+      <pubDate>Fri, 12 Jun 2026 20:49:18 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/cotodaman/status/2065536945976140248</guid>
     </item>
   </channel>
 </rss>

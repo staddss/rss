@@ -5,11 +5,39 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Muse WireGuard 使えないの苦しい</title>
+      <link>https://x.com/Np27182/status/2131763275494998456</link>
+      <description>えぬぴー: Muse WireGuard 使えないの苦しい</description>
+      <pubDate>Sat, 12 Dec 2026 14:49:05 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Np27182/status/2131763275494998456</guid>
+    </item>
+    <item>
+      <title>Tailscaleは線の細さと不安定さと、いつサ終ってもおかしく無い恐怖がある。 なので自前でこれを構築しておきたくなってMuse主導で組んでみた。 スマホ系はVPNが1個しか繋げられないのが痛いが、自前VPN( WireGuard )の方をメインに、Tailscaleはサブとして使える。 星間通信はコード書いて対応。</title>
+      <link>https://x.com/SiroHaya/status/2131730509726400978</link>
+      <description>シロハヤ: Tailscaleは線の細さと不安定さと、いつサ終ってもおかしく無い恐怖がある。 なので自前でこれを構築しておきたくなってMuse主導で組んでみた。 スマホ系はVPNが1個しか繋げられないのが痛いが、自前VPN( WireGuard )の方をメインに、Tailscaleはサブとして使える。 星間通信はコード書いて対応。</description>
+      <pubDate>Sat, 12 Dec 2026 12:38:53 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/SiroHaya/status/2131730509726400978</guid>
+    </item>
+    <item>
+      <title>シンクラ端末作ってみたけどよく考えたら Wireguard のconf平文でおいてるからあかんな。 サーバに復号鍵置いてOTP成功したらRAM上で復号するようにするか</title>
+      <link>https://x.com/hajime_R6S/status/2131725938564243538</link>
+      <description>はじめん: シンクラ端末作ってみたけどよく考えたら Wireguard のconf平文でおいてるからあかんな。 サーバに復号鍵置いてOTP成功したらRAM上で復号するようにするか</description>
+      <pubDate>Sat, 12 Dec 2026 12:20:43 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hajime_R6S/status/2131725938564243538</guid>
+    </item>
+    <item>
       <title>@L_port8080 wireguard にまた戻ろうって流れになってるらしい</title>
       <link>https://x.com/oasoby/status/2131673380659351574</link>
       <description>おあそび: @L_port8080 wireguard にまた戻ろうって流れになってるらしい</description>
       <pubDate>Sat, 12 Dec 2026 08:51:53 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/oasoby/status/2131673380659351574</guid>
+    </item>
+    <item>
+      <title>@L_port8080 一回インストールしてたらまだダウンロードできるのでそれで耐えるか Wireguard にするかって感じになりそうですね…</title>
+      <link>https://x.com/yukkk99_vrc/status/2131655662652522757</link>
+      <description>雪城: @L_port8080 一回インストールしてたらまだダウンロードできるのでそれで耐えるか Wireguard にするかって感じになりそうですね…</description>
+      <pubDate>Sat, 12 Dec 2026 07:41:28 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yukkk99_vrc/status/2131655662652522757</guid>
     </item>
     <item>
       <title>@SypuWindows 普通に Wireguard がブロックされてたり、こんな時に限って自宅PC（十分な長期稼働の実績あり）が謎のフリーズしたり。 自宅側にそのPCを触れる同程度の知識持った人がいるなら、可能性はありますが…</title>
@@ -248,34 +276,6 @@
       <description>でんこちゃん: VPNって、張れば安全な土管じゃないんだよ。 32ビットのシーケンス番号は100Gbpsの最小フレームだと約29秒で尽きるし、MSSクランピングはTCPにしか効かない。IPsecのMTU計算から WireGuard 、MASQUE、耐量子の鍵交換まで、ブログに書いたから読んでみて！ https://t.co/PztermuFIB</description>
       <pubDate>Mon, 07 Dec 2026 22:53:36 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/denko_chan_desu/status/2130073267381633295</guid>
-    </item>
-    <item>
-      <title>いけた！ WireGuard でなんとかなりそうだ。なので、ルーティングモード時は WireGuard でいけるね。スマホもPCも（ファイル共有だけFirewall関係で無理）。 なので、80と443ポートは閉じる。</title>
-      <link>https://x.com/EggMan256/status/2129970771862954263</link>
-      <description>EggMan256 🔆: いけた！ WireGuard でなんとかなりそうだ。なので、ルーティングモード時は WireGuard でいけるね。スマホもPCも（ファイル共有だけFirewall関係で無理）。 なので、80と443ポートは閉じる。</description>
-      <pubDate>Mon, 07 Dec 2026 16:06:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/EggMan256/status/2129970771862954263</guid>
-    </item>
-    <item>
-      <title>MuseがミニPCのLinux化を（OSインストール以外）全部やってくれて神 現行Windowsイメージの退避 WSLに入ってたDocker環境の移行 WinでやってたSMB共有の移行 Tailscale, Wireguard の移行と設定 Codex・dotsだとあんましこういう作業が軽快にできないんだよな...</title>
-      <link>https://x.com/gcus_nm12/status/2129964960562495510</link>
-      <description>りゅーおん: MuseがミニPCのLinux化を（OSインストール以外）全部やってくれて神 現行Windowsイメージの退避 WSLに入ってたDocker環境の移行 WinでやってたSMB共有の移行 Tailscale, Wireguard の移行と設定 Codex・dotsだとあんましこういう作業が軽快にできないんだよな...</description>
-      <pubDate>Mon, 07 Dec 2026 15:43:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gcus_nm12/status/2129964960562495510</guid>
-    </item>
-    <item>
-      <title>@k_koyanagi_null うちはcloudflared+リモートデスクトップ接続ですね たまに wireguard も使います</title>
-      <link>https://x.com/7sistere2/status/2129940972771627185</link>
-      <description>りっか: @k_koyanagi_null うちはcloudflared+リモートデスクトップ接続ですね たまに wireguard も使います</description>
-      <pubDate>Mon, 07 Dec 2026 14:07:54 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/7sistere2/status/2129940972771627185</guid>
-    </item>
-    <item>
-      <title>中国に行ったとしてもTailscale使えるのかな？とふと思ったけど、 WireGuard 方式の通信が検知されやすいから遮断されちゃうか Googleでログインもできないしな ログイン済みのアプリ持ち込んで海外eSIM使えば回避できるっぽいけど</title>
-      <link>https://x.com/tyKeP/status/2129935184367911057</link>
-      <description>tyKe(たいく)P: 中国に行ったとしてもTailscale使えるのかな？とふと思ったけど、 WireGuard 方式の通信が検知されやすいから遮断されちゃうか Googleでログインもできないしな ログイン済みのアプリ持ち込んで海外eSIM使えば回避できるっぽいけど</description>
-      <pubDate>Mon, 07 Dec 2026 13:44:54 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tyKeP/status/2129935184367911057</guid>
     </item>
   </channel>
 </rss>

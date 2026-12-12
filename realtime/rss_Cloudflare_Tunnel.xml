@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@Sin0707Sin こんばんは。Muse自身にも送ってもらって、その後アプリのフォームからも行いましたが、特になにも帰ってきてないですね・・・ 仕方ないので別の用事で取ったドメインで Cloudflare Tunnel 使ってSSH接続してもらってます。</title>
+      <link>https://x.com/rinsan11201/status/2131711856909901938</link>
+      <description>りん（rinsan1120）@VRC: @Sin0707Sin こんばんは。Muse自身にも送ってもらって、その後アプリのフォームからも行いましたが、特になにも帰ってきてないですね・・・ 仕方ないので別の用事で取ったドメインで Cloudflare Tunnel 使ってSSH接続してもらってます。</description>
+      <pubDate>Sat, 12 Dec 2026 11:24:46 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/rinsan11201/status/2131711856909901938</guid>
+    </item>
+    <item>
+      <title>MuseのVMって、 Cloudflare Tunnel 使えば無料VPS的な使い方もできそうなんすね… なんかおもしろい使い道ないかなあ</title>
+      <link>https://x.com/newage710309/status/2131608029875331403</link>
+      <description>様子見駆動開発技師フジワラ: MuseのVMって、 Cloudflare Tunnel 使えば無料VPS的な使い方もできそうなんすね… なんかおもしろい使い道ないかなあ</description>
+      <pubDate>Sat, 12 Dec 2026 04:32:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/newage710309/status/2131608029875331403</guid>
+    </item>
+    <item>
       <title>色々試して何とか実データを元にできたかな。 ただこれを外でどうやって試すかあまり考えてなかった。 AWS契約しなおすのめんどくさいし、 Cloudflare Tunnel もめんどくさいし… https://t.co/lK4a7dioOe https://t.co/qCd9mk2hxt</title>
       <link>https://x.com/k_umemoto/status/2131590512067088801</link>
       <description>ホゲホゲ: 色々試して何とか実データを元にできたかな。 ただこれを外でどうやって試すかあまり考えてなかった。 AWS契約しなおすのめんどくさいし、 Cloudflare Tunnel もめんどくさいし… https://t.co/lK4a7dioOe https://t.co/qCd9mk2hxt</description>
@@ -262,20 +276,6 @@
       <description>ごみばこ: Museから cloudflare tunnel して、自作のサーバでcomfy向けのキュー管理とかテンプレ管理とかタイル化するやつとか色々生やしたら便利すぎる。サーバに不満があったらissue立ててもらってサーバ側も勝手に実装してもらって出てきたPRを雰囲気でマージしてる。</description>
       <pubDate>Fri, 04 Dec 2026 12:06:04 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sters9/status/2128823145868169479</guid>
-    </item>
-    <item>
-      <title>いまの自分のchromebookでは tailscale cloudflare tunnel gotosocial (docker) が動いている</title>
-      <link>https://x.com/lookup_1922/status/2128806724874478046</link>
-      <description>るかっぷ: いまの自分のchromebookでは tailscale cloudflare tunnel gotosocial (docker) が動いている</description>
-      <pubDate>Fri, 04 Dec 2026 11:00:49 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/lookup_1922/status/2128806724874478046</guid>
-    </item>
-    <item>
-      <title>ただ、dyndnsでサーバーのIPアドレスが公開されちゃってるから、今回のような攻撃は Cloudflare Tunnel とかで防ぐのがいいっぽい。</title>
-      <link>https://x.com/sukebe_gentle/status/2128790727383740787</link>
-      <description>紳士の社交場＠二次元作品批評所: ただ、dyndnsでサーバーのIPアドレスが公開されちゃってるから、今回のような攻撃は Cloudflare Tunnel とかで防ぐのがいいっぽい。</description>
-      <pubDate>Fri, 04 Dec 2026 09:57:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sukebe_gentle/status/2128790727383740787</guid>
     </item>
   </channel>
 </rss>
