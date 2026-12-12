@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://x.com/keiokutani/status/2131353469659574323</guid>
     </item>
     <item>
+      <title>GeminiやMuseなどのクラウドAIから自宅Mac miniを動かすとき、「SSH鍵をそのまま渡す」のは怖い＆単純コマンドでAPI代が溶けるので、依存ゼロ・1ファイルのHTTPブリッジを作ってOSS公開しました。 ・SSH鍵不要（Tailscale / Cloudflare Tunnel 越しにHTTP API限定） ・シェル直叩きの0トークン `/exec`</title>
+      <link>https://x.com/keiokutani/status/2131353266848190670</link>
+      <description>Kei Okutani: GeminiやMuseなどのクラウドAIから自宅Mac miniを動かすとき、「SSH鍵をそのまま渡す」のは怖い＆単純コマンドでAPI代が溶けるので、依存ゼロ・1ファイルのHTTPブリッジを作ってOSS公開しました。 ・SSH鍵不要（Tailscale / Cloudflare Tunnel 越しにHTTP API限定） ・シェル直叩きの0トークン `/exec`</description>
+      <pubDate>Fri, 11 Dec 2026 11:39:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/keiokutani/status/2131353266848190670</guid>
+    </item>
+    <item>
       <title>AIエージェントの仕事をチケット管理するために、Tasklogを自宅PCにセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで受信ポート開放なし、通知はiCloud</title>
       <link>https://x.com/sotongshi/status/2131200620283773139</link>
       <description>がちもとさん: AIエージェントの仕事をチケット管理するために、Tasklogを自宅PCにセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで受信ポート開放なし、通知はiCloud</description>
@@ -269,13 +276,6 @@
       <description>紳士の社交場＠二次元作品批評所: ただ、dyndnsでサーバーのIPアドレスが公開されちゃってるから、今回のような攻撃は Cloudflare Tunnel とかで防ぐのがいいっぽい。</description>
       <pubDate>Fri, 04 Dec 2026 09:57:15 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sukebe_gentle/status/2128790727383740787</guid>
-    </item>
-    <item>
-      <title>Cloudflare tunnel 使えば、MAP-E だけでいいんだけどね。。。</title>
-      <link>https://x.com/sakisan_28/status/2128664615999692871</link>
-      <description>Takayuki Iwasaki: Cloudflare tunnel 使えば、MAP-E だけでいいんだけどね。。。</description>
-      <pubDate>Fri, 04 Dec 2026 01:36:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sakisan_28/status/2128664615999692871</guid>
     </item>
   </channel>
 </rss>

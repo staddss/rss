@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@L_port8080 wireguard にまた戻ろうって流れになってるらしい</title>
+      <link>https://x.com/oasoby/status/2131673380659351574</link>
+      <description>おあそび: @L_port8080 wireguard にまた戻ろうって流れになってるらしい</description>
+      <pubDate>Sat, 12 Dec 2026 08:51:53 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/oasoby/status/2131673380659351574</guid>
+    </item>
+    <item>
+      <title>@SypuWindows 普通に Wireguard がブロックされてたり、こんな時に限って自宅PC（十分な長期稼働の実績あり）が謎のフリーズしたり。 自宅側にそのPCを触れる同程度の知識持った人がいるなら、可能性はありますが…</title>
+      <link>https://x.com/HYamamoto_X/status/2131606795366068550</link>
+      <description>山本大洋Ⓜ️: @SypuWindows 普通に Wireguard がブロックされてたり、こんな時に限って自宅PC（十分な長期稼働の実績あり）が謎のフリーズしたり。 自宅側にそのPCを触れる同程度の知識持った人がいるなら、可能性はありますが…</description>
+      <pubDate>Sat, 12 Dec 2026 04:27:18 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/HYamamoto_X/status/2131606795366068550</guid>
+    </item>
+    <item>
       <title>「ゼロトラストの時代にVPNは古い？」 正直、自分もそう思ってました。 でも危ないのは「一度入れば全部信頼する」設計と開いたポート。 WireGuard なら公開はUDP 1ポートだけで、鍵がないと見えません。 仕組みを知り直したくて、ラズパイで自宅VPNを作りました https://t.co/C7LhEFf97s # WireGuard</title>
       <link>https://x.com/volbe_enmi/status/2131581874430763439</link>
       <description>volbe_enmi: 「ゼロトラストの時代にVPNは古い？」 正直、自分もそう思ってました。 でも危ないのは「一度入れば全部信頼する」設計と開いたポート。 WireGuard なら公開はUDP 1ポートだけで、鍵がないと見えません。 仕組みを知り直したくて、ラズパイで自宅VPNを作りました https://t.co/C7LhEFf97s # WireGuard</description>
@@ -59,6 +73,13 @@
       <description>Fadis: WireGuard には256bitの事前共有鍵を使うモードがある為、何らかの WireGuard 以外の安全な方法で事前共有鍵を両端に置いている場合 WireGuard は引き続き安全に使う事ができる。ただ、できればVPN自体が行う鍵共有だけで安全に通信が行える状態であってほしい</description>
       <pubDate>Fri, 11 Dec 2026 12:19:05 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/fadis_/status/2131363136934744145</guid>
+    </item>
+    <item>
+      <title>この勧告の背景は今の所不透明だが、状況的に鍵長256bit以下の楕円曲線暗号では十分な安全性を確保できなくなるような効率の良い解き方が見つかったのではないか、と考えられている。 WireGuard は通信相手が本物である事の確認と鍵共有に256bitの楕円曲線暗号Ed25519を使っている</title>
+      <link>https://x.com/fadis_/status/2131363131452752196</link>
+      <description>Fadis: この勧告の背景は今の所不透明だが、状況的に鍵長256bit以下の楕円曲線暗号では十分な安全性を確保できなくなるような効率の良い解き方が見つかったのではないか、と考えられている。 WireGuard は通信相手が本物である事の確認と鍵共有に256bitの楕円曲線暗号Ed25519を使っている</description>
+      <pubDate>Fri, 11 Dec 2026 12:19:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/fadis_/status/2131363131452752196</guid>
     </item>
     <item>
       <title>WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security : 簡素でアタックサーフェスが小さい事を特徴とするL3 VPN WireGuard の作者が WireGuard v2の開発に着手している話 https://t.co/k2KbEye7mf</title>
@@ -255,27 +276,6 @@
       <description>tyKe(たいく)P: 中国に行ったとしてもTailscale使えるのかな？とふと思ったけど、 WireGuard 方式の通信が検知されやすいから遮断されちゃうか Googleでログインもできないしな ログイン済みのアプリ持ち込んで海外eSIM使えば回避できるっぽいけど</description>
       <pubDate>Mon, 07 Dec 2026 13:44:54 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/tyKeP/status/2129935184367911057</guid>
-    </item>
-    <item>
-      <title>@xiombatsg WireGuard +VNCいいですよ</title>
-      <link>https://x.com/k_koyanagi_null/status/2129922589950964033</link>
-      <description>小柳勝範＠札幌のIT会社の代表: @xiombatsg WireGuard +VNCいいですよ</description>
-      <pubDate>Mon, 07 Dec 2026 12:54:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/k_koyanagi_null/status/2129922589950964033</guid>
-    </item>
-    <item>
-      <title>今はMacのリモートコントロールはTeamViewerではなく WireGuard +VNCにしてるけど、割とこれで十分な感じはする</title>
-      <link>https://x.com/k_koyanagi_null/status/2129910881723228413</link>
-      <description>小柳勝範＠札幌のIT会社の代表: 今はMacのリモートコントロールはTeamViewerではなく WireGuard +VNCにしてるけど、割とこれで十分な感じはする</description>
-      <pubDate>Mon, 07 Dec 2026 12:08:20 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/k_koyanagi_null/status/2129910881723228413</guid>
-    </item>
-    <item>
-      <title>OpenVPN(ブリッジモード)と WireGuard の両立ができそう。いい感じになりかけで詰みかけている…</title>
-      <link>https://x.com/EggMan256/status/2129894928994193820</link>
-      <description>EggMan256 🔆: OpenVPN(ブリッジモード)と WireGuard の両立ができそう。いい感じになりかけで詰みかけている…</description>
-      <pubDate>Mon, 07 Dec 2026 11:04:57 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/EggMan256/status/2129894928994193820</guid>
     </item>
   </channel>
 </rss>
