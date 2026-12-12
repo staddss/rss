@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>色々試して何とか実データを元にできたかな。 ただこれを外でどうやって試すかあまり考えてなかった。 AWS契約しなおすのめんどくさいし、 Cloudflare Tunnel もめんどくさいし… https://t.co/lK4a7dioOe https://t.co/qCd9mk2hxt</title>
+      <link>https://x.com/k_umemoto/status/2131590512067088801</link>
+      <description>ホゲホゲ: 色々試して何とか実データを元にできたかな。 ただこれを外でどうやって試すかあまり考えてなかった。 AWS契約しなおすのめんどくさいし、 Cloudflare Tunnel もめんどくさいし… https://t.co/lK4a7dioOe https://t.co/qCd9mk2hxt</description>
+      <pubDate>Sat, 12 Dec 2026 03:22:35 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/k_umemoto/status/2131590512067088801</guid>
+    </item>
+    <item>
       <title>GitHub（MIT / npm依存0 / Custom GPTs用のopenapi.yaml同梱）： https://t.co/gPzxDOpSwd 出し元（Gemini / Muse / GPTs / iPhoneショートカット）× 中継（Tailscale / Cloudflare Tunnel ）× 出し先（Claude / Codex / OpenCode）のどの組み合わせでも動きます。Starもらえると励みになります！</title>
       <link>https://x.com/keiokutani/status/2131353469659574323</link>
       <description>Kei Okutani: GitHub（MIT / npm依存0 / Custom GPTs用のopenapi.yaml同梱）： https://t.co/gPzxDOpSwd 出し元（Gemini / Muse / GPTs / iPhoneショートカット）× 中継（Tailscale / Cloudflare Tunnel ）× 出し先（Claude / Codex / OpenCode）のどの組み合わせでも動きます。Starもらえると励みになります！</description>
@@ -269,13 +276,6 @@
       <description>Takayuki Iwasaki: Cloudflare tunnel 使えば、MAP-E だけでいいんだけどね。。。</description>
       <pubDate>Fri, 04 Dec 2026 01:36:07 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sakisan_28/status/2128664615999692871</guid>
-    </item>
-    <item>
-      <title>訪問者との通信は 2022 年から標準で耐量子暗号化済み。オリジンが未対応でも Cloudflare Tunnel を使えば今すぐ守れる。次は Merkle Tree Certificates で、2027 年 Q1 に耐量子の証明書の発行を準備し、年末までに全製品を移す。追加の料金はかからない。</title>
-      <link>https://x.com/ZST_WIP/status/2128629618659799205</link>
-      <description>ZST｜AI/開発/ツールのニュースを毎朝: 訪問者との通信は 2022 年から標準で耐量子暗号化済み。オリジンが未対応でも Cloudflare Tunnel を使えば今すぐ守れる。次は Merkle Tree Certificates で、2027 年 Q1 に耐量子の証明書の発行を準備し、年末までに全製品を移す。追加の料金はかからない。</description>
-      <pubDate>Thu, 03 Dec 2026 23:17:03 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ZST_WIP/status/2128629618659799205</guid>
     </item>
   </channel>
 </rss>

@@ -5,11 +5,11 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
-      <title>約 1 年ぶりに CentOS Stream 9 &amp; 10 Livemedia と、Raspberry Pi 向け CentOS stream 9 &amp; 10 Userland の更新完了。 Livemedia はようやく initscripts 依存の廃止と zram を有効化した。 Raspberry Pi 向けは、c9s は kernel 6.12.121、c10s は kernel 6.18.67 をインストールした。</title>
-      <link>https://x.com/Mitsuki_Shirase/status/2131073505974538626</link>
-      <description>白瀬 観月: 約 1 年ぶりに CentOS Stream 9 &amp; 10 Livemedia と、Raspberry Pi 向け CentOS stream 9 &amp; 10 Userland の更新完了。 Livemedia はようやく initscripts 依存の廃止と zram を有効化した。 Raspberry Pi 向けは、c9s は kernel 6.12.121、c10s は kernel 6.18.67 をインストールした。</description>
-      <pubDate>Thu, 10 Dec 2026 17:08:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Mitsuki_Shirase/status/2131073505974538626</guid>
+      <title>RAM高騰下は増設よりswap階層化が有効。 zram は2-3倍圧縮のRAM内swap、zswapはRAMの20%を上限に圧縮し最古ページをディスクへ退避。読出は zram 約2-10µs、NVMe約0.1ms。NVMe環境はzswap+ディスクswapを推奨 / Surviving the RAMpocalypse: swap, zram and zswap on Linux https://t.co/NImqiA1uXI</title>
+      <link>https://x.com/__su888/status/2131149961257779672</link>
+      <description>su8 / denchu: RAM高騰下は増設よりswap階層化が有効。 zram は2-3倍圧縮のRAM内swap、zswapはRAMの20%を上限に圧縮し最古ページをディスクへ退避。読出は zram 約2-10µs、NVMe約0.1ms。NVMe環境はzswap+ディスクswapを推奨 / Surviving the RAMpocalypse: swap, zram and zswap on Linux https://t.co/NImqiA1uXI</description>
+      <pubDate>Thu, 10 Dec 2026 22:12:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/__su888/status/2131149961257779672</guid>
     </item>
     <item>
       <title>@momotomo1 Pixel 8a、熱くなるしカクつくんですね… ZRAM 99.9%って、ほぼ詰まってたんですね😅 120Hz→60Hzに落とすの、発熱対策としてはありですね 僕も同じ症状のときはまず再起動とキャッシュ整理からやってます</title>

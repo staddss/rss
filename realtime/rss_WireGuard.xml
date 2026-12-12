@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>「ゼロトラストの時代にVPNは古い？」 正直、自分もそう思ってました。 でも危ないのは「一度入れば全部信頼する」設計と開いたポート。 WireGuard なら公開はUDP 1ポートだけで、鍵がないと見えません。 仕組みを知り直したくて、ラズパイで自宅VPNを作りました https://t.co/C7LhEFf97s # WireGuard</title>
+      <link>https://x.com/volbe_enmi/status/2131581874430763439</link>
+      <description>volbe_enmi: 「ゼロトラストの時代にVPNは古い？」 正直、自分もそう思ってました。 でも危ないのは「一度入れば全部信頼する」設計と開いたポート。 WireGuard なら公開はUDP 1ポートだけで、鍵がないと見えません。 仕組みを知り直したくて、ラズパイで自宅VPNを作りました https://t.co/C7LhEFf97s # WireGuard</description>
+      <pubDate>Sat, 12 Dec 2026 02:48:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/volbe_enmi/status/2131581874430763439</guid>
+    </item>
+    <item>
+      <title>@tmrb2 まさに、Nextcloudが元気に回っています() VPNはUCG-Ultraが WireGuard 担当してます。</title>
+      <link>https://x.com/sub_mattari/status/2131560867850531190</link>
+      <description>まったり: @tmrb2 まさに、Nextcloudが元気に回っています() VPNはUCG-Ultraが WireGuard 担当してます。</description>
+      <pubDate>Sat, 12 Dec 2026 01:24:48 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sub_mattari/status/2131560867850531190</guid>
+    </item>
+    <item>
+      <title>VPN「 WireGuard 」の開発者が、将来の暗号解析に備える次期プロトコルv2の検討を表明。現行環境で取れる対策として、256ビットの事前共有鍵（PSK）を安全に配布して追加する方法を挙げています。既存の公開鍵暗号に共通鍵による保護を重ねる仕組みで、導入時の要点は鍵を安全に共有する経路の確保。</title>
+      <link>https://x.com/MalwareBibleJP/status/2131524187617706453</link>
+      <description>📕「マルウエアの教科書」著者 | 吉川孝志 | 増補改訂版🌟発売中: VPN「 WireGuard 」の開発者が、将来の暗号解析に備える次期プロトコルv2の検討を表明。現行環境で取れる対策として、256ビットの事前共有鍵（PSK）を安全に配布して追加する方法を挙げています。既存の公開鍵暗号に共通鍵による保護を重ねる仕組みで、導入時の要点は鍵を安全に共有する経路の確保。</description>
+      <pubDate>Fri, 11 Dec 2026 22:59:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/MalwareBibleJP/status/2131524187617706453</guid>
+    </item>
+    <item>
       <title>tailscale ってメッシュVPN構築サービスがいい感じ。通信基盤は wireGuard かつ超めんどうなRouterのポート転送設定とかなしでいけるようにいい感じにしてくれてる。</title>
       <link>https://x.com/townBlackcat/status/2131384831527518214</link>
       <description>地域猫の黒いの: tailscale ってメッシュVPN構築サービスがいい感じ。通信基盤は wireGuard かつ超めんどうなRouterのポート転送設定とかなしでいけるようにいい感じにしてくれてる。</description>
@@ -255,27 +276,6 @@
       <description>EggMan256 🔆: OpenVPN(ブリッジモード)と WireGuard の両立ができそう。いい感じになりかけで詰みかけている…</description>
       <pubDate>Mon, 07 Dec 2026 11:04:57 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/EggMan256/status/2129894928994193820</guid>
-    </item>
-    <item>
-      <title>これは余談で、Orcaからスマホで自宅PCのAIエージェント操作できるようにした時のコラム。Tailscaleは知らんかった、 WireGuard はipsecとの違い抑えれてなかったから勉強なった https://t.co/FX17dPbwrs</title>
-      <link>https://x.com/syun_blue/status/2129848655456739788</link>
-      <description>shunichiro: これは余談で、Orcaからスマホで自宅PCのAIエージェント操作できるようにした時のコラム。Tailscaleは知らんかった、 WireGuard はipsecとの違い抑えれてなかったから勉強なった https://t.co/FX17dPbwrs</description>
-      <pubDate>Mon, 07 Dec 2026 08:01:04 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/syun_blue/status/2129848655456739788</guid>
-    </item>
-    <item>
-      <title>certbotはrenewで384に、sshは521に、gpgはrsa4096のまま、 wireguard はpreshared追加。で256bitEC対応は一旦全部かな</title>
-      <link>https://x.com/cause_less/status/2129791295430541359</link>
-      <description>ko-zu: certbotはrenewで384に、sshは521に、gpgはrsa4096のまま、 wireguard はpreshared追加。で256bitEC対応は一旦全部かな</description>
-      <pubDate>Mon, 07 Dec 2026 04:13:09 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/cause_less/status/2129791295430541359</guid>
-    </item>
-    <item>
-      <title>(ﾉД`)？ 先々週の週末,自宅リモートRDP接続について復旧,今回は443tcpは最新OPENVPN化して旧環境踏襲,443udpは wireguard にしたのですが, wireguard 通信軽い(速い)なぁ,体感できる位に, まあTCP over TCPなのはホテル等port塞がれてる等の対処なので遅いのは織り込み済みですが</title>
-      <link>https://x.com/sq317/status/2129780870542442987</link>
-      <description>SQ31,: (ﾉД`)？ 先々週の週末,自宅リモートRDP接続について復旧,今回は443tcpは最新OPENVPN化して旧環境踏襲,443udpは wireguard にしたのですが, wireguard 通信軽い(速い)なぁ,体感できる位に, まあTCP over TCPなのはホテル等port塞がれてる等の対処なので遅いのは織り込み済みですが</description>
-      <pubDate>Mon, 07 Dec 2026 03:31:43 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sq317/status/2129780870542442987</guid>
     </item>
   </channel>
 </rss>
