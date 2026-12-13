@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@momotomo1 ZRAM の占有率から原因を切り分け、120Hz化やARTコンパイル、バッテリー最適化の除外まで順に潰す流れが実務的ですね。ただ一度に変えると、どれが効いたか・通知遅延などの副作用がどれ由来か分からなくなるので、発熱と電池の減り方を記録しながら1つずつ当てるのが安全だと思います。</title>
+      <link>https://x.com/kumasan_pulves0/status/2131896939780489281</link>
+      <description>クマ: @momotomo1 ZRAM の占有率から原因を切り分け、120Hz化やARTコンパイル、バッテリー最適化の除外まで順に潰す流れが実務的ですね。ただ一度に変えると、どれが効いたか・通知遅延などの副作用がどれ由来か分からなくなるので、発熱と電池の減り方を記録しながら1つずつ当てるのが安全だと思います。</description>
+      <pubDate>Sat, 12 Dec 2026 23:40:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kumasan_pulves0/status/2131896939780489281</guid>
+    </item>
+    <item>
       <title>RAM高騰下は増設よりswap階層化が有効。 zram は2-3倍圧縮のRAM内swap、zswapはRAMの20%を上限に圧縮し最古ページをディスクへ退避。読出は zram 約2-10µs、NVMe約0.1ms。NVMe環境はzswap+ディスクswapを推奨 / Surviving the RAMpocalypse: swap, zram and zswap on Linux https://t.co/NImqiA1uXI</title>
       <link>https://x.com/__su888/status/2131149961257779672</link>
       <description>su8 / denchu: RAM高騰下は増設よりswap階層化が有効。 zram は2-3倍圧縮のRAM内swap、zswapはRAMの20%を上限に圧縮し最古ページをディスクへ退避。読出は zram 約2-10µs、NVMe約0.1ms。NVMe環境はzswap+ディスクswapを推奨 / Surviving the RAMpocalypse: swap, zram and zswap on Linux https://t.co/NImqiA1uXI</description>
@@ -269,13 +276,6 @@
       <description>ガミラス帝国中央銀行（ガミ公）💙💛@テロン諸国の国家デフォルト🪦をのんびり観察する異星人: ubuntuの動作を早くするパッケージとしてpreload,prelink, zram -configの３つがあって、 $ sudo apt-get install preload prelink zram -config -y で実際、かなり動作が早くなる。しかし最近はprelink（≒先読みする機能）は非推奨らしく、ubuntu2026.04.1では見つからなかった。 メモ…_φ(･_･</description>
       <pubDate>Tue, 17 Nov 2026 16:40:15 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/QoQ_YoY_MoM/status/2122731552488718810</guid>
-    </item>
-    <item>
-      <title>【記事更新】【完全検証】NVMe SSD への定常書き込みを「ゼロ」にする：Debian・Nginx・MariaDB・WordPress の RAM ディスク（tmpfs/ zram ）最適化ガイド #技術ブログ #Linux https://t.co/Axu2Fdg9C6</title>
-      <link>https://x.com/Chahaaaaaan7000/status/2121786542297632992</link>
-      <description>ちゃーはん: 【記事更新】【完全検証】NVMe SSD への定常書き込みを「ゼロ」にする：Debian・Nginx・MariaDB・WordPress の RAM ディスク（tmpfs/ zram ）最適化ガイド #技術ブログ #Linux https://t.co/Axu2Fdg9C6</description>
-      <pubDate>Sun, 15 Nov 2026 02:05:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Chahaaaaaan7000/status/2121786542297632992</guid>
     </item>
   </channel>
 </rss>
