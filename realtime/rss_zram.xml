@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/kumasan_pulves0/status/2131896939780489281</guid>
     </item>
     <item>
+      <title>インストールは対話式のminstallで、ディスク全体をantiX一本にした。メモリ2GBなので、スワップファイル2GB＋ zram （メモリ圧縮）を併用。ロケールは日本語、タイムゾーンはAsia/Tokyo、RTCはUTC設定にしておくと後が楽</title>
+      <link>https://x.com/yoshio81/status/2131732654861291594</link>
+      <description>yoshio81: インストールは対話式のminstallで、ディスク全体をantiX一本にした。メモリ2GBなので、スワップファイル2GB＋ zram （メモリ圧縮）を併用。ロケールは日本語、タイムゾーンはAsia/Tokyo、RTCはUTC設定にしておくと後が楽</description>
+      <pubDate>Sat, 12 Dec 2026 12:47:25 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yoshio81/status/2131732654861291594</guid>
+    </item>
+    <item>
       <title>RAM高騰下は増設よりswap階層化が有効。 zram は2-3倍圧縮のRAM内swap、zswapはRAMの20%を上限に圧縮し最古ページをディスクへ退避。読出は zram 約2-10µs、NVMe約0.1ms。NVMe環境はzswap+ディスクswapを推奨 / Surviving the RAMpocalypse: swap, zram and zswap on Linux https://t.co/NImqiA1uXI</title>
       <link>https://x.com/__su888/status/2131149961257779672</link>
       <description>su8 / denchu: RAM高騰下は増設よりswap階層化が有効。 zram は2-3倍圧縮のRAM内swap、zswapはRAMの20%を上限に圧縮し最古ページをディスクへ退避。読出は zram 約2-10µs、NVMe約0.1ms。NVMe環境はzswap+ディスクswapを推奨 / Surviving the RAMpocalypse: swap, zram and zswap on Linux https://t.co/NImqiA1uXI</description>

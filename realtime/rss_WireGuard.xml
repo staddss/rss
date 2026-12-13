@@ -5,11 +5,74 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@JQEDCufdc850319 13歳中一です！ 家に64GB/20コア40スレッドのラック鯖起きて最近だとClaudeしばき倒していろいろ作ってます よくいるようなAI発達してからプログラマーに来たようなやつじゃなくAI発達前からpythonとLinuxそしてネットワーク関係触ってました WireGuard とiptablesで戦ってた</title>
+      <link>https://x.com/JUNKERsLab/status/2132169557469192487</link>
+      <description>JUNKERs Lab: @JQEDCufdc850319 13歳中一です！ 家に64GB/20コア40スレッドのラック鯖起きて最近だとClaudeしばき倒していろいろ作ってます よくいるようなAI発達してからプログラマーに来たようなやつじゃなくAI発達前からpythonとLinuxそしてネットワーク関係触ってました WireGuard とiptablesで戦ってた</description>
+      <pubDate>Sun, 13 Dec 2026 17:43:30 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/JUNKERsLab/status/2132169557469192487</guid>
+    </item>
+    <item>
+      <title>ワイはふいんきで毎日 WireGuard を使っている....😖 https://t.co/j9x24zRza7</title>
+      <link>https://x.com/t0mmy_33/status/2132136246873104732</link>
+      <description>t0mmy: ワイはふいんきで毎日 WireGuard を使っている....😖 https://t.co/j9x24zRza7</description>
+      <pubDate>Sun, 13 Dec 2026 15:31:09 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/t0mmy_33/status/2132136246873104732</guid>
+    </item>
+    <item>
+      <title>@1kara_network 確かに、それが一番簡明そうですね Wireguard 使えばB→A側の接続だけ通れば行けるのでルール追加しなくても出来そう、と思ったんですが、よく考えたらあんまり実用上変わらなさそう……</title>
+      <link>https://x.com/gigaonion/status/2132121933349331041</link>
+      <description>ぎがおにおん@インフラごっこ: @1kara_network 確かに、それが一番簡明そうですね Wireguard 使えばB→A側の接続だけ通れば行けるのでルール追加しなくても出来そう、と思ったんですが、よく考えたらあんまり実用上変わらなさそう……</description>
+      <pubDate>Sun, 13 Dec 2026 14:34:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gigaonion/status/2132121933349331041</guid>
+    </item>
+    <item>
+      <title>tailscaleで困るほどネットワークに精通している人は wireguard とかリレーサーバーとか置けるはずなので困らない</title>
+      <link>https://x.com/enkunkun/status/2132115331066089854</link>
+      <description>陽: tailscaleで困るほどネットワークに精通している人は wireguard とかリレーサーバーとか置けるはずなので困らない</description>
+      <pubDate>Sun, 13 Dec 2026 14:08:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/enkunkun/status/2132115331066089854</guid>
+    </item>
+    <item>
+      <title>sill ubuntu互換ホストとmacで動かしててかなり快適だが あとは個人的にはtailscaleや wireguard みたいなvpn使わずに繋がるとより良いのだが、と無限に思ってる</title>
+      <link>https://x.com/tamesudo/status/2132106100002705912</link>
+      <description>Termelik: sill ubuntu互換ホストとmacで動かしててかなり快適だが あとは個人的にはtailscaleや wireguard みたいなvpn使わずに繋がるとより良いのだが、と無限に思ってる</description>
+      <pubDate>Sun, 13 Dec 2026 13:31:21 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tamesudo/status/2132106100002705912</guid>
+    </item>
+    <item>
+      <title>SliTaz、往年のfloppyLinuxを彷彿とさせる…… ダム端末というか、SSH、RDP、VNCあたりを触れる端末としては優秀そう。あとは Wireguard /Tailscaleあたり喋れれば言うことなしなのでは</title>
+      <link>https://x.com/kuzu_doh/status/2132103330935755154</link>
+      <description>くず/カナタニチアキ 12/30 おもバザ大崎: SliTaz、往年のfloppyLinuxを彷彿とさせる…… ダム端末というか、SSH、RDP、VNCあたりを触れる端末としては優秀そう。あとは Wireguard /Tailscaleあたり喋れれば言うことなしなのでは</description>
+      <pubDate>Sun, 13 Dec 2026 13:20:21 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kuzu_doh/status/2132103330935755154</guid>
+    </item>
+    <item>
+      <title>リモートゲームを実現するために、 WireGuard とクラウドVMで通信経路を構築しているのか… それを考えると、PactWireでは、通信経路の確保から認証、リアルタイムデータ配送、制御通信までを既存の通信基盤に任せられそう。 今回の用途に関連する通信能力は、既に揃っている気がする。 https://t.co/92jigPM6gF</title>
+      <link>https://x.com/Skysht3Life/status/2132082445659083203</link>
+      <description>skysht: リモートゲームを実現するために、 WireGuard とクラウドVMで通信経路を構築しているのか… それを考えると、PactWireでは、通信経路の確保から認証、リアルタイムデータ配送、制御通信までを既存の通信基盤に任せられそう。 今回の用途に関連する通信能力は、既に揃っている気がする。 https://t.co/92jigPM6gF</description>
+      <pubDate>Sun, 13 Dec 2026 11:57:21 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Skysht3Life/status/2132082445659083203</guid>
+    </item>
+    <item>
+      <title>これだけで wireguard の自動起動が設定できるというのは、流石にsystemdが便利と言わざるを得ない（） https://t.co/VY6dOUuGgi</title>
+      <link>https://x.com/gigaonion/status/2132053723035914521</link>
+      <description>ぎがおにおん@インフラごっこ: これだけで wireguard の自動起動が設定できるというのは、流石にsystemdが便利と言わざるを得ない（） https://t.co/VY6dOUuGgi</description>
+      <pubDate>Sun, 13 Dec 2026 10:03:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gigaonion/status/2132053723035914521</guid>
+    </item>
+    <item>
       <title>@Kira199601 wireguard -install 真香，敲两行命令就搞定 🔥</title>
       <link>https://x.com/KOF97AI/status/2132031881181114757</link>
       <description>Nathan AI Lab ｜ AI Agent 实战: @Kira199601 wireguard -install 真香，敲两行命令就搞定 🔥</description>
       <pubDate>Sun, 13 Dec 2026 08:36:26 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/KOF97AI/status/2132031881181114757</guid>
+    </item>
+    <item>
+      <title>初回起動したときに接続したコロケーション先に wireguard で繋ぎに行くのですがKIXコロケだと接続できなかった気がする。HKGとSFOとかだと接続できた気がする https://t.co/K1HqfwhhzV https://t.co/MShLJcw5J1</title>
+      <link>https://x.com/cccpnato/status/2132019599872827498</link>
+      <description>ゆ ｜ す け: 初回起動したときに接続したコロケーション先に wireguard で繋ぎに行くのですがKIXコロケだと接続できなかった気がする。HKGとSFOとかだと接続できた気がする https://t.co/K1HqfwhhzV https://t.co/MShLJcw5J1</description>
+      <pubDate>Sun, 13 Dec 2026 07:47:38 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/cccpnato/status/2132019599872827498</guid>
     </item>
     <item>
       <title>なんでさくらのVM経由にしてるのだろうか NAT越えのため+ WireGuard 素で使いたいみたいな感じなのか https://t.co/U0Wkg3dFXf</title>
@@ -213,69 +276,6 @@
       <description>ふりゃん / Tsuβaki: 自宅鯖にmuse用のVM立ててtailscaleで繋いでmuseが自由に使えるようにした 最初普通に WireGuard でやろうとしたけどMuse側でUDP止められるらしくTCPでいけるTailscaleになった</description>
       <pubDate>Thu, 10 Dec 2026 02:02:33 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/flyan495/status/2130845596114370578</guid>
-    </item>
-    <item>
-      <title>とりあえずLinodeにおいて置いた WireGuard VPNのハブサーバーを撤収し、Tailscaleで全面的に再構築してみた。 スマホ用VPN兼Tailscale内ノード用DNSはRPi5で用意し、アクセスルーター直結にしたことでパフォーマンスもよい感じ。 後はTailscale本体が攻撃されたときの対策でTailnet Lockをセットする。</title>
-      <link>https://x.com/my04337/status/2130820501048283403</link>
-      <description>εχα / tomoteru: とりあえずLinodeにおいて置いた WireGuard VPNのハブサーバーを撤収し、Tailscaleで全面的に再構築してみた。 スマホ用VPN兼Tailscale内ノード用DNSはRPi5で用意し、アクセスルーター直結にしたことでパフォーマンスもよい感じ。 後はTailscale本体が攻撃されたときの対策でTailnet Lockをセットする。</description>
-      <pubDate>Thu, 10 Dec 2026 00:22:50 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/my04337/status/2130820501048283403</guid>
-    </item>
-    <item>
-      <title>有料RPCコストを90〜99%節約出来る技術アルヨ... あとeRPC使うのもいい WireGuard メッシュ組むのもいい OCI使って自分でインフラ組むのもイイヨ 100円の有料noteでも出すか...</title>
-      <link>https://x.com/kasousekai2/status/2130674967058788561</link>
-      <description>せっか: 有料RPCコストを90〜99%節約出来る技術アルヨ... あとeRPC使うのもいい WireGuard メッシュ組むのもいい OCI使って自分でインフラ組むのもイイヨ 100円の有料noteでも出すか...</description>
-      <pubDate>Wed, 09 Dec 2026 14:44:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kasousekai2/status/2130674967058788561</guid>
-    </item>
-    <item>
-      <title>スマホからでも WireGuard 経由で全てのサーバーにアクセスできるようになったから、しばらくこれで様子見るか。 ホンマは買ってきたRZ6（vPro対応）でUbuntu＋SoftetherでL2 VPN構築しようと思ったけど…</title>
-      <link>https://x.com/EggMan256/status/2130618926640034044</link>
-      <description>EggMan256 🔆: スマホからでも WireGuard 経由で全てのサーバーにアクセスできるようになったから、しばらくこれで様子見るか。 ホンマは買ってきたRZ6（vPro対応）でUbuntu＋SoftetherでL2 VPN構築しようと思ったけど…</description>
-      <pubDate>Wed, 09 Dec 2026 11:01:51 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/EggMan256/status/2130618926640034044</guid>
-    </item>
-    <item>
-      <title>【Amazonで話題】＜評価数100件超＞GL.iNet WiFi6 トラベル ルーター VPN 無線LANルーター 2.5Gbps WANポート ギガビット AdGuard Home |VPN Client |OpenVPN | Wireguard … 🗃️パソコン・周辺機器 » 無線LAN・ネットワーク機器 » 無線・有線LANルーター ＜広告＞ https://t.co/N9CrPnrwSq</title>
-      <link>https://x.com/dIRcSXym9/status/2130576180226957610</link>
-      <description>恋愛禁止: 【Amazonで話題】＜評価数100件超＞GL.iNet WiFi6 トラベル ルーター VPN 無線LANルーター 2.5Gbps WANポート ギガビット AdGuard Home |VPN Client |OpenVPN | Wireguard … 🗃️パソコン・周辺機器 » 無線LAN・ネットワーク機器 » 無線・有線LANルーター ＜広告＞ https://t.co/N9CrPnrwSq</description>
-      <pubDate>Wed, 09 Dec 2026 08:12:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/dIRcSXym9/status/2130576180226957610</guid>
-    </item>
-    <item>
-      <title>wireguard のセットアップするの忘れてた。 時間ある時にやらないとな。</title>
-      <link>https://x.com/agisay/status/2130571753386860759</link>
-      <description>あぎさい: wireguard のセットアップするの忘れてた。 時間ある時にやらないとな。</description>
-      <pubDate>Wed, 09 Dec 2026 07:54:24 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/agisay/status/2130571753386860759</guid>
-    </item>
-    <item>
-      <title>@kumoha683 普通に保守回線と変わらんような... それか WireGuard を使ってる仕組みとかでもええのかなぁと思ったり。</title>
-      <link>https://x.com/__nakoa__/status/2130279351434506591</link>
-      <description>なこあ: @kumoha683 普通に保守回線と変わらんような... それか WireGuard を使ってる仕組みとかでもええのかなぁと思ったり。</description>
-      <pubDate>Tue, 08 Dec 2026 12:32:30 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/__nakoa__/status/2130279351434506591</guid>
-    </item>
-    <item>
-      <title>ホテルやカフェのフリーWi-FiでMillenVPNが繋がらないときは、手順を絞って切り分けるとすぐ復旧できます。 ・先にVPNをオフにしてWi-Fiのブラウザ利用規約同意を済ませます ・アプリの接続プロトコルを WireGuard やOpenVPNへ変えます https://t.co/AM4tWPYGF2</title>
-      <link>https://x.com/gadgeshield/status/2130266043788718271</link>
-      <description>ガジェシールド｜外出先PC・スマホの安全防衛ナビ: ホテルやカフェのフリーWi-FiでMillenVPNが繋がらないときは、手順を絞って切り分けるとすぐ復旧できます。 ・先にVPNをオフにしてWi-Fiのブラウザ利用規約同意を済ませます ・アプリの接続プロトコルを WireGuard やOpenVPNへ変えます https://t.co/AM4tWPYGF2</description>
-      <pubDate>Tue, 08 Dec 2026 11:39:37 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gadgeshield/status/2130266043788718271</guid>
-    </item>
-    <item>
-      <title>@riverleaf88 我站 wireguard 😆</title>
-      <link>https://x.com/heyjo_Z/status/2130232328743948680</link>
-      <description>Joy: @riverleaf88 我站 wireguard 😆</description>
-      <pubDate>Tue, 08 Dec 2026 09:25:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/heyjo_Z/status/2130232328743948680</guid>
-    </item>
-    <item>
-      <title>ハイブリッド方式の守りが効くのは、両方のデバイスがv1.106以降の接続です。 片方だけ更新しても、古い版との接続は標準の WireGuard ハンドシェイクのままです。 tailnetのデバイスの版をそろえていますか。 https://t.co/eaEIo38KAS</title>
-      <link>https://x.com/takehora/status/2130184916855877723</link>
-      <description>Yoichiro Takehora (竹洞 陽一郎) | 株式会社Spelldata: ハイブリッド方式の守りが効くのは、両方のデバイスがv1.106以降の接続です。 片方だけ更新しても、古い版との接続は標準の WireGuard ハンドシェイクのままです。 tailnetのデバイスの版をそろえていますか。 https://t.co/eaEIo38KAS</description>
-      <pubDate>Tue, 08 Dec 2026 06:17:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/takehora/status/2130184916855877723</guid>
     </item>
   </channel>
 </rss>
