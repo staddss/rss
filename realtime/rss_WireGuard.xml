@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@sounisi5011 headscaleである程度解決しますが そこまでやるなら wireguard とかでもよくなるという.... 私の場合P2Pのメッシュを重視しているので headscaleで 使い続けていますが。</title>
+      <link>https://x.com/Sio04122/status/2132356754898038952</link>
+      <description>本塩おり: @sounisi5011 headscaleである程度解決しますが そこまでやるなら wireguard とかでもよくなるという.... 私の場合P2Pのメッシュを重視しているので headscaleで 使い続けていますが。</description>
+      <pubDate>Mon, 14 Dec 2026 06:07:22 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Sio04122/status/2132356754898038952</guid>
+    </item>
+    <item>
+      <title>@sashisashi569 WireGuard 入れたりVLAN切ったりは面白いですよ</title>
+      <link>https://x.com/Aomaru_S/status/2132347309711339900</link>
+      <description>Aomaru.S: @sashisashi569 WireGuard 入れたりVLAN切ったりは面白いですよ</description>
+      <pubDate>Mon, 14 Dec 2026 05:29:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Aomaru_S/status/2132347309711339900</guid>
+    </item>
+    <item>
+      <title>@kakuni_0730 自宅ラボのVLANや WireGuard 設定を触るとき、日本語UI付きのコンテナで立ち上げられるならVyOS移行の腰が一気に軽くなりそう</title>
+      <link>https://x.com/maruo_select/status/2132337834887655800</link>
+      <description>まるお📝: @kakuni_0730 自宅ラボのVLANや WireGuard 設定を触るとき、日本語UI付きのコンテナで立ち上げられるならVyOS移行の腰が一気に軽くなりそう</description>
+      <pubDate>Mon, 14 Dec 2026 04:52:11 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/maruo_select/status/2132337834887655800</guid>
+    </item>
+    <item>
+      <title>今朝、家にあるUbuntu 24.04 LTSを、26.04 LTSにしたら大混乱。 ・ WireGuard (VPN)サーバが使えなくなる ・2つあるうちの、ほぼ使っていないメールサーバにメールが届かない どちらも設定が書き換えられていました。 メインのメールサーバは、当面の間は24.04 LTSで運用します。</title>
+      <link>https://x.com/kameo_himitsu/status/2132318950667202811</link>
+      <description>かめお: 今朝、家にあるUbuntu 24.04 LTSを、26.04 LTSにしたら大混乱。 ・ WireGuard (VPN)サーバが使えなくなる ・2つあるうちの、ほぼ使っていないメールサーバにメールが届かない どちらも設定が書き換えられていました。 メインのメールサーバは、当面の間は24.04 LTSで運用します。</description>
+      <pubDate>Mon, 14 Dec 2026 03:37:09 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kameo_himitsu/status/2132318950667202811</guid>
+    </item>
+    <item>
       <title>@clixcc Tailscaleで外から自宅の音楽を聴くの、いいですね。PureStream はもっと手軽に、6桁PINでPurePlayerと WireGuard 直連するだけ。グローバルIPもDDNSもポート解放も要りません。NASの曲はどのくらい置いてます？</title>
       <link>https://x.com/efficientlab1/status/2132198949176189408</link>
       <description>efflab: @clixcc Tailscaleで外から自宅の音楽を聴くの、いいですね。PureStream はもっと手軽に、6桁PINでPurePlayerと WireGuard 直連するだけ。グローバルIPもDDNSもポート解放も要りません。NASの曲はどのくらい置いてます？</description>
@@ -248,34 +276,6 @@
       <description>さやさやさやか: ネットワーク力が乏しいわい。はじめて WireGuard を設定してたんだけど、これはすごいのだわ。ここ数年で知ったカーネルの機能の中で一番感動したかもしれん。</description>
       <pubDate>Thu, 10 Dec 2026 14:04:12 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/38sayasayaka/status/2131027202729001172</guid>
-    </item>
-    <item>
-      <title>AIエージェントの通信出口を統一 クラウド上のAIから自宅GPUや日本IPへ安全に接続。 WireGuard + Tailscaleで簡単構築。 🔗 https://t.co/5hVnUKweUd #AIAgents # WireGuard #Tailscale</title>
-      <link>https://x.com/zapabob_ouj/status/2130954284456108115</link>
-      <description>ボブにゃんVRC: AIエージェントの通信出口を統一 クラウド上のAIから自宅GPUや日本IPへ安全に接続。 WireGuard + Tailscaleで簡単構築。 🔗 https://t.co/5hVnUKweUd #AIAgents # WireGuard #Tailscale</description>
-      <pubDate>Thu, 10 Dec 2026 09:14:27 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/zapabob_ouj/status/2130954284456108115</guid>
-    </item>
-    <item>
-      <title>IPsecか WireGuard なら受け付けてるので、他にも誰か繋ぎませんか？</title>
-      <link>https://x.com/shunrin824/status/2130943134683324424</link>
-      <description>しゅんりん＠世に文月のあらんことを: IPsecか WireGuard なら受け付けてるので、他にも誰か繋ぎませんか？</description>
-      <pubDate>Thu, 10 Dec 2026 08:30:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shunrin824/status/2130943134683324424</guid>
-    </item>
-    <item>
-      <title>Peer Relaysは、tailnet内のノードをUDPで中継するリレーに指定する機能で、通信は WireGuard で暗号化されたまま中継されます。 使うには、リレーのUDPポートに外から届くようにし、グラントで利用を制御します。 記事の12.5倍は、筆者の1つの環境での計測値です。 https://t.co/y1TdPEXeur</title>
-      <link>https://x.com/spelldata/status/2130908435952681137</link>
-      <description>株式会社Spelldata | ITシステムの非機能要件（性能・信頼性・セキュリティ）の専門企業: Peer Relaysは、tailnet内のノードをUDPで中継するリレーに指定する機能で、通信は WireGuard で暗号化されたまま中継されます。 使うには、リレーのUDPポートに外から届くようにし、グラントで利用を制御します。 記事の12.5倍は、筆者の1つの環境での計測値です。 https://t.co/y1TdPEXeur</description>
-      <pubDate>Thu, 10 Dec 2026 06:12:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/spelldata/status/2130908435952681137</guid>
-    </item>
-    <item>
-      <title>@afkk1000 @riverleaf88 no. 思想已經被禁錮了. netbird 開源程度更高. 底層都是 WireGuard ，netbird 自我可控最高</title>
-      <link>https://x.com/liudaddyr7ay/status/2130881776625307719</link>
-      <description>liu daddy: @afkk1000 @riverleaf88 no. 思想已經被禁錮了. netbird 開源程度更高. 底層都是 WireGuard ，netbird 自我可控最高</description>
-      <pubDate>Thu, 10 Dec 2026 04:26:20 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/liudaddyr7ay/status/2130881776625307719</guid>
     </item>
   </channel>
 </rss>
