@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@clixcc Tailscaleで外から自宅の音楽を聴くの、いいですね。PureStream はもっと手軽に、6桁PINでPurePlayerと WireGuard 直連するだけ。グローバルIPもDDNSもポート解放も要りません。NASの曲はどのくらい置いてます？</title>
+      <link>https://x.com/efficientlab1/status/2132198949176189408</link>
+      <description>efflab: @clixcc Tailscaleで外から自宅の音楽を聴くの、いいですね。PureStream はもっと手軽に、6桁PINでPurePlayerと WireGuard 直連するだけ。グローバルIPもDDNSもポート解放も要りません。NASの曲はどのくらい置いてます？</description>
+      <pubDate>Sun, 13 Dec 2026 19:40:18 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/efficientlab1/status/2132198949176189408</guid>
+    </item>
+    <item>
       <title>@JQEDCufdc850319 13歳中一です！ 家に64GB/20コア40スレッドのラック鯖起きて最近だとClaudeしばき倒していろいろ作ってます よくいるようなAI発達してからプログラマーに来たようなやつじゃなくAI発達前からpythonとLinuxそしてネットワーク関係触ってました WireGuard とiptablesで戦ってた</title>
       <link>https://x.com/JUNKERsLab/status/2132169557469192487</link>
       <description>JUNKERs Lab: @JQEDCufdc850319 13歳中一です！ 家に64GB/20コア40スレッドのラック鯖起きて最近だとClaudeしばき倒していろいろ作ってます よくいるようなAI発達してからプログラマーに来たようなやつじゃなくAI発達前からpythonとLinuxそしてネットワーク関係触ってました WireGuard とiptablesで戦ってた</description>
@@ -269,13 +276,6 @@
       <description>liu daddy: @afkk1000 @riverleaf88 no. 思想已經被禁錮了. netbird 開源程度更高. 底層都是 WireGuard ，netbird 自我可控最高</description>
       <pubDate>Thu, 10 Dec 2026 04:26:20 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/liudaddyr7ay/status/2130881776625307719</guid>
-    </item>
-    <item>
-      <title>自宅鯖にmuse用のVM立ててtailscaleで繋いでmuseが自由に使えるようにした 最初普通に WireGuard でやろうとしたけどMuse側でUDP止められるらしくTCPでいけるTailscaleになった</title>
-      <link>https://x.com/flyan495/status/2130845596114370578</link>
-      <description>ふりゃん / Tsuβaki: 自宅鯖にmuse用のVM立ててtailscaleで繋いでmuseが自由に使えるようにした 最初普通に WireGuard でやろうとしたけどMuse側でUDP止められるらしくTCPでいけるTailscaleになった</description>
-      <pubDate>Thu, 10 Dec 2026 02:02:33 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/flyan495/status/2130845596114370578</guid>
     </item>
   </channel>
 </rss>
