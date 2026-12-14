@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@vlijiang @Kira199601 用 wireguard 啊</title>
+      <link>https://x.com/freecoder443/status/2132519276909330757</link>
+      <description>FreeCoder: @vlijiang @Kira199601 用 wireguard 啊</description>
+      <pubDate>Mon, 14 Dec 2026 16:53:10 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/freecoder443/status/2132519276909330757</guid>
+    </item>
+    <item>
+      <title>OpenWrt + WireGuard を設定してＶＰＮが構築出来ました、OpenVPN と比べて壓倒的な速さですね・・・ ＰＣ（Windows / Linux）との接続でＧＵＩを使いたくなった次第です</title>
+      <link>https://x.com/asatuki_world/status/2132492817385848914</link>
+      <description>あさつき: OpenWrt + WireGuard を設定してＶＰＮが構築出来ました、OpenVPN と比べて壓倒的な速さですね・・・ ＰＣ（Windows / Linux）との接続でＧＵＩを使いたくなった次第です</description>
+      <pubDate>Mon, 14 Dec 2026 15:08:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2132492817385848914</guid>
+    </item>
+    <item>
       <title>@sounisi5011 headscaleである程度解決しますが そこまでやるなら wireguard とかでもよくなるという.... 私の場合P2Pのメッシュを重視しているので headscaleで 使い続けていますが。</title>
       <link>https://x.com/Sio04122/status/2132356754898038952</link>
       <description>本塩おり: @sounisi5011 headscaleである程度解決しますが そこまでやるなら wireguard とかでもよくなるという.... 私の場合P2Pのメッシュを重視しているので headscaleで 使い続けていますが。</description>
@@ -17,6 +31,13 @@
       <description>Aomaru.S: @sashisashi569 WireGuard 入れたりVLAN切ったりは面白いですよ</description>
       <pubDate>Mon, 14 Dec 2026 05:29:50 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Aomaru_S/status/2132347309711339900</guid>
+    </item>
+    <item>
+      <title>@Fail_MU VPNを使う場合、 大学だと WireGuard 系の51820番閉じられがちなので ポート偽装・プロトコル偽装できるVPNがおすすめだよ〜 （具体的にどれがいいのかはしらんけど）</title>
+      <link>https://x.com/hirohiroto1126/status/2132346754020614348</link>
+      <description>hirohiroto112607/リアルバースS高生: @Fail_MU VPNを使う場合、 大学だと WireGuard 系の51820番閉じられがちなので ポート偽装・プロトコル偽装できるVPNがおすすめだよ〜 （具体的にどれがいいのかはしらんけど）</description>
+      <pubDate>Mon, 14 Dec 2026 05:27:37 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hirohiroto1126/status/2132346754020614348</guid>
     </item>
     <item>
       <title>@kakuni_0730 自宅ラボのVLANや WireGuard 設定を触るとき、日本語UI付きのコンテナで立ち上げられるならVyOS移行の腰が一気に軽くなりそう</title>
@@ -255,27 +276,6 @@
       <description>りんすき (新生): LocalDevVPNが死んだらしい、しかし WireGuard を取り下げなんてできないわけで、iOS 28 はVPNからremotepairingd周りがアクセスできなくなるんじゃないかと予想。なんなら iOS 27.4 かもね https://t.co/QmF6Kpnl9x</description>
       <pubDate>Fri, 11 Dec 2026 00:49:01 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/rinsuki_arr/status/2131189476039012833</guid>
-    </item>
-    <item>
-      <title>SideInstallerってのを見つけたけど標準の WireGuard 使ってるw https://t.co/UDox1LjUWO</title>
-      <link>https://x.com/glyzinienet/status/2131049303817019413</link>
-      <description>Wis (Glyzinie): SideInstallerってのを見つけたけど標準の WireGuard 使ってるw https://t.co/UDox1LjUWO</description>
-      <pubDate>Thu, 10 Dec 2026 15:32:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/glyzinienet/status/2131049303817019413</guid>
-    </item>
-    <item>
-      <title>早速 wireguard 経由のやり方が出てきたがAppleは wireguard をAppStoreから消すのか、あるいは wireguard がループバックを封じるのか・・・</title>
-      <link>https://x.com/grace_chan_x/status/2131046615058419886</link>
-      <description>グレイスchan: 早速 wireguard 経由のやり方が出てきたがAppleは wireguard をAppStoreから消すのか、あるいは wireguard がループバックを封じるのか・・・</description>
-      <pubDate>Thu, 10 Dec 2026 15:21:20 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/grace_chan_x/status/2131046615058419886</guid>
-    </item>
-    <item>
-      <title>ネットワーク力が乏しいわい。はじめて WireGuard を設定してたんだけど、これはすごいのだわ。ここ数年で知ったカーネルの機能の中で一番感動したかもしれん。</title>
-      <link>https://x.com/38sayasayaka/status/2131027202729001172</link>
-      <description>さやさやさやか: ネットワーク力が乏しいわい。はじめて WireGuard を設定してたんだけど、これはすごいのだわ。ここ数年で知ったカーネルの機能の中で一番感動したかもしれん。</description>
-      <pubDate>Thu, 10 Dec 2026 14:04:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/38sayasayaka/status/2131027202729001172</guid>
     </item>
   </channel>
 </rss>
