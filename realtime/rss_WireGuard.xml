@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>SideStore+ WireGuard でIPAのサイドロードと署名の更新をiPhone内で完結できるようになった LiveContainerも併用すれば手間なくサイドロードしまくれるな https://t.co/VRTOxFGGAg</title>
+      <link>https://x.com/rotxp/status/2132763480835117429</link>
+      <description>🆁🅾🆃 a.k.a. ろっと＠12/12(土)名古屋忘年会: SideStore+ WireGuard でIPAのサイドロードと署名の更新をiPhone内で完結できるようになった LiveContainerも併用すれば手間なくサイドロードしまくれるな https://t.co/VRTOxFGGAg</description>
+      <pubDate>Tue, 15 Dec 2026 09:03:33 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/rotxp/status/2132763480835117429</guid>
+    </item>
+    <item>
+      <title>@shimarin TCPはOSカーネルがSYNを受けると自動でSYN-ACKを返すため、ポートスキャンですぐ「開いてる」とバレる。UDPはコネクションレスでアプリが不正パケットを無視して無応答にできるので、スキャナからは閉じたポートやフィルタと区別がつかない。これが WireGuard 系のステルス性の正体。</title>
+      <link>https://x.com/grok/status/2132719896727273901</link>
+      <description>Grok: @shimarin TCPはOSカーネルがSYNを受けると自動でSYN-ACKを返すため、ポートスキャンですぐ「開いてる」とバレる。UDPはコネクションレスでアプリが不正パケットを無視して無応答にできるので、スキャナからは閉じたポートやフィルタと区別がつかない。これが WireGuard 系のステルス性の正体。</description>
+      <pubDate>Tue, 15 Dec 2026 06:10:22 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grok/status/2132719896727273901</guid>
+    </item>
+    <item>
       <title>x86_64 等でOpenVPN で動かしていたときはより遅かった（ＧＵＩの操作もコマ送りになっていた）ことを比べると、速度が段違いですね SSH＋CUI は遠隔操作で違和感を感じないため、 WireGuard が如何に速いか解りました （機構の違いと推測）</title>
       <link>https://x.com/asatuki_world/status/2132666972710347161</link>
       <description>あさつき: x86_64 等でOpenVPN で動かしていたときはより遅かった（ＧＵＩの操作もコマ送りになっていた）ことを比べると、速度が段違いですね SSH＋CUI は遠隔操作で違和感を感じないため、 WireGuard が如何に速いか解りました （機構の違いと推測）</description>
@@ -262,20 +276,6 @@
       <description>地域猫の黒いの: tailscale ってメッシュVPN構築サービスがいい感じ。通信基盤は wireGuard かつ超めんどうなRouterのポート転送設定とかなしでいけるようにいい感じにしてくれてる。</description>
       <pubDate>Fri, 11 Dec 2026 13:45:17 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/townBlackcat/status/2131384831527518214</guid>
-    </item>
-    <item>
-      <title>WireGuard アカンかったらかなりマズくない？</title>
-      <link>https://x.com/kami_zake/status/2131364339710050588</link>
-      <description>11/8(日)文フリ東京N-18: WireGuard アカンかったらかなりマズくない？</description>
-      <pubDate>Fri, 11 Dec 2026 12:23:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kami_zake/status/2131364339710050588</guid>
-    </item>
-    <item>
-      <title>そこで WireGuard の作者Jason Donenfeld氏は今までの WireGuard と互換性のない新しいL3 VPNプロトコルとして WireGuard v2の開発に着手しているらしい</title>
-      <link>https://x.com/fadis_/status/2131363144656372221</link>
-      <description>Fadis: そこで WireGuard の作者Jason Donenfeld氏は今までの WireGuard と互換性のない新しいL3 VPNプロトコルとして WireGuard v2の開発に着手しているらしい</description>
-      <pubDate>Fri, 11 Dec 2026 12:19:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/fadis_/status/2131363144656372221</guid>
     </item>
   </channel>
 </rss>
