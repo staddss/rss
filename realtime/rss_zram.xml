@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@telu_insta_ai 機種変したのかと思うレベル、気になる。僕はAndroid端末を仕事の確認用に常時動かしていて、発熱とカクつきが地味に作業を止めるので、 ZRAM 逼迫や60Hz制限みたいな「設定の放置」が原因という切り口は盲点でした。root化なしで調べさせられるのはありがたいです。共有ありがとうございます。</title>
+      <link>https://x.com/Tachibanavoice/status/2132675501118607830</link>
+      <description>律｜AIで声の仕事を守る現役声優: @telu_insta_ai 機種変したのかと思うレベル、気になる。僕はAndroid端末を仕事の確認用に常時動かしていて、発熱とカクつきが地味に作業を止めるので、 ZRAM 逼迫や60Hz制限みたいな「設定の放置」が原因という切り口は盲点でした。root化なしで調べさせられるのはありがたいです。共有ありがとうございます。</description>
+      <pubDate>Tue, 15 Dec 2026 03:13:57 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Tachibanavoice/status/2132675501118607830</guid>
+    </item>
+    <item>
       <title>@momotomo1 ZRAM の占有率から原因を切り分け、120Hz化やARTコンパイル、バッテリー最適化の除外まで順に潰す流れが実務的ですね。ただ一度に変えると、どれが効いたか・通知遅延などの副作用がどれ由来か分からなくなるので、発熱と電池の減り方を記録しながら1つずつ当てるのが安全だと思います。</title>
       <link>https://x.com/kumasan_pulves0/status/2131896939780489281</link>
       <description>クマ: @momotomo1 ZRAM の占有率から原因を切り分け、120Hz化やARTコンパイル、バッテリー最適化の除外まで順に潰す流れが実務的ですね。ただ一度に変えると、どれが効いたか・通知遅延などの副作用がどれ由来か分からなくなるので、発熱と電池の減り方を記録しながら1つずつ当てるのが安全だと思います。</description>
@@ -269,13 +276,6 @@
       <description>ソラリス@メモリ192GBは基本的人権💉💉💉: ホストとVMの両方で zram 有効にすれば無限圧縮でメモリ消費ゼロになるのでは？（※なりません） 実際はFedora等みたいに「ゲストOS側が気を利かせてデフォルトで zram 有効」にしてるケースが多く、圧縮済みデータはホスト側で再圧縮もKSMも効かないのでメモリ消費量が減らない。 https://t.co/sORrIlpLNw</description>
       <pubDate>Fri, 20 Nov 2026 07:56:24 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/djed736/status/2123686887668031700</guid>
-    </item>
-    <item>
-      <title>Claude Codeだけでほぼメモリを食い尽くしてしまったので zram の領域をデフォルトの倍の700MBにしてみた 今のところ安定しているっぽい</title>
-      <link>https://x.com/shin__hod/status/2123471331866140771</link>
-      <description>人間休業中: Claude Codeだけでほぼメモリを食い尽くしてしまったので zram の領域をデフォルトの倍の700MBにしてみた 今のところ安定しているっぽい</description>
-      <pubDate>Thu, 19 Nov 2026 17:39:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shin__hod/status/2123471331866140771</guid>
     </item>
   </channel>
 </rss>

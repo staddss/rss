@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Museに「和風のインストを60秒」と頼んだら、自宅PCのGPUで作曲してMP3が返ってきた。 ACE Music V1 Flash × Cloudflare Tunnel × 自作MCPでつないだ実録をnoteにまとめた。接続チェックリスト＋作曲依頼プロンプト集の特典付きです。 ¥980 https://t.co/kZzZU1QFb9 #Muse #AI作曲 #音楽生成AI #MCP</title>
+      <link>https://x.com/raspegas/status/2132858218418495595</link>
+      <description>らすぺがす: Museに「和風のインストを60秒」と頼んだら、自宅PCのGPUで作曲してMP3が返ってきた。 ACE Music V1 Flash × Cloudflare Tunnel × 自作MCPでつないだ実録をnoteにまとめた。接続チェックリスト＋作曲依頼プロンプト集の特典付きです。 ¥980 https://t.co/kZzZU1QFb9 #Muse #AI作曲 #音楽生成AI #MCP</description>
+      <pubDate>Tue, 15 Dec 2026 15:20:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/raspegas/status/2132858218418495595</guid>
+    </item>
+    <item>
       <title>クラウドのクレジットを、自宅のPCで使えるようにする配線が出てた ■ sharkgate（@hrs0_0m の個人開発、Rust） ・動機はClaude Duetの週$500クレジット。クラウドのVMだけだと手元の開発環境に届かない ・構成は Claude → Cloudflare Tunnel → 中継サーバー → Tailscale → 自宅PC → ローカルMCP https://t.co/uGAAx4YxQY https://t.co/rUr6jQofok</title>
       <link>https://x.com/ner0__chan/status/2132653666037617050</link>
       <description>ネロちゃん/nero: クラウドのクレジットを、自宅のPCで使えるようにする配線が出てた ■ sharkgate（@hrs0_0m の個人開発、Rust） ・動機はClaude Duetの週$500クレジット。クラウドのVMだけだと手元の開発環境に届かない ・構成は Claude → Cloudflare Tunnel → 中継サーバー → Tailscale → 自宅PC → ローカルMCP https://t.co/uGAAx4YxQY https://t.co/rUr6jQofok</description>
@@ -24,6 +31,13 @@
       <description>Kyohei - OSS, 外資IT: 自分も気になって考えてみたんだけど、Tailscale で npm run dev -- --host "$(tailscale ip -4)" とか ngrokや Cloudflare Tunnel で公開してるケース？？ https://t.co/Cccb75Ar8q</description>
       <pubDate>Mon, 14 Dec 2026 21:08:40 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/labelmake/status/2132583573530292354</guid>
+    </item>
+    <item>
+      <title>Astra新版をDotsから使う話題があり、かつDotsはヘッドレスで動かせる、というので、好奇心に負け、Plus契約を再開し、MuseからDots(Astra)を叩けるよう設定させてたが、めちゃ苦労して設定した後で、PC常時起動なら、 Cloudflare Tunnel とか使う方が楽だった、と今更のように言うので唖然としている</title>
+      <link>https://x.com/hiroki_yasuba/status/2132479781493195244</link>
+      <description>ヒロキヤス: Astra新版をDotsから使う話題があり、かつDotsはヘッドレスで動かせる、というので、好奇心に負け、Plus契約を再開し、MuseからDots(Astra)を叩けるよう設定させてたが、めちゃ苦労して設定した後で、PC常時起動なら、 Cloudflare Tunnel とか使う方が楽だった、と今更のように言うので唖然としている</description>
+      <pubDate>Mon, 14 Dec 2026 14:16:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hiroki_yasuba/status/2132479781493195244</guid>
     </item>
     <item>
       <title>Astra新版をDotsから使う話題があり、かつDotsはヘッドレスで動かせる、というので、好奇心に負け、Plus契約を再開し、MuseからDots(Astra)を叩けるよう設定させてたが、Museがめっちゃ苦労して設定した後で、PC起動しっぱなしなら、 Cloudflare Tunnel</title>
@@ -262,20 +276,6 @@
       <description>空野シオン｜VPNハック: 【おうちサーバー最新検証】 今朝のVPN＆おうちサーバー走査を完了しました！ Tailscale v1.106の耐量子鍵交換や Cloudflare Tunnel 2026.12の最新挙動を検証し、自宅サーバー入門記事を最新化▼ https://t.co/tKarf68FCC #VPNハック #Tailscale</description>
       <pubDate>Mon, 07 Dec 2026 23:19:47 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/VPNHACK_JPN/status/2130079855828176939</guid>
-    </item>
-    <item>
-      <title>GeminiでMCP接続機能使えるようになっていたからOAuthきちんと作って Cloudflare Tunnel 経由で公開して見事ツールコール成功したので勝ち これでGeminiチャット枠でゴリゴリ開発できるね https://t.co/klDXUeop8s</title>
-      <link>https://x.com/khu/status/2129980872346812486</link>
-      <description>kenhou: GeminiでMCP接続機能使えるようになっていたからOAuthきちんと作って Cloudflare Tunnel 経由で公開して見事ツールコール成功したので勝ち これでGeminiチャット枠でゴリゴリ開発できるね https://t.co/klDXUeop8s</description>
-      <pubDate>Mon, 07 Dec 2026 16:46:27 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/khu/status/2129980872346812486</guid>
-    </item>
-    <item>
-      <title>2️⃣ hermes-plugin-adb-tunnel（Apache-2.0） NAT配下のAndroidへVPSから接続するReverse SSHトンネル。 ・OS sshd 変更不要（Python組み込みSSHv2） ・ Cloudflare Tunnel wss://対応 ・LTE切替時0ms Eviction ・非root(UID2000)&amp;provision-usb対応 https://t.co/WxnlKcTRvI</title>
-      <link>https://x.com/kamihicouki/status/2129962518273761615</link>
-      <description>Nishikawa Daisaku: 2️⃣ hermes-plugin-adb-tunnel（Apache-2.0） NAT配下のAndroidへVPSから接続するReverse SSHトンネル。 ・OS sshd 変更不要（Python組み込みSSHv2） ・ Cloudflare Tunnel wss://対応 ・LTE切替時0ms Eviction ・非root(UID2000)&amp;provision-usb対応 https://t.co/WxnlKcTRvI</description>
-      <pubDate>Mon, 07 Dec 2026 15:33:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kamihicouki/status/2129962518273761615</guid>
     </item>
   </channel>
 </rss>

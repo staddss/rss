@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>tailscaleはすごい楽だが… wireguard で構築を続けるか悩む</title>
+      <link>https://x.com/m5z_misosoup/status/2132840626127528278</link>
+      <description>みそしる @雑多ゲーム垢: tailscaleはすごい楽だが… wireguard で構築を続けるか悩む</description>
+      <pubDate>Tue, 15 Dec 2026 14:10:06 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/m5z_misosoup/status/2132840626127528278</guid>
+    </item>
+    <item>
+      <title>小型Wi-Fiルーター「Mango 2」が国内で発売されました。 価格は10,199円で、ポケットに入るサイズ。 WireGuard やTailscaleにも対応しています。 正直、ちょっと上級者向けのアイテムかも。 出張先で仕事する人には、気になる存在です。 旅行カバンに1台、なんて使い方も楽しそう✨</title>
+      <link>https://x.com/miku_mkd/status/2132798959349567915</link>
+      <description>miku: 小型Wi-Fiルーター「Mango 2」が国内で発売されました。 価格は10,199円で、ポケットに入るサイズ。 WireGuard やTailscaleにも対応しています。 正直、ちょっと上級者向けのアイテムかも。 出張先で仕事する人には、気になる存在です。 旅行カバンに1台、なんて使い方も楽しそう✨</description>
+      <pubDate>Tue, 15 Dec 2026 11:24:32 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/miku_mkd/status/2132798959349567915</guid>
+    </item>
+    <item>
       <title>SideStore+ WireGuard でIPAのサイドロードと署名の更新をiPhone内で完結できるようになった LiveContainerも併用すれば手間なくサイドロードしまくれるな https://t.co/VRTOxFGGAg</title>
       <link>https://x.com/rotxp/status/2132763480835117429</link>
       <description>🆁🅾🆃 a.k.a. ろっと＠12/12(土)名古屋忘年会: SideStore+ WireGuard でIPAのサイドロードと署名の更新をiPhone内で完結できるようになった LiveContainerも併用すれば手間なくサイドロードしまくれるな https://t.co/VRTOxFGGAg</description>
@@ -262,20 +276,6 @@
       <description>まったり: @tmrb2 まさに、Nextcloudが元気に回っています() VPNはUCG-Ultraが WireGuard 担当してます。</description>
       <pubDate>Sat, 12 Dec 2026 01:24:48 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sub_mattari/status/2131560867850531190</guid>
-    </item>
-    <item>
-      <title>VPN「 WireGuard 」の開発者が、将来の暗号解析に備える次期プロトコルv2の検討を表明。現行環境で取れる対策として、256ビットの事前共有鍵（PSK）を安全に配布して追加する方法を挙げています。既存の公開鍵暗号に共通鍵による保護を重ねる仕組みで、導入時の要点は鍵を安全に共有する経路の確保。</title>
-      <link>https://x.com/MalwareBibleJP/status/2131524187617706453</link>
-      <description>📕「マルウエアの教科書」著者 | 吉川孝志 | 増補改訂版🌟発売中: VPN「 WireGuard 」の開発者が、将来の暗号解析に備える次期プロトコルv2の検討を表明。現行環境で取れる対策として、256ビットの事前共有鍵（PSK）を安全に配布して追加する方法を挙げています。既存の公開鍵暗号に共通鍵による保護を重ねる仕組みで、導入時の要点は鍵を安全に共有する経路の確保。</description>
-      <pubDate>Fri, 11 Dec 2026 22:59:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/MalwareBibleJP/status/2131524187617706453</guid>
-    </item>
-    <item>
-      <title>tailscale ってメッシュVPN構築サービスがいい感じ。通信基盤は wireGuard かつ超めんどうなRouterのポート転送設定とかなしでいけるようにいい感じにしてくれてる。</title>
-      <link>https://x.com/townBlackcat/status/2131384831527518214</link>
-      <description>地域猫の黒いの: tailscale ってメッシュVPN構築サービスがいい感じ。通信基盤は wireGuard かつ超めんどうなRouterのポート転送設定とかなしでいけるようにいい感じにしてくれてる。</description>
-      <pubDate>Fri, 11 Dec 2026 13:45:17 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/townBlackcat/status/2131384831527518214</guid>
     </item>
   </channel>
 </rss>

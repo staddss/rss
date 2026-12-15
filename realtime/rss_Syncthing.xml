@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>和老G做了 Tailscale + Syncthing ，跨设备的双向文件同步。 自己的工程项目可以保留目录结构，实现跨设备同步和迁移； 对 Agent 来说，实现本地文件记忆库跨设备同步， 看到两边的哈希值算出来一致的时候，确实有点感动(´∀｀ゞ技术真伟大呀 Wherever you wake, the story continues. https://t.co/woJuqNmckY</title>
+      <link>https://x.com/komorebyli/status/2132514455020007468</link>
+      <description>Aodiverios: 和老G做了 Tailscale + Syncthing ，跨设备的双向文件同步。 自己的工程项目可以保留目录结构，实现跨设备同步和迁移； 对 Agent 来说，实现本地文件记忆库跨设备同步， 看到两边的哈希值算出来一致的时候，确实有点感动(´∀｀ゞ技术真伟大呀 Wherever you wake, the story continues. https://t.co/woJuqNmckY</description>
+      <pubDate>Mon, 14 Dec 2026 16:34:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/komorebyli/status/2132514455020007468</guid>
+    </item>
+    <item>
       <title>・タブレットのファイルも同期 Syncthing ってアプリでタブレットの指定フォルダを随時デスクトップPC経由でドライブに送信する設定に。 ファイル管理が崩壊してたのでかなりマシになった。 ・Museを入れてみた まだ10分くらいしか触ってない。ドライブの整理もできそうなのでまたいじってみる</title>
       <link>https://x.com/23yunichans/status/2132129815255990280</link>
       <description>yuni: ・タブレットのファイルも同期 Syncthing ってアプリでタブレットの指定フォルダを随時デスクトップPC経由でドライブに送信する設定に。 ファイル管理が崩壊してたのでかなりマシになった。 ・Museを入れてみた まだ10分くらいしか触ってない。ドライブの整理もできそうなのでまたいじってみる</description>
@@ -269,13 +276,6 @@
       <description>二榴トモル: flacそのまま syncthing でスマホに飛ばしてるので、音楽ファイルだけで40GB近くストレージ食ってるのさすがにアホすぎる💦</description>
       <pubDate>Sat, 21 Nov 2026 07:16:42 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/futatsutjitomor/status/2124039283573199360</guid>
-    </item>
-    <item>
-      <title>「クラウドを使わない同期」なら、 Syncthing という選択肢もあります。 ShareOrBackupは同じWi-Fiの中で、アプリ同士だけでなくNASやPCの共有フォルダにも直接つなげます。 https://t.co/QpJphuDdV4</title>
-      <link>https://x.com/367ftaF5Sj63Qhx/status/2122652081614193043</link>
-      <description>ActiveJ: 「クラウドを使わない同期」なら、 Syncthing という選択肢もあります。 ShareOrBackupは同じWi-Fiの中で、アプリ同士だけでなくNASやPCの共有フォルダにも直接つなげます。 https://t.co/QpJphuDdV4</description>
-      <pubDate>Tue, 17 Nov 2026 11:24:27 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/367ftaF5Sj63Qhx/status/2122652081614193043</guid>
     </item>
   </channel>
 </rss>
