@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Ryzen%20AI%20Max%22</link>
     <description>Latest search results for '"Ryzen AI Max"' on Yahoo! Realtime Search</description>
     <item>
+      <title>ローカルLLMを試してみた PCは、ASUS ROG FLOW Z13（AMD RYZEN AI MAX + 395/64GB/Radeon 8060S）なのだけど、結構厳しい印象 クラウドのCopilotやGeminiのほうが速い 個人情報とかを取り扱うとかでクラウドに上げたくないケース以外では使い道が少なそうだなぁ… トークン使い放題は大きいけど</title>
+      <link>https://x.com/takashi_1973/status/2132673791172202890</link>
+      <description>たかし: ローカルLLMを試してみた PCは、ASUS ROG FLOW Z13（AMD RYZEN AI MAX + 395/64GB/Radeon 8060S）なのだけど、結構厳しい印象 クラウドのCopilotやGeminiのほうが速い 個人情報とかを取り扱うとかでクラウドに上げたくないケース以外では使い道が少なそうだなぁ… トークン使い放題は大きいけど</description>
+      <pubDate>Tue, 15 Dec 2026 03:07:09 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/takashi_1973/status/2132673791172202890</guid>
+    </item>
+    <item>
+      <title>MINIXが、 Ryzen AI Max + PRO 495と192GBメモリの小型AIワークステーションER949-AI Ultraを出しました。6,599ドルですが、公式ストアは売り切れの表示です。 https://t.co/4siU3X8OLL</title>
+      <link>https://x.com/gamepc_K/status/2132563840311431429</link>
+      <description>管理人K@ゲームPCの秘密基地: MINIXが、 Ryzen AI Max + PRO 495と192GBメモリの小型AIワークステーションER949-AI Ultraを出しました。6,599ドルですが、公式ストアは売り切れの表示です。 https://t.co/4siU3X8OLL</description>
+      <pubDate>Mon, 14 Dec 2026 19:50:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gamepc_K/status/2132563840311431429</guid>
+    </item>
+    <item>
       <title>Ryzen AI Max + 395と最大128GBのLPDDR5Xメモリを搭載するローカルAI向けミニワークステーション【MINISFORUM MS-S1 MAX】の製品概要・特徴・基本スペック・強み・弱み・おすすめユーザー https://t.co/bH1g61LaTA #レビュー #Review #ガジェット #ミニPC #ローカルLLM #ローカルAI #AI https://t.co/4GfnCP3rIB</title>
       <link>https://x.com/Monoqlo365/status/2132490817906360760</link>
       <description>MONO365 -Gadget Note-: Ryzen AI Max + 395と最大128GBのLPDDR5Xメモリを搭載するローカルAI向けミニワークステーション【MINISFORUM MS-S1 MAX】の製品概要・特徴・基本スペック・強み・弱み・おすすめユーザー https://t.co/bH1g61LaTA #レビュー #Review #ガジェット #ミニPC #ローカルLLM #ローカルAI #AI https://t.co/4GfnCP3rIB</description>
@@ -262,20 +276,6 @@
       <description>犀弩: というわけでQwen 3.8-Flash-Next (Looped safetensors対応版)をGufoでそこそこ快適に動かせるforkを出しました EVO-X2( Ryzen AI Max + 395)で動かしているけど、pp/tgが結構落ちるものの推論がバカ短くなるのでトータルでは快適 https://t.co/dmXAbdE1Gs https://t.co/2a64WstoS0 https://t.co/SabVskdfV1</description>
       <pubDate>Fri, 04 Dec 2026 09:59:59 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/et0nia/status/2128791417774571826</guid>
-    </item>
-    <item>
-      <title>Qwen4-35B-A3Bを、 Ryzen AI Max + 395とRTX 3090の2台で実機測定してみた ・量子化はQ4_K_Mが最速で、 Ryzen AI Max + 395で51.37 t/s ・RTX 3090はQ4_K_Mで125.89 t/s、MTP有効で151.43 t/s（+25.3%） ・MTPの効果はコンテキスト131,072では+7.5%まで縮小 https://t.co/R0YR1XeY1q</title>
-      <link>https://x.com/kapizoo777/status/2128770960937627823</link>
-      <description>かぴぞー: Qwen4-35B-A3Bを、 Ryzen AI Max + 395とRTX 3090の2台で実機測定してみた ・量子化はQ4_K_Mが最速で、 Ryzen AI Max + 395で51.37 t/s ・RTX 3090はQ4_K_Mで125.89 t/s、MTP有効で151.43 t/s（+25.3%） ・MTPの効果はコンテキスト131,072では+7.5%まで縮小 https://t.co/R0YR1XeY1q</description>
-      <pubDate>Fri, 04 Dec 2026 08:38:42 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kapizoo777/status/2128770960937627823</guid>
-    </item>
-    <item>
-      <title>Qwen4-35B-A3Bが公式発表通り、3.8 FNや2.8 27Bに近い精度が出せるなら、VRAM帯域が狭い Ryzen AI MAX やRTX Spark系にはすごく使いやすいモデルになりますね。アクティブパラメーターが小さいので、例によって多重制約のような推論の深さが必要なタスクには弱いと思いますけどね。</title>
-      <link>https://x.com/geekoyaji/status/2128691041914307006</link>
-      <description>Geekなオヤジ｜自宅AIで実測中: Qwen4-35B-A3Bが公式発表通り、3.8 FNや2.8 27Bに近い精度が出せるなら、VRAM帯域が狭い Ryzen AI MAX やRTX Spark系にはすごく使いやすいモデルになりますね。アクティブパラメーターが小さいので、例によって多重制約のような推論の深さが必要なタスクには弱いと思いますけどね。</description>
-      <pubDate>Fri, 04 Dec 2026 03:21:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/geekoyaji/status/2128691041914307006</guid>
     </item>
   </channel>
 </rss>

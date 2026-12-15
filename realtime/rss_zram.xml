@@ -277,12 +277,5 @@
       <pubDate>Thu, 19 Nov 2026 17:39:52 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/shin__hod/status/2123471331866140771</guid>
     </item>
-    <item>
-      <title>ubuntuの動作を早くするパッケージとしてpreload,prelink, zram -configの３つがあって、 $ sudo apt-get install preload prelink zram -config -y で実際、かなり動作が早くなる。しかし最近はprelink（≒先読みする機能）は非推奨らしく、ubuntu2026.04.1では見つからなかった。 メモ…_φ(･_･</title>
-      <link>https://x.com/QoQ_YoY_MoM/status/2122731552488718810</link>
-      <description>ガミラス帝国中央銀行（ガミ公）💙💛@テロン諸国の国家デフォルト🪦をのんびり観察する異星人: ubuntuの動作を早くするパッケージとしてpreload,prelink, zram -configの３つがあって、 $ sudo apt-get install preload prelink zram -config -y で実際、かなり動作が早くなる。しかし最近はprelink（≒先読みする機能）は非推奨らしく、ubuntu2026.04.1では見つからなかった。 メモ…_φ(･_･</description>
-      <pubDate>Tue, 17 Nov 2026 16:40:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/QoQ_YoY_MoM/status/2122731552488718810</guid>
-    </item>
   </channel>
 </rss>

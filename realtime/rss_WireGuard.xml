@@ -5,6 +5,41 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>x86_64 等でOpenVPN で動かしていたときはより遅かった（ＧＵＩの操作もコマ送りになっていた）ことを比べると、速度が段違いですね SSH＋CUI は遠隔操作で違和感を感じないため、 WireGuard が如何に速いか解りました （機構の違いと推測）</title>
+      <link>https://x.com/asatuki_world/status/2132666972710347161</link>
+      <description>あさつき: x86_64 等でOpenVPN で動かしていたときはより遅かった（ＧＵＩの操作もコマ送りになっていた）ことを比べると、速度が段違いですね SSH＋CUI は遠隔操作で違和感を感じないため、 WireGuard が如何に速いか解りました （機構の違いと推測）</description>
+      <pubDate>Tue, 15 Dec 2026 02:40:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2132666972710347161</guid>
+    </item>
+    <item>
+      <title>自宅で WireGuard の試験をしました、スマートフォンからＰＣに接続した形ですね 思ったより速く動いた形で、YouTube のショート動画で動画がコマ送りになるが見られる（約５～１０[fps] 位）になることが解りました モバイル回線での挙動であるため、より速く動かせそうです＠そろそろ出ます</title>
+      <link>https://x.com/asatuki_world/status/2132666281518412124</link>
+      <description>あさつき: 自宅で WireGuard の試験をしました、スマートフォンからＰＣに接続した形ですね 思ったより速く動いた形で、YouTube のショート動画で動画がコマ送りになるが見られる（約５～１０[fps] 位）になることが解りました モバイル回線での挙動であるため、より速く動かせそうです＠そろそろ出ます</description>
+      <pubDate>Tue, 15 Dec 2026 02:37:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2132666281518412124</guid>
+    </item>
+    <item>
+      <title>おはよう御座います、本日以降から仕事が増えそうなため、少し早めに動く形になりそうです WireGuard の登録作業を行うこともしようかと考えます（想定より早く動作するため）</title>
+      <link>https://x.com/asatuki_world/status/2132623470551060676</link>
+      <description>あさつき: おはよう御座います、本日以降から仕事が増えそうなため、少し早めに動く形になりそうです WireGuard の登録作業を行うこともしようかと考えます（想定より早く動作するため）</description>
+      <pubDate>Mon, 14 Dec 2026 23:47:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2132623470551060676</guid>
+    </item>
+    <item>
+      <title>Windowsをリモート操作するならもうこれ一択ですね。通信の口もUDPポートひとつで良い( WireGuard みたいなステルス設計ではないが) https://t.co/kXq8kJJXRE</title>
+      <link>https://x.com/shimarin/status/2132604609067987271</link>
+      <description>嶋田大貴: Windowsをリモート操作するならもうこれ一択ですね。通信の口もUDPポートひとつで良い( WireGuard みたいなステルス設計ではないが) https://t.co/kXq8kJJXRE</description>
+      <pubDate>Mon, 14 Dec 2026 22:32:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shimarin/status/2132604609067987271</guid>
+    </item>
+    <item>
+      <title>小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 | 24Wireless - https://t.co/NaXQiTODEO</title>
+      <link>https://x.com/haturatutaro/status/2132591555513065594</link>
+      <description>今も元気ハツラツ太郎: 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 | 24Wireless - https://t.co/NaXQiTODEO</description>
+      <pubDate>Mon, 14 Dec 2026 21:40:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/haturatutaro/status/2132591555513065594</guid>
+    </item>
+    <item>
       <title>@vlijiang @Kira199601 用 wireguard 啊</title>
       <link>https://x.com/freecoder443/status/2132519276909330757</link>
       <description>FreeCoder: @vlijiang @Kira199601 用 wireguard 啊</description>
@@ -241,41 +276,6 @@
       <description>Fadis: そこで WireGuard の作者Jason Donenfeld氏は今までの WireGuard と互換性のない新しいL3 VPNプロトコルとして WireGuard v2の開発に着手しているらしい</description>
       <pubDate>Fri, 11 Dec 2026 12:19:07 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/fadis_/status/2131363144656372221</guid>
-    </item>
-    <item>
-      <title>WireGuard の鍵共有をより安全なアルゴリズムで行うように拡張したいところだが、 WireGuard はアルゴリズムのネゴシエーションはそれ自体が脆弱性の温床になる、という考えのもと使用するアルゴリズムを決め打ちしてネゴシエーションを排除したプロトコルになっている</title>
-      <link>https://x.com/fadis_/status/2131363141552672996</link>
-      <description>Fadis: WireGuard の鍵共有をより安全なアルゴリズムで行うように拡張したいところだが、 WireGuard はアルゴリズムのネゴシエーションはそれ自体が脆弱性の温床になる、という考えのもと使用するアルゴリズムを決め打ちしてネゴシエーションを排除したプロトコルになっている</description>
-      <pubDate>Fri, 11 Dec 2026 12:19:06 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/fadis_/status/2131363141552672996</guid>
-    </item>
-    <item>
-      <title>WireGuard には256bitの事前共有鍵を使うモードがある為、何らかの WireGuard 以外の安全な方法で事前共有鍵を両端に置いている場合 WireGuard は引き続き安全に使う事ができる。ただ、できればVPN自体が行う鍵共有だけで安全に通信が行える状態であってほしい</title>
-      <link>https://x.com/fadis_/status/2131363136934744145</link>
-      <description>Fadis: WireGuard には256bitの事前共有鍵を使うモードがある為、何らかの WireGuard 以外の安全な方法で事前共有鍵を両端に置いている場合 WireGuard は引き続き安全に使う事ができる。ただ、できればVPN自体が行う鍵共有だけで安全に通信が行える状態であってほしい</description>
-      <pubDate>Fri, 11 Dec 2026 12:19:05 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/fadis_/status/2131363136934744145</guid>
-    </item>
-    <item>
-      <title>この勧告の背景は今の所不透明だが、状況的に鍵長256bit以下の楕円曲線暗号では十分な安全性を確保できなくなるような効率の良い解き方が見つかったのではないか、と考えられている。 WireGuard は通信相手が本物である事の確認と鍵共有に256bitの楕円曲線暗号Ed25519を使っている</title>
-      <link>https://x.com/fadis_/status/2131363131452752196</link>
-      <description>Fadis: この勧告の背景は今の所不透明だが、状況的に鍵長256bit以下の楕円曲線暗号では十分な安全性を確保できなくなるような効率の良い解き方が見つかったのではないか、と考えられている。 WireGuard は通信相手が本物である事の確認と鍵共有に256bitの楕円曲線暗号Ed25519を使っている</description>
-      <pubDate>Fri, 11 Dec 2026 12:19:04 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/fadis_/status/2131363131452752196</guid>
-    </item>
-    <item>
-      <title>WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security : 簡素でアタックサーフェスが小さい事を特徴とするL3 VPN WireGuard の作者が WireGuard v2の開発に着手している話 https://t.co/k2KbEye7mf</title>
-      <link>https://x.com/fadis_/status/2131363123504537910</link>
-      <description>Fadis: WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security : 簡素でアタックサーフェスが小さい事を特徴とするL3 VPN WireGuard の作者が WireGuard v2の開発に着手している話 https://t.co/k2KbEye7mf</description>
-      <pubDate>Fri, 11 Dec 2026 12:19:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/fadis_/status/2131363123504537910</guid>
-    </item>
-    <item>
-      <title>LocalDevVPNが死んだらしい、しかし WireGuard を取り下げなんてできないわけで、iOS 28 はVPNからremotepairingd周りがアクセスできなくなるんじゃないかと予想。なんなら iOS 27.4 かもね https://t.co/QmF6Kpnl9x</title>
-      <link>https://x.com/rinsuki_arr/status/2131189476039012833</link>
-      <description>りんすき (新生): LocalDevVPNが死んだらしい、しかし WireGuard を取り下げなんてできないわけで、iOS 28 はVPNからremotepairingd周りがアクセスできなくなるんじゃないかと予想。なんなら iOS 27.4 かもね https://t.co/QmF6Kpnl9x</description>
-      <pubDate>Fri, 11 Dec 2026 00:49:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rinsuki_arr/status/2131189476039012833</guid>
     </item>
   </channel>
 </rss>

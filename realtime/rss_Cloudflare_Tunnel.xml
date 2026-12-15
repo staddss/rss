@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>クラウドのクレジットを、自宅のPCで使えるようにする配線が出てた ■ sharkgate（@hrs0_0m の個人開発、Rust） ・動機はClaude Duetの週$500クレジット。クラウドのVMだけだと手元の開発環境に届かない ・構成は Claude → Cloudflare Tunnel → 中継サーバー → Tailscale → 自宅PC → ローカルMCP https://t.co/uGAAx4YxQY https://t.co/rUr6jQofok</title>
+      <link>https://x.com/ner0__chan/status/2132653666037617050</link>
+      <description>ネロちゃん/nero: クラウドのクレジットを、自宅のPCで使えるようにする配線が出てた ■ sharkgate（@hrs0_0m の個人開発、Rust） ・動機はClaude Duetの週$500クレジット。クラウドのVMだけだと手元の開発環境に届かない ・構成は Claude → Cloudflare Tunnel → 中継サーバー → Tailscale → 自宅PC → ローカルMCP https://t.co/uGAAx4YxQY https://t.co/rUr6jQofok</description>
+      <pubDate>Tue, 15 Dec 2026 01:47:11 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ner0__chan/status/2132653666037617050</guid>
+    </item>
+    <item>
+      <title>VPN機器の負荷や認証管理に悩む方へ。 Cloudflare Tunnel を用いたVPNレスな社内Webアプリの構築手順とIdP連携を解説します。 https://t.co/wxnvGDjcK1 フリーランス案件をお探しの方はこちら https://t.co/rMR4uIjQmd #フリーランス募集 #Cloudflare #ZeroTrust</title>
+      <link>https://x.com/blinkgroup_jp/status/2132632263066370236</link>
+      <description>ブリンクグループ: VPN機器の負荷や認証管理に悩む方へ。 Cloudflare Tunnel を用いたVPNレスな社内Webアプリの構築手順とIdP連携を解説します。 https://t.co/wxnvGDjcK1 フリーランス案件をお探しの方はこちら https://t.co/rMR4uIjQmd #フリーランス募集 #Cloudflare #ZeroTrust</description>
+      <pubDate>Tue, 15 Dec 2026 00:22:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/blinkgroup_jp/status/2132632263066370236</guid>
+    </item>
+    <item>
       <title>自分も気になって考えてみたんだけど、Tailscale で npm run dev -- --host "$(tailscale ip -4)" とか ngrokや Cloudflare Tunnel で公開してるケース？？ https://t.co/Cccb75Ar8q</title>
       <link>https://x.com/labelmake/status/2132583573530292354</link>
       <description>Kyohei - OSS, 外資IT: 自分も気になって考えてみたんだけど、Tailscale で npm run dev -- --host "$(tailscale ip -4)" とか ngrokや Cloudflare Tunnel で公開してるケース？？ https://t.co/Cccb75Ar8q</description>
@@ -262,20 +276,6 @@
       <description>Nishikawa Daisaku: 2️⃣ hermes-plugin-adb-tunnel（Apache-2.0） NAT配下のAndroidへVPSから接続するReverse SSHトンネル。 ・OS sshd 変更不要（Python組み込みSSHv2） ・ Cloudflare Tunnel wss://対応 ・LTE切替時0ms Eviction ・非root(UID2000)&amp;provision-usb対応 https://t.co/WxnlKcTRvI</description>
       <pubDate>Mon, 07 Dec 2026 15:33:31 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kamihicouki/status/2129962518273761615</guid>
-    </item>
-    <item>
-      <title>合鍵を替えても、つながったままの接続は残る。 Cloudflare Tunnel （自宅サーバーを安全に公開する通り道）で、cloudflared（つなぎ役）の接続を画面から切断可能に。トークン（合鍵）が漏れたら交換と同時に全部切ることも。今夜、一覧を確認。 #Cloudflare https://t.co/bFk67yugFS</title>
-      <link>https://x.com/kumo3_lab/status/2129961849659826465</link>
-      <description>KUMO3｜Cloudflareを極めたい: 合鍵を替えても、つながったままの接続は残る。 Cloudflare Tunnel （自宅サーバーを安全に公開する通り道）で、cloudflared（つなぎ役）の接続を画面から切断可能に。トークン（合鍵）が漏れたら交換と同時に全部切ることも。今夜、一覧を確認。 #Cloudflare https://t.co/bFk67yugFS</description>
-      <pubDate>Mon, 07 Dec 2026 15:30:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kumo3_lab/status/2129961849659826465</guid>
-    </item>
-    <item>
-      <title>@Machapon_VRchat Cloudflare tunnel つかお</title>
-      <link>https://x.com/youkan0124/status/2129930050388771092</link>
-      <description>家猫 ようかん 🌙: @Machapon_VRchat Cloudflare tunnel つかお</description>
-      <pubDate>Mon, 07 Dec 2026 13:24:30 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/youkan0124/status/2129930050388771092</guid>
     </item>
   </channel>
 </rss>
