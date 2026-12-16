@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>自分用VPN、あまり気にせずにL2TPのままだったんだけど、 WireGuard に変更してみた。速度とかは特に変わらない気がしたけど、VPNを使うIPを気軽に指定できるのがいいな。VPNを通すと遅いから、必要なところだけ使いたい。これまでは全通信を通してたから、邪魔なときはOFFにしたりしてた。</title>
+      <link>https://x.com/twapu/status/2133087106994213317</link>
+      <description>twapu: 自分用VPN、あまり気にせずにL2TPのままだったんだけど、 WireGuard に変更してみた。速度とかは特に変わらない気がしたけど、VPNを使うIPを気軽に指定できるのがいいな。VPNを通すと遅いから、必要なところだけ使いたい。これまでは全通信を通してたから、邪魔なときはOFFにしたりしてた。</description>
+      <pubDate>Wed, 16 Dec 2026 06:29:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/twapu/status/2133087106994213317</guid>
+    </item>
+    <item>
+      <title>備忘録 dnf最新化 firewallをなんとかする wireguard を入れる nftablesを入れる IPフォワーディングとNATを設定する vpn内部でDNSフォワーダーを立てる</title>
+      <link>https://x.com/sho_bububu/status/2133071120308056085</link>
+      <description>ショーブ🛙: 備忘録 dnf最新化 firewallをなんとかする wireguard を入れる nftablesを入れる IPフォワーディングとNATを設定する vpn内部でDNSフォワーダーを立てる</description>
+      <pubDate>Wed, 16 Dec 2026 05:26:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sho_bububu/status/2133071120308056085</guid>
+    </item>
+    <item>
+      <title>操作誤りで自作した WireGuard の鍵を消してしまいました(´・ω・｀) 帰宅したら作り直しです</title>
+      <link>https://x.com/asatuki_world/status/2133068120109834375</link>
+      <description>あさつき: 操作誤りで自作した WireGuard の鍵を消してしまいました(´・ω・｀) 帰宅したら作り直しです</description>
+      <pubDate>Wed, 16 Dec 2026 05:14:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2133068120109834375</guid>
+    </item>
+    <item>
+      <title>@manapy_ai タダでネット使えるならソレが良いね🤩サーバーで Wireguard 使えるなら省電力自宅PCをWebサーバーに仕立てるのも可能だけどXサーバー借りてるなら、指定したhtmlフォルダを GPTとかに見せて.jsでもなんでも使って良いからスマホで投稿や観覧がしやすいサイトを構築して。って頼んでみるとか🥹</title>
+      <link>https://x.com/AltoLexus660/status/2133054207628558487</link>
+      <description>佐賀のキャノピーおじさん: @manapy_ai タダでネット使えるならソレが良いね🤩サーバーで Wireguard 使えるなら省電力自宅PCをWebサーバーに仕立てるのも可能だけどXサーバー借りてるなら、指定したhtmlフォルダを GPTとかに見せて.jsでもなんでも使って良いからスマホで投稿や観覧がしやすいサイトを構築して。って頼んでみるとか🥹</description>
+      <pubDate>Wed, 16 Dec 2026 04:18:47 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/AltoLexus660/status/2133054207628558487</guid>
+    </item>
+    <item>
       <title>何気にtailscale一個で提供されてる機能が多いからやと思うけど それか機能バラして考えてまずコアな wireguard によるP2P通信だけ実現するとかかな〜</title>
       <link>https://x.com/grdevtom2gramp1/status/2133018015616901138</link>
       <description>tommy: 何気にtailscale一個で提供されてる機能が多いからやと思うけど それか機能バラして考えてまずコアな wireguard によるP2P通信だけ実現するとかかな〜</description>
@@ -173,6 +201,13 @@
       <guid isPermaLink="true">https://x.com/kuzu_doh/status/2132103330935755154</guid>
     </item>
     <item>
+      <title>リモートゲームを実現するために、 WireGuard とクラウドVMで通信経路を構築しているのか… それを考えると、PactWireでは、通信経路の確保から認証、リアルタイムデータ配送、制御通信までを既存の通信基盤に任せられそう。 今回の用途に関連する通信能力は、既に揃っている気がする。 https://t.co/92jigPM6gF</title>
+      <link>https://x.com/Skysht3Life/status/2132082445659083203</link>
+      <description>skysht: リモートゲームを実現するために、 WireGuard とクラウドVMで通信経路を構築しているのか… それを考えると、PactWireでは、通信経路の確保から認証、リアルタイムデータ配送、制御通信までを既存の通信基盤に任せられそう。 今回の用途に関連する通信能力は、既に揃っている気がする。 https://t.co/92jigPM6gF</description>
+      <pubDate>Sun, 13 Dec 2026 11:57:21 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Skysht3Life/status/2132082445659083203</guid>
+    </item>
+    <item>
       <title>これだけで wireguard の自動起動が設定できるというのは、流石にsystemdが便利と言わざるを得ない（） https://t.co/VY6dOUuGgi</title>
       <link>https://x.com/gigaonion/status/2132053723035914521</link>
       <description>ぎがおにおん@インフラごっこ: これだけで wireguard の自動起動が設定できるというのは、流石にsystemdが便利と言わざるを得ない（） https://t.co/VY6dOUuGgi</description>
@@ -241,41 +276,6 @@
       <description>はじめん: シンクラ端末作ってみたけどよく考えたら Wireguard のconf平文でおいてるからあかんな。 サーバに復号鍵置いてOTP成功したらRAM上で復号するようにするか</description>
       <pubDate>Sat, 12 Dec 2026 12:20:43 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/hajime_R6S/status/2131725938564243538</guid>
-    </item>
-    <item>
-      <title>@L_port8080 wireguard にまた戻ろうって流れになってるらしい</title>
-      <link>https://x.com/oasoby/status/2131673380659351574</link>
-      <description>おあそび: @L_port8080 wireguard にまた戻ろうって流れになってるらしい</description>
-      <pubDate>Sat, 12 Dec 2026 08:51:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/oasoby/status/2131673380659351574</guid>
-    </item>
-    <item>
-      <title>@L_port8080 一回インストールしてたらまだダウンロードできるのでそれで耐えるか Wireguard にするかって感じになりそうですね…</title>
-      <link>https://x.com/yukkk99_vrc/status/2131655662652522757</link>
-      <description>雪城: @L_port8080 一回インストールしてたらまだダウンロードできるのでそれで耐えるか Wireguard にするかって感じになりそうですね…</description>
-      <pubDate>Sat, 12 Dec 2026 07:41:28 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yukkk99_vrc/status/2131655662652522757</guid>
-    </item>
-    <item>
-      <title>@SypuWindows 普通に Wireguard がブロックされてたり、こんな時に限って自宅PC（十分な長期稼働の実績あり）が謎のフリーズしたり。 自宅側にそのPCを触れる同程度の知識持った人がいるなら、可能性はありますが…</title>
-      <link>https://x.com/HYamamoto_X/status/2131606795366068550</link>
-      <description>山本大洋Ⓜ️: @SypuWindows 普通に Wireguard がブロックされてたり、こんな時に限って自宅PC（十分な長期稼働の実績あり）が謎のフリーズしたり。 自宅側にそのPCを触れる同程度の知識持った人がいるなら、可能性はありますが…</description>
-      <pubDate>Sat, 12 Dec 2026 04:27:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/HYamamoto_X/status/2131606795366068550</guid>
-    </item>
-    <item>
-      <title>「ゼロトラストの時代にVPNは古い？」 正直、自分もそう思ってました。 でも危ないのは「一度入れば全部信頼する」設計と開いたポート。 WireGuard なら公開はUDP 1ポートだけで、鍵がないと見えません。 仕組みを知り直したくて、ラズパイで自宅VPNを作りました https://t.co/C7LhEFf97s # WireGuard</title>
-      <link>https://x.com/volbe_enmi/status/2131581874430763439</link>
-      <description>volbe_enmi: 「ゼロトラストの時代にVPNは古い？」 正直、自分もそう思ってました。 でも危ないのは「一度入れば全部信頼する」設計と開いたポート。 WireGuard なら公開はUDP 1ポートだけで、鍵がないと見えません。 仕組みを知り直したくて、ラズパイで自宅VPNを作りました https://t.co/C7LhEFf97s # WireGuard</description>
-      <pubDate>Sat, 12 Dec 2026 02:48:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/volbe_enmi/status/2131581874430763439</guid>
-    </item>
-    <item>
-      <title>@tmrb2 まさに、Nextcloudが元気に回っています() VPNはUCG-Ultraが WireGuard 担当してます。</title>
-      <link>https://x.com/sub_mattari/status/2131560867850531190</link>
-      <description>まったり: @tmrb2 まさに、Nextcloudが元気に回っています() VPNはUCG-Ultraが WireGuard 担当してます。</description>
-      <pubDate>Sat, 12 Dec 2026 01:24:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sub_mattari/status/2131560867850531190</guid>
     </item>
   </channel>
 </rss>

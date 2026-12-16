@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@Tachibanavoice コメントありがとうございます！仕事の確認用で常時動かしてると発熱やカクつきが地味にストレスですよね。 ZRAM やリフレッシュレート周りは盲点になりやすいので、ぜひまず実測だけでも試してみてください！</title>
+      <link>https://x.com/telu_insta_ai/status/2132809774987358657</link>
+      <description>てる@AIの王: @Tachibanavoice コメントありがとうございます！仕事の確認用で常時動かしてると発熱やカクつきが地味にストレスですよね。 ZRAM やリフレッシュレート周りは盲点になりやすいので、ぜひまず実測だけでも試してみてください！</description>
+      <pubDate>Tue, 15 Dec 2026 12:07:30 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/telu_insta_ai/status/2132809774987358657</guid>
+    </item>
+    <item>
       <title>@telu_insta_ai 機種変したのかと思うレベル、気になる。僕はAndroid端末を仕事の確認用に常時動かしていて、発熱とカクつきが地味に作業を止めるので、 ZRAM 逼迫や60Hz制限みたいな「設定の放置」が原因という切り口は盲点でした。root化なしで調べさせられるのはありがたいです。共有ありがとうございます。</title>
       <link>https://x.com/Tachibanavoice/status/2132675501118607830</link>
       <description>律｜AIで声の仕事を守る現役声優: @telu_insta_ai 機種変したのかと思うレベル、気になる。僕はAndroid端末を仕事の確認用に常時動かしていて、発熱とカクつきが地味に作業を止めるので、 ZRAM 逼迫や60Hz制限みたいな「設定の放置」が原因という切り口は盲点でした。root化なしで調べさせられるのはありがたいです。共有ありがとうございます。</description>
@@ -269,13 +276,6 @@
       <description>もぐの: 「久しぶりだな zram 。いや、compacacheと呼んだ方がいいか？」 「なぜ私が子供の頃の名前を⋯ヘンリー王子！」</description>
       <pubDate>Fri, 20 Nov 2026 08:25:43 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/moguno/status/2123694262814728575</guid>
-    </item>
-    <item>
-      <title>ホストとVMの両方で zram 有効にすれば無限圧縮でメモリ消費ゼロになるのでは？（※なりません） 実際はFedora等みたいに「ゲストOS側が気を利かせてデフォルトで zram 有効」にしてるケースが多く、圧縮済みデータはホスト側で再圧縮もKSMも効かないのでメモリ消費量が減らない。 https://t.co/sORrIlpLNw</title>
-      <link>https://x.com/djed736/status/2123686887668031700</link>
-      <description>ソラリス@メモリ192GBは基本的人権💉💉💉: ホストとVMの両方で zram 有効にすれば無限圧縮でメモリ消費ゼロになるのでは？（※なりません） 実際はFedora等みたいに「ゲストOS側が気を利かせてデフォルトで zram 有効」にしてるケースが多く、圧縮済みデータはホスト側で再圧縮もKSMも効かないのでメモリ消費量が減らない。 https://t.co/sORrIlpLNw</description>
-      <pubDate>Fri, 20 Nov 2026 07:56:24 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/djed736/status/2123686887668031700</guid>
     </item>
   </channel>
 </rss>

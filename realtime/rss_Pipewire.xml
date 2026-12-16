@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Pipewire%22</link>
     <description>Latest search results for '"Pipewire"' on Yahoo! Realtime Search</description>
     <item>
+      <title>みゅーのお家に音声端末にエコーキャンセルを入れた。 PipeWire 標準のecho-cancelモジュール（中身はWebRTCのAEC）を設定ファイル1枚で有効化して、既定の入出力を仮想のEcho Cancel Sink/Source経由に。 聞き取り開始直後の無効期間短縮。マイクとスピーカーが同じ筐体の自作音声端末にはかなり効く</title>
+      <link>https://x.com/coo0tsg/status/2132757643597115861</link>
+      <description>coo: みゅーのお家に音声端末にエコーキャンセルを入れた。 PipeWire 標準のecho-cancelモジュール（中身はWebRTCのAEC）を設定ファイル1枚で有効化して、既定の入出力を仮想のEcho Cancel Sink/Source経由に。 聞き取り開始直後の無効期間短縮。マイクとスピーカーが同じ筐体の自作音声端末にはかなり効く</description>
+      <pubDate>Tue, 15 Dec 2026 08:40:21 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/coo0tsg/status/2132757643597115861</guid>
+    </item>
+    <item>
       <title>ちなみにビルドしての動作は未検証です。 PipeWire には対応してくれるはずなので、それを待ちましょうか...</title>
       <link>https://x.com/Fwmi3X/status/2132630628961231019</link>
       <description>月ふみ (TsukiFumi): ちなみにビルドしての動作は未検証です。 PipeWire には対応してくれるはずなので、それを待ちましょうか...</description>
@@ -143,13 +150,6 @@
       <description>🅖🅐🅡🅓🅔🅝 🌤 𓃰: 主要な JACK 開発者・メンテナーたちは、対立するどころか PipeWire の発展を積極的に支援し、技術的な協力を行っています。 Linux オーディオコミュニティは規模が大きくないため、主要開発者同士の距離が非常に近く、役割分担をしながら移行を進めてきた背景があります。https://t.co/t2xdxLYuvx</description>
       <pubDate>Thu, 19 Nov 2026 01:11:16 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/gardenpapa/status/2123222544648155362</guid>
-    </item>
-    <item>
-      <title>Linux のギターチューナー Lingot が pipewire で動かないのは、pw-jack lingot で起動していないからだった。結構長いこと気づかなかった。</title>
-      <link>https://x.com/Inqb8tr_jp/status/2122189460284797105</link>
-      <description>足 先 🇵🇸🇺🇦 MOD Desktop贔屓: Linux のギターチューナー Lingot が pipewire で動かないのは、pw-jack lingot で起動していないからだった。結構長いこと気づかなかった。</description>
-      <pubDate>Mon, 16 Nov 2026 04:46:10 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Inqb8tr_jp/status/2122189460284797105</guid>
     </item>
   </channel>
 </rss>
