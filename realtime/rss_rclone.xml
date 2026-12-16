@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>今年の懺悔 ('A`)後出しジャンケン監視設計をガン無視して ('A`)rsyncでファイル伝送せいってところ ('A`)WindowsからLinuxから全部 rclone でファイル同期実装してごめんなさい ('A`)本当にごm....... ('A`)で、Windowsでssh+rsync待受どうやるか教えて？(ﾆｯｺﾘ)</title>
+      <link>https://x.com/g_plains/status/2133186349415252101</link>
+      <description>こてつ(ONO,Tetsuo): 今年の懺悔 ('A`)後出しジャンケン監視設計をガン無視して ('A`)rsyncでファイル伝送せいってところ ('A`)WindowsからLinuxから全部 rclone でファイル同期実装してごめんなさい ('A`)本当にごm....... ('A`)で、Windowsでssh+rsync待受どうやるか教えて？(ﾆｯｺﾘ)</description>
+      <pubDate>Wed, 16 Dec 2026 13:03:53 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/g_plains/status/2133186349415252101</guid>
+    </item>
+    <item>
       <title>gwscliも塞がれるんかな？と言っても rclone とthunderbirdと他に幾らでも代替が効くので個人利用者には実害なさそう https://t.co/tv5B2HwGQi</title>
       <link>https://x.com/relemon8/status/2132846467929026561</link>
       <description>れんれもん: gwscliも塞がれるんかな？と言っても rclone とthunderbirdと他に幾らでも代替が効くので個人利用者には実害なさそう https://t.co/tv5B2HwGQi</description>
@@ -255,27 +262,6 @@
       <description>こてつ(ONO,Tetsuo): VagrantとOpenTofuと Rclone が入ってる謎ラップトップ...(う、うん家庭内カソーカ基盤にOpenTofuはでかすぎる)</description>
       <pubDate>Thu, 19 Nov 2026 12:28:36 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/g_plains/status/2123392997983440939</guid>
-    </item>
-    <item>
-      <title>rclone bisync の競合が心配なら、まずバージョンを確かめてください。 rclone version ローカルの合成データでは、1.74.2、1.75.0、1.76.0 の 21 組で、この症状は出ませんでした。</title>
-      <link>https://x.com/tane_log/status/2122287099420541008</link>
-      <description>tanelog: rclone bisync の競合が心配なら、まずバージョンを確かめてください。 rclone version ローカルの合成データでは、1.74.2、1.75.0、1.76.0 の 21 組で、この症状は出ませんでした。</description>
-      <pubDate>Mon, 16 Nov 2026 11:14:09 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tane_log/status/2122287099420541008</guid>
-    </item>
-    <item>
-      <title>rclone 1.74.0 の bisync で、競合の指定 21 通りのうち 6 通りで、winner が loser 側に届きませんでした。 ローカルの合成データで測った数です。6 通りは、すべて --conflict-loser pathname の組です。</title>
-      <link>https://x.com/tane_log/status/2122287097566601434</link>
-      <description>tanelog: rclone 1.74.0 の bisync で、競合の指定 21 通りのうち 6 通りで、winner が loser 側に届きませんでした。 ローカルの合成データで測った数です。6 通りは、すべて --conflict-loser pathname の組です。</description>
-      <pubDate>Mon, 16 Nov 2026 11:14:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tane_log/status/2122287097566601434</guid>
-    </item>
-    <item>
-      <title>rclone bisync の競合で、--conflict-loser pathname を使うと、winner の中身が loser 側に届かないバージョンがあります。 ローカルの合成データで 7 バージョンを測り、1.74.2、1.75.0、1.76.0 では出ませんでした。 ・ご自身の rclone と指定で、winner の中身が届いたかを確かめる検査スクリプト</title>
-      <link>https://x.com/tane_log/status/2122287095360434349</link>
-      <description>tanelog: rclone bisync の競合で、--conflict-loser pathname を使うと、winner の中身が loser 側に届かないバージョンがあります。 ローカルの合成データで 7 バージョンを測り、1.74.2、1.75.0、1.76.0 では出ませんでした。 ・ご自身の rclone と指定で、winner の中身が届いたかを確かめる検査スクリプト</description>
-      <pubDate>Mon, 16 Nov 2026 11:14:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tane_log/status/2122287095360434349</guid>
     </item>
   </channel>
 </rss>

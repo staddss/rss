@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>妙な重量感があるw Mangoと同じように使えるのは便利かな。(出張先で並列に試してる) 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/Lss2cmmzKO @24wireless_twさんから</title>
+      <link>https://x.com/mutaguch/status/2133313935575331164</link>
+      <description>冷氣開放 ex.ろくばんしゃ ていいち: 妙な重量感があるw Mangoと同じように使えるのは便利かな。(出張先で並列に試してる) 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/Lss2cmmzKO @24wireless_twさんから</description>
+      <pubDate>Wed, 16 Dec 2026 21:30:51 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mutaguch/status/2133313935575331164</guid>
+    </item>
+    <item>
+      <title>小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/59nPvMPkEF @24wireless_twより</title>
+      <link>https://x.com/seaki_twintail/status/2133281991483367671</link>
+      <description>seaki: 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/59nPvMPkEF @24wireless_twより</description>
+      <pubDate>Wed, 16 Dec 2026 19:23:55 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/seaki_twintail/status/2133281991483367671</guid>
+    </item>
+    <item>
+      <title>ちょっと調べていて、Tailscale公式の「Tailcat」というプロジェクトを見つけた。 ひと言でいうと、Tailscale版のnetcat。Tailscaleのコントロールプレーンを使わず、アカウントなしでも使えるらしい。 WireGuard で通信を暗号化できて、ファイル送信やポート転送にも対応。SSHサーバーにもなる。</title>
+      <link>https://x.com/kissaten/status/2133160580555108716</link>
+      <description>喫茶店(kissaten)＠伊勢志摩で写真撮る人: ちょっと調べていて、Tailscale公式の「Tailcat」というプロジェクトを見つけた。 ひと言でいうと、Tailscale版のnetcat。Tailscaleのコントロールプレーンを使わず、アカウントなしでも使えるらしい。 WireGuard で通信を暗号化できて、ファイル送信やポート転送にも対応。SSHサーバーにもなる。</description>
+      <pubDate>Wed, 16 Dec 2026 11:21:29 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kissaten/status/2133160580555108716</guid>
+    </item>
+    <item>
       <title>自分用VPN、あまり気にせずにL2TPのままだったんだけど、 WireGuard に変更してみた。速度とかは特に変わらない気がしたけど、VPNを使うIPを気軽に指定できるのがいいな。VPNを通すと遅いから、必要なところだけ使いたい。これまでは全通信を通してたから、邪魔なときはOFFにしたりしてた。</title>
       <link>https://x.com/twapu/status/2133087106994213317</link>
       <description>twapu: 自分用VPN、あまり気にせずにL2TPのままだったんだけど、 WireGuard に変更してみた。速度とかは特に変わらない気がしたけど、VPNを使うIPを気軽に指定できるのがいいな。VPNを通すと遅いから、必要なところだけ使いたい。これまでは全通信を通してたから、邪魔なときはOFFにしたりしてた。</description>
@@ -255,27 +276,6 @@
       <description>ひでＣＨＡＮ@おやごたい🐱💚🐼🐸🧡🐈️‍⬛️🐹🍓❤️‍🩹🧸💎💙🐾🌾🌸: まぁまぁ酔って帰ってきてrouter交換して Wireguard 導入完了したん。いまから3hr.休みまっせ(≧▽≦)</description>
       <pubDate>Sat, 12 Dec 2026 19:07:11 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/JohnCage2005/status/2131828227689865462</guid>
-    </item>
-    <item>
-      <title>Muse WireGuard 使えないの苦しい</title>
-      <link>https://x.com/Np27182/status/2131763275494998456</link>
-      <description>えぬぴー: Muse WireGuard 使えないの苦しい</description>
-      <pubDate>Sat, 12 Dec 2026 14:49:05 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Np27182/status/2131763275494998456</guid>
-    </item>
-    <item>
-      <title>Tailscaleは線の細さと不安定さと、いつサ終ってもおかしく無い恐怖がある。 なので自前でこれを構築しておきたくなってMuse主導で組んでみた。 スマホ系はVPNが1個しか繋げられないのが痛いが、自前VPN( WireGuard )の方をメインに、Tailscaleはサブとして使える。 星間通信はコード書いて対応。</title>
-      <link>https://x.com/SiroHaya/status/2131730509726400978</link>
-      <description>シロハヤ: Tailscaleは線の細さと不安定さと、いつサ終ってもおかしく無い恐怖がある。 なので自前でこれを構築しておきたくなってMuse主導で組んでみた。 スマホ系はVPNが1個しか繋げられないのが痛いが、自前VPN( WireGuard )の方をメインに、Tailscaleはサブとして使える。 星間通信はコード書いて対応。</description>
-      <pubDate>Sat, 12 Dec 2026 12:38:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/SiroHaya/status/2131730509726400978</guid>
-    </item>
-    <item>
-      <title>シンクラ端末作ってみたけどよく考えたら Wireguard のconf平文でおいてるからあかんな。 サーバに復号鍵置いてOTP成功したらRAM上で復号するようにするか</title>
-      <link>https://x.com/hajime_R6S/status/2131725938564243538</link>
-      <description>はじめん: シンクラ端末作ってみたけどよく考えたら Wireguard のconf平文でおいてるからあかんな。 サーバに復号鍵置いてOTP成功したらRAM上で復号するようにするか</description>
-      <pubDate>Sat, 12 Dec 2026 12:20:43 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hajime_R6S/status/2131725938564243538</guid>
     </item>
   </channel>
 </rss>

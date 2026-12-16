@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/nuns_hanne/status/2133099727205855254</guid>
     </item>
     <item>
+      <title>@duxca &gt; 謎の技術 引用あざますw cloudflare tunnel はtsと違って公開ホスト宛にインターネット越し(正確にはAS13335内)ですよね？TailscaleみたくMeshできないか画策しているところでして。(tun権限がないですね)</title>
+      <link>https://x.com/shibanyan_1/status/2133069660094623896</link>
+      <description>しばにゃん: @duxca &gt; 謎の技術 引用あざますw cloudflare tunnel はtsと違って公開ホスト宛にインターネット越し(正確にはAS13335内)ですよね？TailscaleみたくMeshできないか画策しているところでして。(tun権限がないですね)</description>
+      <pubDate>Wed, 16 Dec 2026 05:20:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shibanyan_1/status/2133069660094623896</guid>
+    </item>
+    <item>
       <title>Museに「和風のインストを60秒」と頼んだら、自宅PCのGPUで作曲してMP3が返ってきた。 ACE Music V1 Flash × Cloudflare Tunnel × 自作MCPでつないだ実録をnoteにまとめた。接続チェックリスト＋作曲依頼プロンプト集の特典付きです。 ¥980 https://t.co/kZzZU1QFb9 #Muse #AI作曲 #音楽生成AI #MCP</title>
       <link>https://x.com/raspegas/status/2132858218418495595</link>
       <description>らすぺがす: Museに「和風のインストを60秒」と頼んだら、自宅PCのGPUで作曲してMP3が返ってきた。 ACE Music V1 Flash × Cloudflare Tunnel × 自作MCPでつないだ実録をnoteにまとめた。接続チェックリスト＋作曲依頼プロンプト集の特典付きです。 ¥980 https://t.co/kZzZU1QFb9 #Muse #AI作曲 #音楽生成AI #MCP</description>
@@ -269,13 +276,6 @@
       <description>RetoRuto9900K: @stardustosusi シグナリングはhttpの上で行われるので、 cloudflare tunnel で直接外に出すのもおすすめです！</description>
       <pubDate>Tue, 08 Dec 2026 11:33:38 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Reto9900TN/status/2130264537521918062</guid>
-    </item>
-    <item>
-      <title>tailscale funnelだとweb版geminiからMCPが死にまくりなのは既知だと思うけど、 Cloudflare Tunnel だと全然切れない。というか最初にスキルメンションすらいらないくらい(要検証?)</title>
-      <link>https://x.com/lighter_mt/status/2130248140498539006</link>
-      <description>らいたー: tailscale funnelだとweb版geminiからMCPが死にまくりなのは既知だと思うけど、 Cloudflare Tunnel だと全然切れない。というか最初にスキルメンションすらいらないくらい(要検証?)</description>
-      <pubDate>Tue, 08 Dec 2026 10:28:29 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/lighter_mt/status/2130248140498539006</guid>
     </item>
   </channel>
 </rss>
