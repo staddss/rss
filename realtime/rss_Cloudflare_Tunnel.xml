@@ -40,13 +40,6 @@
       <guid isPermaLink="true">https://x.com/hiroki_yasuba/status/2132479781493195244</guid>
     </item>
     <item>
-      <title>Astra新版をDotsから使う話題があり、かつDotsはヘッドレスで動かせる、というので、好奇心に負け、Plus契約を再開し、MuseからDots(Astra)を叩けるよう設定させてたが、Museがめっちゃ苦労して設定した後で、PC起動しっぱなしなら、 Cloudflare Tunnel</title>
-      <link>https://x.com/hiroki_yasuba/status/2132479635405640089</link>
-      <description>ヒロキヤス: Astra新版をDotsから使う話題があり、かつDotsはヘッドレスで動かせる、というので、好奇心に負け、Plus契約を再開し、MuseからDots(Astra)を叩けるよう設定させてたが、Museがめっちゃ苦労して設定した後で、PC起動しっぱなしなら、 Cloudflare Tunnel</description>
-      <pubDate>Mon, 14 Dec 2026 14:15:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hiroki_yasuba/status/2132479635405640089</guid>
-    </item>
-    <item>
       <title>Cloudflare Tunnel の routing を一時的に無効にする方法ってないんか？？？</title>
       <link>https://x.com/VienosNotes/status/2132474226850644071</link>
       <description>D.Aoki (Amamori）: Cloudflare Tunnel の routing を一時的に無効にする方法ってないんか？？？</description>
@@ -276,6 +269,13 @@
       <description>空野シオン｜VPNハック: 【おうちサーバー最新検証】 今朝のVPN＆おうちサーバー走査を完了しました！ Tailscale v1.106の耐量子鍵交換や Cloudflare Tunnel 2026.12の最新挙動を検証し、自宅サーバー入門記事を最新化▼ https://t.co/tKarf68FCC #VPNハック #Tailscale</description>
       <pubDate>Mon, 07 Dec 2026 23:19:47 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/VPNHACK_JPN/status/2130079855828176939</guid>
+    </item>
+    <item>
+      <title>GeminiでMCP接続機能使えるようになっていたからOAuthきちんと作って Cloudflare Tunnel 経由で公開して見事ツールコール成功したので勝ち これでGeminiチャット枠でゴリゴリ開発できるね https://t.co/klDXUeop8s</title>
+      <link>https://x.com/khu/status/2129980872346812486</link>
+      <description>kenhou: GeminiでMCP接続機能使えるようになっていたからOAuthきちんと作って Cloudflare Tunnel 経由で公開して見事ツールコール成功したので勝ち これでGeminiチャット枠でゴリゴリ開発できるね https://t.co/klDXUeop8s</description>
+      <pubDate>Mon, 07 Dec 2026 16:46:27 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/khu/status/2129980872346812486</guid>
     </item>
   </channel>
 </rss>

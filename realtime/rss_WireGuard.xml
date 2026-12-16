@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>何気にtailscale一個で提供されてる機能が多いからやと思うけど それか機能バラして考えてまずコアな wireguard によるP2P通信だけ実現するとかかな〜</title>
+      <link>https://x.com/grdevtom2gramp1/status/2133018015616901138</link>
+      <description>tommy: 何気にtailscale一個で提供されてる機能が多いからやと思うけど それか機能バラして考えてまずコアな wireguard によるP2P通信だけ実現するとかかな〜</description>
+      <pubDate>Wed, 16 Dec 2026 01:54:59 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grdevtom2gramp1/status/2133018015616901138</guid>
+    </item>
+    <item>
       <title>tailscaleはすごい楽だが… wireguard で構築を続けるか悩む</title>
       <link>https://x.com/m5z_misosoup/status/2132840626127528278</link>
       <description>みそしる @雑多ゲーム垢: tailscaleはすごい楽だが… wireguard で構築を続けるか悩む</description>
@@ -164,13 +171,6 @@
       <description>くず/カナタニチアキ 12/30 おもバザ大崎: SliTaz、往年のfloppyLinuxを彷彿とさせる…… ダム端末というか、SSH、RDP、VNCあたりを触れる端末としては優秀そう。あとは Wireguard /Tailscaleあたり喋れれば言うことなしなのでは</description>
       <pubDate>Sun, 13 Dec 2026 13:20:21 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kuzu_doh/status/2132103330935755154</guid>
-    </item>
-    <item>
-      <title>リモートゲームを実現するために、 WireGuard とクラウドVMで通信経路を構築しているのか… それを考えると、PactWireでは、通信経路の確保から認証、リアルタイムデータ配送、制御通信までを既存の通信基盤に任せられそう。 今回の用途に関連する通信能力は、既に揃っている気がする。 https://t.co/92jigPM6gF</title>
-      <link>https://x.com/Skysht3Life/status/2132082445659083203</link>
-      <description>skysht: リモートゲームを実現するために、 WireGuard とクラウドVMで通信経路を構築しているのか… それを考えると、PactWireでは、通信経路の確保から認証、リアルタイムデータ配送、制御通信までを既存の通信基盤に任せられそう。 今回の用途に関連する通信能力は、既に揃っている気がする。 https://t.co/92jigPM6gF</description>
-      <pubDate>Sun, 13 Dec 2026 11:57:21 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Skysht3Life/status/2132082445659083203</guid>
     </item>
     <item>
       <title>これだけで wireguard の自動起動が設定できるというのは、流石にsystemdが便利と言わざるを得ない（） https://t.co/VY6dOUuGgi</title>
