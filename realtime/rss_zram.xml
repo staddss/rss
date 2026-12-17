@@ -103,13 +103,6 @@
       <guid isPermaLink="true">https://x.com/tumbling_towel/status/2130053805786136622</guid>
     </item>
     <item>
-      <title>Noctalia V5 + Niri + Foot(Zellij) + ZRam で結構メモリ節約できそう</title>
-      <link>https://x.com/roe22982958/status/2129893329454420032</link>
-      <description>roe 22@ヒロ♡ナノカ推し: Noctalia V5 + Niri + Foot(Zellij) + ZRam で結構メモリ節約できそう</description>
-      <pubDate>Mon, 07 Dec 2026 10:58:35 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/roe22982958/status/2129893329454420032</guid>
-    </item>
-    <item>
       <title>はてなブログに投稿しました Yocto Project wrynoseで zram を有効化する その2(ついでにダイナミックレイヤ) - みつきんのメモ https://t.co/PO7SiZrvsP #はてなブログ #YoctoProject</title>
       <link>https://x.com/yusuke_mitsuki/status/2129475389408125341</link>
       <description>みつきん: はてなブログに投稿しました Yocto Project wrynoseで zram を有効化する その2(ついでにダイナミックレイヤ) - みつきんのメモ https://t.co/PO7SiZrvsP #はてなブログ #YoctoProject</description>
@@ -276,6 +269,13 @@
       <description>もぐの: @grok kvmのゲストのメモリって、ホストの zram でスワップできるの？</description>
       <pubDate>Fri, 20 Nov 2026 08:34:45 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/moguno/status/2123696535192088704</guid>
+    </item>
+    <item>
+      <title>「久しぶりだな zram 。いや、compacacheと呼んだ方がいいか？」 「なぜ私が子供の頃の名前を⋯ヘンリー王子！」</title>
+      <link>https://x.com/moguno/status/2123694262814728575</link>
+      <description>もぐの: 「久しぶりだな zram 。いや、compacacheと呼んだ方がいいか？」 「なぜ私が子供の頃の名前を⋯ヘンリー王子！」</description>
+      <pubDate>Fri, 20 Nov 2026 08:25:43 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/moguno/status/2123694262814728575</guid>
     </item>
   </channel>
 </rss>

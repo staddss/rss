@@ -5,11 +5,11 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
-      <title>VPNアプリを入れずに独自ドメインで繋ぎたいときは、NousResearch開発メンバー（@mark_s）の英語デモ動画の手順を日本語4ステップにまとめた図を見て。 Cloudflare Tunnel の接続とAES-256-GCM暗号化通知の設定までこれだけで全体像がつかめる https://t.co/PTQJQeUi0G https://t.co/8nrKcoc742</title>
-      <link>https://x.com/sora_biz/status/2133346970613993621</link>
-      <description>そら: VPNアプリを入れずに独自ドメインで繋ぎたいときは、NousResearch開発メンバー（@mark_s）の英語デモ動画の手順を日本語4ステップにまとめた図を見て。 Cloudflare Tunnel の接続とAES-256-GCM暗号化通知の設定までこれだけで全体像がつかめる https://t.co/PTQJQeUi0G https://t.co/8nrKcoc742</description>
-      <pubDate>Wed, 16 Dec 2026 23:42:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sora_biz/status/2133346970613993621</guid>
+      <title>Fluxerのボイチャはサーバー直接続だから Cloudflare Tunnel 使えないらしい 今の自宅はポート開放出来ないからボイチャ部分だけ実家鯖に飛ばすのが丸いんかなぁ</title>
+      <link>https://x.com/PentiumG6400/status/2133377695430185196</link>
+      <description>Lomlia: Fluxerのボイチャはサーバー直接続だから Cloudflare Tunnel 使えないらしい 今の自宅はポート開放出来ないからボイチャ部分だけ実家鯖に飛ばすのが丸いんかなぁ</description>
+      <pubDate>Thu, 17 Dec 2026 01:44:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/PentiumG6400/status/2133377695430185196</guid>
     </item>
     <item>
       <title>ついにHermes Agentが、iPhone、iPad、Android向けの公式アプリを出したー！ 自分のPCにつなぐときは常時起動とトンネルが必要⚠️ 家のPCで動かす場合、スマホからつなぐ条件がある ・PC側のHermesを常に動かしておく ・Tailscale Serveか Cloudflare Tunnel 経由で接続する https://t.co/OyjhSTPyup</title>
