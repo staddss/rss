@@ -5,6 +5,41 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>一般人に wireguard 教えてるけど、逸般人じゃないときついのかなぁ</title>
+      <link>https://x.com/yujinoota/status/2133605184676958318</link>
+      <description>yujin_otaku: 一般人に wireguard 教えてるけど、逸般人じゃないときついのかなぁ</description>
+      <pubDate>Thu, 17 Dec 2026 16:48:11 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yujinoota/status/2133605184676958318</guid>
+    </item>
+    <item>
+      <title>なんか最近tailscaleの話題多い…？私感↓ tailscaleの良いところ: 裏側は WireGuard なのでシンプルゆえに肝心な部分は信頼できる tailscaleの良くないところ: テイルフォーミング</title>
+      <link>https://x.com/namnium_01/status/2133550836882305083</link>
+      <description>ニウム (나무늄): なんか最近tailscaleの話題多い…？私感↓ tailscaleの良いところ: 裏側は WireGuard なのでシンプルゆえに肝心な部分は信頼できる tailscaleの良くないところ: テイルフォーミング</description>
+      <pubDate>Thu, 17 Dec 2026 13:12:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/namnium_01/status/2133550836882305083</guid>
+    </item>
+    <item>
+      <title>iPhoneの Wireguard アプリ、オンデマンド接続でモバイルとWiFiそれぞれでVPN使うか選択できるし、指定したSSIDのときはVPN使わない設定できるから何気に便利。自宅のSSIDに繋いだら自動で切れるようにしとけば常に自宅とL3で繋がれる。DNSも指定できるし。</title>
+      <link>https://x.com/VA2018AV/status/2133517885050110040</link>
+      <description>WAW: iPhoneの Wireguard アプリ、オンデマンド接続でモバイルとWiFiそれぞれでVPN使うか選択できるし、指定したSSIDのときはVPN使わない設定できるから何気に便利。自宅のSSIDに繋いだら自動で切れるようにしとけば常に自宅とL3で繋がれる。DNSも指定できるし。</description>
+      <pubDate>Thu, 17 Dec 2026 11:01:17 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/VA2018AV/status/2133517885050110040</guid>
+    </item>
+    <item>
+      <title>Claude に教えてもらいながら、やっと VPS に WireGuard セットアップした(´^ω^｀)</title>
+      <link>https://x.com/giw/status/2133510824807514564</link>
+      <description>giw: Claude に教えてもらいながら、やっと VPS に WireGuard セットアップした(´^ω^｀)</description>
+      <pubDate>Thu, 17 Dec 2026 10:33:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/giw/status/2133510824807514564</guid>
+    </item>
+    <item>
+      <title>自宅のDNSサーバはAdguard Homeで、上流はquad9のDoH、フォールバックもCloudflareのマルウェアブロック付きDoT。Adguardフィルタも使用し、LAN内では53宛も強制的にAdguardへ転送。853宛もブロック。さらにiPhone等のモバイル機器も wireguard で自宅DNS使う。DNS周りはこれで良いか。443番DoHは未対策</title>
+      <link>https://x.com/VA2018AV/status/2133500589824999763</link>
+      <description>WAW: 自宅のDNSサーバはAdguard Homeで、上流はquad9のDoH、フォールバックもCloudflareのマルウェアブロック付きDoT。Adguardフィルタも使用し、LAN内では53宛も強制的にAdguardへ転送。853宛もブロック。さらにiPhone等のモバイル機器も wireguard で自宅DNS使う。DNS周りはこれで良いか。443番DoHは未対策</description>
+      <pubDate>Thu, 17 Dec 2026 09:52:33 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/VA2018AV/status/2133500589824999763</guid>
+    </item>
+    <item>
       <title>ここまで手が込んだことしなくてもSideStore+ WireGuard だけで出来るんだけどな LocalDevVPNもAppStoreから退場したみたいだし https://t.co/o5OF8XME6x</title>
       <link>https://x.com/rotxp/status/2133430936901738814</link>
       <description>🆁🅾🆃 a.k.a. ろっと＠12/12(土)名古屋忘年会: ここまで手が込んだことしなくてもSideStore+ WireGuard だけで出来るんだけどな LocalDevVPNもAppStoreから退場したみたいだし https://t.co/o5OF8XME6x</description>
@@ -241,41 +276,6 @@
       <description>ぎがおにおん@インフラごっこ: @1kara_network 確かに、それが一番簡明そうですね Wireguard 使えばB→A側の接続だけ通れば行けるのでルール追加しなくても出来そう、と思ったんですが、よく考えたらあんまり実用上変わらなさそう……</description>
       <pubDate>Sun, 13 Dec 2026 14:34:16 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/gigaonion/status/2132121933349331041</guid>
-    </item>
-    <item>
-      <title>tailscaleで困るほどネットワークに精通している人は wireguard とかリレーサーバーとか置けるはずなので困らない</title>
-      <link>https://x.com/enkunkun/status/2132115331066089854</link>
-      <description>陽: tailscaleで困るほどネットワークに精通している人は wireguard とかリレーサーバーとか置けるはずなので困らない</description>
-      <pubDate>Sun, 13 Dec 2026 14:08:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/enkunkun/status/2132115331066089854</guid>
-    </item>
-    <item>
-      <title>sill ubuntu互換ホストとmacで動かしててかなり快適だが あとは個人的にはtailscaleや wireguard みたいなvpn使わずに繋がるとより良いのだが、と無限に思ってる</title>
-      <link>https://x.com/tamesudo/status/2132106100002705912</link>
-      <description>Termelik: sill ubuntu互換ホストとmacで動かしててかなり快適だが あとは個人的にはtailscaleや wireguard みたいなvpn使わずに繋がるとより良いのだが、と無限に思ってる</description>
-      <pubDate>Sun, 13 Dec 2026 13:31:21 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tamesudo/status/2132106100002705912</guid>
-    </item>
-    <item>
-      <title>SliTaz、往年のfloppyLinuxを彷彿とさせる…… ダム端末というか、SSH、RDP、VNCあたりを触れる端末としては優秀そう。あとは Wireguard /Tailscaleあたり喋れれば言うことなしなのでは</title>
-      <link>https://x.com/kuzu_doh/status/2132103330935755154</link>
-      <description>くず/カナタニチアキ 12/30 おもバザ大崎: SliTaz、往年のfloppyLinuxを彷彿とさせる…… ダム端末というか、SSH、RDP、VNCあたりを触れる端末としては優秀そう。あとは Wireguard /Tailscaleあたり喋れれば言うことなしなのでは</description>
-      <pubDate>Sun, 13 Dec 2026 13:20:21 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kuzu_doh/status/2132103330935755154</guid>
-    </item>
-    <item>
-      <title>リモートゲームを実現するために、 WireGuard とクラウドVMで通信経路を構築しているのか… それを考えると、PactWireでは、通信経路の確保から認証、リアルタイムデータ配送、制御通信までを既存の通信基盤に任せられそう。 今回の用途に関連する通信能力は、既に揃っている気がする。 https://t.co/92jigPM6gF</title>
-      <link>https://x.com/Skysht3Life/status/2132082445659083203</link>
-      <description>skysht: リモートゲームを実現するために、 WireGuard とクラウドVMで通信経路を構築しているのか… それを考えると、PactWireでは、通信経路の確保から認証、リアルタイムデータ配送、制御通信までを既存の通信基盤に任せられそう。 今回の用途に関連する通信能力は、既に揃っている気がする。 https://t.co/92jigPM6gF</description>
-      <pubDate>Sun, 13 Dec 2026 11:57:21 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Skysht3Life/status/2132082445659083203</guid>
-    </item>
-    <item>
-      <title>これだけで wireguard の自動起動が設定できるというのは、流石にsystemdが便利と言わざるを得ない（） https://t.co/VY6dOUuGgi</title>
-      <link>https://x.com/gigaonion/status/2132053723035914521</link>
-      <description>ぎがおにおん@インフラごっこ: これだけで wireguard の自動起動が設定できるというのは、流石にsystemdが便利と言わざるを得ない（） https://t.co/VY6dOUuGgi</description>
-      <pubDate>Sun, 13 Dec 2026 10:03:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gigaonion/status/2132053723035914521</guid>
     </item>
   </channel>
 </rss>

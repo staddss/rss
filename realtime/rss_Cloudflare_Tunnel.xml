@@ -5,11 +5,32 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Hermes mobileがリリースされたので無料VPS上でセルフホスティングして。 Cloudflare Tunnel 経由で接続しました。 https://t.co/EC7yDpBO0O</title>
+      <link>https://x.com/core_ra123/status/2133528965541409187</link>
+      <description>こあーら: Hermes mobileがリリースされたので無料VPS上でセルフホスティングして。 Cloudflare Tunnel 経由で接続しました。 https://t.co/EC7yDpBO0O</description>
+      <pubDate>Thu, 17 Dec 2026 11:45:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/core_ra123/status/2133528965541409187</guid>
+    </item>
+    <item>
+      <title>Fluxerのセルフホスティングをお試しに自分用で建ててみた(個人ドメイン持て余してたし…) 経路が Cloudflare Tunnel で集約されるから容量が心配だけどまあ色々するならこれは中々便利かも https://t.co/XMCZyyBiCG</title>
+      <link>https://x.com/ZUBO_BUBE/status/2133527688715591853</link>
+      <description>ズボブベ＠Zubobube: Fluxerのセルフホスティングをお試しに自分用で建ててみた(個人ドメイン持て余してたし…) 経路が Cloudflare Tunnel で集約されるから容量が心配だけどまあ色々するならこれは中々便利かも https://t.co/XMCZyyBiCG</description>
+      <pubDate>Thu, 17 Dec 2026 11:40:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ZUBO_BUBE/status/2133527688715591853</guid>
+    </item>
+    <item>
       <title>Fluxerのボイチャはサーバー直接続だから Cloudflare Tunnel 使えないらしい 今の自宅はポート開放出来ないからボイチャ部分だけ実家鯖に飛ばすのが丸いんかなぁ</title>
       <link>https://x.com/PentiumG6400/status/2133377695430185196</link>
       <description>Lomlia: Fluxerのボイチャはサーバー直接続だから Cloudflare Tunnel 使えないらしい 今の自宅はポート開放出来ないからボイチャ部分だけ実家鯖に飛ばすのが丸いんかなぁ</description>
       <pubDate>Thu, 17 Dec 2026 01:44:13 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/PentiumG6400/status/2133377695430185196</guid>
+    </item>
+    <item>
+      <title>VPNアプリを入れずに独自ドメインで繋ぎたいときは、NousResearch開発メンバー（@mark_s）の英語デモ動画の手順を日本語4ステップにまとめた図を見て。 Cloudflare Tunnel の接続とAES-256-GCM暗号化通知の設定までこれだけで全体像がつかめる https://t.co/PTQJQeUi0G https://t.co/8nrKcoc742</title>
+      <link>https://x.com/sora_biz/status/2133346970613993621</link>
+      <description>そら: VPNアプリを入れずに独自ドメインで繋ぎたいときは、NousResearch開発メンバー（@mark_s）の英語デモ動画の手順を日本語4ステップにまとめた図を見て。 Cloudflare Tunnel の接続とAES-256-GCM暗号化通知の設定までこれだけで全体像がつかめる https://t.co/PTQJQeUi0G https://t.co/8nrKcoc742</description>
+      <pubDate>Wed, 16 Dec 2026 23:42:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sora_biz/status/2133346970613993621</guid>
     </item>
     <item>
       <title>ついにHermes Agentが、iPhone、iPad、Android向けの公式アプリを出したー！ 自分のPCにつなぐときは常時起動とトンネルが必要⚠️ 家のPCで動かす場合、スマホからつなぐ条件がある ・PC側のHermesを常に動かしておく ・Tailscale Serveか Cloudflare Tunnel 経由で接続する https://t.co/OyjhSTPyup</title>
@@ -255,27 +276,6 @@
       <description>MF235: @RUMI_SYSTEM32 Windows11 Home+Caddyでサーバー建てて Cloudflare Tunnel で公開してますがドM判定でいいですか？</description>
       <pubDate>Wed, 09 Dec 2026 11:22:08 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/MF235XBR/status/2130624029795229701</guid>
-    </item>
-    <item>
-      <title>RTX830を導入したのでこちらの特徴が際立って理解できる Cloudflare tunnel やTailscaleをルーターに突っ込めるのモダンだなぁいいなー</title>
-      <link>https://x.com/Jj1Hqa/status/2130605642360737901</link>
-      <description>JJ1HQA: RTX830を導入したのでこちらの特徴が際立って理解できる Cloudflare tunnel やTailscaleをルーターに突っ込めるのモダンだなぁいいなー</description>
-      <pubDate>Wed, 09 Dec 2026 10:09:04 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Jj1Hqa/status/2130605642360737901</guid>
-    </item>
-    <item>
-      <title>AIから Cloudflare Tunnel 進められたけど入れなくてよかった https://t.co/5g6qfwyFoC</title>
-      <link>https://x.com/otonashixxxx/status/2130522269567102983</link>
-      <description>オトナシ: AIから Cloudflare Tunnel 進められたけど入れなくてよかった https://t.co/5g6qfwyFoC</description>
-      <pubDate>Wed, 09 Dec 2026 04:37:46 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/otonashixxxx/status/2130522269567102983</guid>
-    </item>
-    <item>
-      <title>普通に cloudflare tunnel 使ってるから変なの差し込まれないか心配</title>
-      <link>https://x.com/NoKtifade_enu/status/2130482726063206761</link>
-      <description>えぬ: 普通に cloudflare tunnel 使ってるから変なの差し込まれないか心配</description>
-      <pubDate>Wed, 09 Dec 2026 02:00:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NoKtifade_enu/status/2130482726063206761</guid>
     </item>
   </channel>
 </rss>
