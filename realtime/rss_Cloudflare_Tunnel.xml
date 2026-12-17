@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>VPNアプリを入れずに独自ドメインで繋ぎたいときは、NousResearch開発メンバー（@mark_s）の英語デモ動画の手順を日本語4ステップにまとめた図を見て。 Cloudflare Tunnel の接続とAES-256-GCM暗号化通知の設定までこれだけで全体像がつかめる https://t.co/PTQJQeUi0G https://t.co/8nrKcoc742</title>
+      <link>https://x.com/sora_biz/status/2133346970613993621</link>
+      <description>そら: VPNアプリを入れずに独自ドメインで繋ぎたいときは、NousResearch開発メンバー（@mark_s）の英語デモ動画の手順を日本語4ステップにまとめた図を見て。 Cloudflare Tunnel の接続とAES-256-GCM暗号化通知の設定までこれだけで全体像がつかめる https://t.co/PTQJQeUi0G https://t.co/8nrKcoc742</description>
+      <pubDate>Wed, 16 Dec 2026 23:42:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sora_biz/status/2133346970613993621</guid>
+    </item>
+    <item>
+      <title>ついにHermes Agentが、iPhone、iPad、Android向けの公式アプリを出したー！ 自分のPCにつなぐときは常時起動とトンネルが必要⚠️ 家のPCで動かす場合、スマホからつなぐ条件がある ・PC側のHermesを常に動かしておく ・Tailscale Serveか Cloudflare Tunnel 経由で接続する https://t.co/OyjhSTPyup</title>
+      <link>https://x.com/natsume_aurlia/status/2133278316018987092</link>
+      <description>棗（なつめ）@フリーランス: ついにHermes Agentが、iPhone、iPad、Android向けの公式アプリを出したー！ 自分のPCにつなぐときは常時起動とトンネルが必要⚠️ 家のPCで動かす場合、スマホからつなぐ条件がある ・PC側のHermesを常に動かしておく ・Tailscale Serveか Cloudflare Tunnel 経由で接続する https://t.co/OyjhSTPyup</description>
+      <pubDate>Wed, 16 Dec 2026 19:09:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/natsume_aurlia/status/2133278316018987092</guid>
+    </item>
+    <item>
       <title>📝 ブログを更新しました「 Cloudflare Tunnel でPHPのUVが1になる原因と対策｜実IP取得の注意点」 Cloudflare Tunnel 導入後、自作のPHPアクセス解析でユニーク訪問者（UV）が1人になり回遊数… #Cloudflare #CloudflareTunnel https://t.co/SF8Eo8ay4x</title>
       <link>https://x.com/nuns_hanne/status/2133099727205855254</link>
       <description>✞ アンネ: 📝 ブログを更新しました「 Cloudflare Tunnel でPHPのUVが1になる原因と対策｜実IP取得の注意点」 Cloudflare Tunnel 導入後、自作のPHPアクセス解析でユニーク訪問者（UV）が1人になり回遊数… #Cloudflare #CloudflareTunnel https://t.co/SF8Eo8ay4x</description>
@@ -262,20 +276,6 @@
       <description>えぬ: 普通に cloudflare tunnel 使ってるから変なの差し込まれないか心配</description>
       <pubDate>Wed, 09 Dec 2026 02:00:39 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NoKtifade_enu/status/2130482726063206761</guid>
-    </item>
-    <item>
-      <title>cloudflare tunnel だとすれば合点がいくが</title>
-      <link>https://x.com/DNFH_jp/status/2130457598604570898</link>
-      <description>DNFH: cloudflare tunnel だとすれば合点がいくが</description>
-      <pubDate>Wed, 09 Dec 2026 00:20:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/DNFH_jp/status/2130457598604570898</guid>
-    </item>
-    <item>
-      <title>@stardustosusi シグナリングはhttpの上で行われるので、 cloudflare tunnel で直接外に出すのもおすすめです！</title>
-      <link>https://x.com/Reto9900TN/status/2130264537521918062</link>
-      <description>RetoRuto9900K: @stardustosusi シグナリングはhttpの上で行われるので、 cloudflare tunnel で直接外に出すのもおすすめです！</description>
-      <pubDate>Tue, 08 Dec 2026 11:33:38 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Reto9900TN/status/2130264537521918062</guid>
     </item>
   </channel>
 </rss>

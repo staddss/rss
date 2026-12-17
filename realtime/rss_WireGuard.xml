@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/IqqhpPjvPU @24wireless_twより</title>
+      <link>https://x.com/maximstyle/status/2133371409472925760</link>
+      <description>マキシム: 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/IqqhpPjvPU @24wireless_twより</description>
+      <pubDate>Thu, 17 Dec 2026 01:19:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/maximstyle/status/2133371409472925760</guid>
+    </item>
+    <item>
+      <title>RethinkDNSの WireGuard はまだテスト段階だったか</title>
+      <link>https://x.com/cantare_carmina/status/2133369580664115625</link>
+      <description>なるみな 🫧: RethinkDNSの WireGuard はまだテスト段階だったか</description>
+      <pubDate>Thu, 17 Dec 2026 01:11:58 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/cantare_carmina/status/2133369580664115625</guid>
+    </item>
+    <item>
+      <title>おはよう御座います、 WireGuard の公開鍵ですがルーター側も１回作り直しました(´・ω・｀) LuCi から再生成して問題無いことを確認したため、ＰＣでの作業を再開します</title>
+      <link>https://x.com/asatuki_world/status/2133348115705147695</link>
+      <description>あさつき: おはよう御座います、 WireGuard の公開鍵ですがルーター側も１回作り直しました(´・ω・｀) LuCi から再生成して問題無いことを確認したため、ＰＣでの作業を再開します</description>
+      <pubDate>Wed, 16 Dec 2026 23:46:41 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2133348115705147695</guid>
+    </item>
+    <item>
       <title>妙な重量感があるw Mangoと同じように使えるのは便利かな。(出張先で並列に試してる) 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/Lss2cmmzKO @24wireless_twさんから</title>
       <link>https://x.com/mutaguch/status/2133313935575331164</link>
       <description>冷氣開放 ex.ろくばんしゃ ていいち: 妙な重量感があるw Mangoと同じように使えるのは便利かな。(出張先で並列に試してる) 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/Lss2cmmzKO @24wireless_twさんから</description>
@@ -138,6 +159,13 @@
       <guid isPermaLink="true">https://x.com/asatuki_world/status/2132492817385848914</guid>
     </item>
     <item>
+      <title>小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/jZSdVrOZUE</title>
+      <link>https://x.com/24wireless_tw/status/2132473769717555215</link>
+      <description>24Wireless: 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/jZSdVrOZUE</description>
+      <pubDate>Mon, 14 Dec 2026 13:52:20 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/24wireless_tw/status/2132473769717555215</guid>
+    </item>
+    <item>
       <title>@sounisi5011 headscaleである程度解決しますが そこまでやるなら wireguard とかでもよくなるという.... 私の場合P2Pのメッシュを重視しているので headscaleで 使い続けていますが。</title>
       <link>https://x.com/Sio04122/status/2132356754898038952</link>
       <description>本塩おり: @sounisi5011 headscaleである程度解決しますが そこまでやるなら wireguard とかでもよくなるという.... 私の場合P2Pのメッシュを重視しているので headscaleで 使い続けていますが。</description>
@@ -248,34 +276,6 @@
       <description>ゆ ｜ す け: 初回起動したときに接続したコロケーション先に wireguard で繋ぎに行くのですがKIXコロケだと接続できなかった気がする。HKGとSFOとかだと接続できた気がする https://t.co/K1HqfwhhzV https://t.co/MShLJcw5J1</description>
       <pubDate>Sun, 13 Dec 2026 07:47:38 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/cccpnato/status/2132019599872827498</guid>
-    </item>
-    <item>
-      <title>なんでさくらのVM経由にしてるのだろうか NAT越えのため+ WireGuard 素で使いたいみたいな感じなのか https://t.co/U0Wkg3dFXf</title>
-      <link>https://x.com/ta1_ga1g/status/2132000262625890461</link>
-      <description>ta1_ga: なんでさくらのVM経由にしてるのだろうか NAT越えのため+ WireGuard 素で使いたいみたいな感じなのか https://t.co/U0Wkg3dFXf</description>
-      <pubDate>Sun, 13 Dec 2026 06:30:47 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ta1_ga1g/status/2132000262625890461</guid>
-    </item>
-    <item>
-      <title>VLAN A→Bのアクセスは制限、B→Aは許可というシチュエーションで、1台だけA→通したいという場合、Bのゲートウェイ用デバイス→Aのデバイスに Wireguard 張って、それ経由でアクセスするのが一番安全なんかな</title>
-      <link>https://x.com/gigaonion/status/2131957599662911497</link>
-      <description>ぎがおにおん@インフラごっこ: VLAN A→Bのアクセスは制限、B→Aは許可というシチュエーションで、1台だけA→通したいという場合、Bのゲートウェイ用デバイス→Aのデバイスに Wireguard 張って、それ経由でアクセスするのが一番安全なんかな</description>
-      <pubDate>Sun, 13 Dec 2026 03:41:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gigaonion/status/2131957599662911497</guid>
-    </item>
-    <item>
-      <title>【問題集を追加しました】 LinuC レベル1・レベル2 の新しい試験（Version 11.0）に対応した問題集を追加しました。 Version 10.0 の問題集も2028年1月11日まで残します。 ・20冊、1,200問 ・ WireGuard 、Wayland、生成AIが示した手順の確認などを追加 #SkillStack #LinuC</title>
-      <link>https://x.com/SkillStack_pr/status/2131917022162292857</link>
-      <description>SkillStack - スキマ時間でIT資格合格: 【問題集を追加しました】 LinuC レベル1・レベル2 の新しい試験（Version 11.0）に対応した問題集を追加しました。 Version 10.0 の問題集も2028年1月11日まで残します。 ・20冊、1,200問 ・ WireGuard 、Wayland、生成AIが示した手順の確認などを追加 #SkillStack #LinuC</description>
-      <pubDate>Sun, 13 Dec 2026 01:00:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/SkillStack_pr/status/2131917022162292857</guid>
-    </item>
-    <item>
-      <title>まぁまぁ酔って帰ってきてrouter交換して Wireguard 導入完了したん。いまから3hr.休みまっせ(≧▽≦)</title>
-      <link>https://x.com/JohnCage2005/status/2131828227689865462</link>
-      <description>ひでＣＨＡＮ@おやごたい🐱💚🐼🐸🧡🐈️‍⬛️🐹🍓❤️‍🩹🧸💎💙🐾🌾🌸: まぁまぁ酔って帰ってきてrouter交換して Wireguard 導入完了したん。いまから3hr.休みまっせ(≧▽≦)</description>
-      <pubDate>Sat, 12 Dec 2026 19:07:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/JohnCage2005/status/2131828227689865462</guid>
     </item>
   </channel>
 </rss>

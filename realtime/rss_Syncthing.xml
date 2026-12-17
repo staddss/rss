@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>私もNotionをこのように使ってるけど、もしもNotionでも同じようなことが起きたときのリスク鑑みて、 Syncthing でローカルに保存することを決めた次第ですね。 https://t.co/p0JjxsogRl</title>
+      <link>https://x.com/rx105_hunter/status/2133336336417669491</link>
+      <description>ハンター: 私もNotionをこのように使ってるけど、もしもNotionでも同じようなことが起きたときのリスク鑑みて、 Syncthing でローカルに保存することを決めた次第ですね。 https://t.co/p0JjxsogRl</description>
+      <pubDate>Wed, 16 Dec 2026 22:59:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/rx105_hunter/status/2133336336417669491</guid>
+    </item>
+    <item>
+      <title>VMと外部の通信も結構制限されるのよ。 だから、 SyncThing 入れて、VMとローカルでファイルを同期させるようなのも、うまくいかない 無料のVMなんで便利なんだけどね。</title>
+      <link>https://x.com/kuzyofire/status/2133183259823804546</link>
+      <description>九条@セミリタイア: VMと外部の通信も結構制限されるのよ。 だから、 SyncThing 入れて、VMとローカルでファイルを同期させるようなのも、うまくいかない 無料のVMなんで便利なんだけどね。</description>
+      <pubDate>Wed, 16 Dec 2026 12:51:36 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kuzyofire/status/2133183259823804546</guid>
+    </item>
+    <item>
       <title>ちょっとまたObsidian使いたくなって Syncthing も使うことにした</title>
       <link>https://x.com/tonkeia/status/2133177760566960130</link>
       <description>とんけいあ: ちょっとまたObsidian使いたくなって Syncthing も使うことにした</description>
@@ -262,20 +276,6 @@
       <description>情報の灯台: Syncthing 、同期相手の探索を分散化する案。対応可能なPCも探索を支える https://t.co/Ho4SAA4BtD ファイル同期ソフト Syncthing で、同期相手の探索を利用端末が分担する案が示された。</description>
       <pubDate>Thu, 26 Nov 2026 10:15:24 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/joho_no_todai/status/2125896195193352247</guid>
-    </item>
-    <item>
-      <title>今日Tailscaleとか Syncthing でもない自作作ったのでこれでどっかのサーバーに残ったり中継リレーにも残らんから最速で自宅PCに直結できるわさ🧐 明日枠が復活したらもっと強化しよう いまはまだPoc @grok どうだい？グッキー しょぼしょぼ丸でしょ？😂 https://t.co/r0o5u67IM3</title>
-      <link>https://x.com/amanojak2024/status/2125882029317476484</link>
-      <description>amanojak: 今日Tailscaleとか Syncthing でもない自作作ったのでこれでどっかのサーバーに残ったり中継リレーにも残らんから最速で自宅PCに直結できるわさ🧐 明日枠が復活したらもっと強化しよう いまはまだPoc @grok どうだい？グッキー しょぼしょぼ丸でしょ？😂 https://t.co/r0o5u67IM3</description>
-      <pubDate>Thu, 26 Nov 2026 09:19:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/amanojak2024/status/2125882029317476484</guid>
-    </item>
-    <item>
-      <title>@sasasin_net 諸々セルフホスト出来るサーバーが自宅にあるのであればKeepassXCのkdbxを Syncthing とかで各デバイスに同期するっていうのも選択肢かと 自分はTailscale越しに[PC]⇔[サーバー]⇔[スマホ]でkdbxとかObsidianのVaultを同期して使ってます</title>
-      <link>https://x.com/Milk_tya/status/2125821501970739252</link>
-      <description>milk_tya: @sasasin_net 諸々セルフホスト出来るサーバーが自宅にあるのであればKeepassXCのkdbxを Syncthing とかで各デバイスに同期するっていうのも選択肢かと 自分はTailscale越しに[PC]⇔[サーバー]⇔[スマホ]でkdbxとかObsidianのVaultを同期して使ってます</description>
-      <pubDate>Thu, 26 Nov 2026 05:18:36 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Milk_tya/status/2125821501970739252</guid>
     </item>
   </channel>
 </rss>
