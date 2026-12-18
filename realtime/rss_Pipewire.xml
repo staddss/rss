@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Pipewire%22</link>
     <description>Latest search results for '"Pipewire"' on Yahoo! Realtime Search</description>
     <item>
+      <title>LinuxでFLちゃん、普通に走るね。走るだけではなく、 Pipewire 経由でそんなにレイテンシは感じない。5msくらいでも問題ない。 https://t.co/PQKtt6BrZ2</title>
+      <link>https://x.com/qu13tud3/status/2133831573808218119</link>
+      <description>Quiétude: LinuxでFLちゃん、普通に走るね。走るだけではなく、 Pipewire 経由でそんなにレイテンシは感じない。5msくらいでも問題ない。 https://t.co/PQKtt6BrZ2</description>
+      <pubDate>Fri, 18 Dec 2026 07:47:46 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/qu13tud3/status/2133831573808218119</guid>
+    </item>
+    <item>
       <title>みゅーのお家に音声端末にエコーキャンセルを入れた。 PipeWire 標準のecho-cancelモジュール（中身はWebRTCのAEC）を設定ファイル1枚で有効化して、既定の入出力を仮想のEcho Cancel Sink/Source経由に。 聞き取り開始直後の無効期間短縮。マイクとスピーカーが同じ筐体の自作音声端末にはかなり効く</title>
       <link>https://x.com/coo0tsg/status/2132757643597115861</link>
       <description>coo: みゅーのお家に音声端末にエコーキャンセルを入れた。 PipeWire 標準のecho-cancelモジュール（中身はWebRTCのAEC）を設定ファイル1枚で有効化して、既定の入出力を仮想のEcho Cancel Sink/Source経由に。 聞き取り開始直後の無効期間短縮。マイクとスピーカーが同じ筐体の自作音声端末にはかなり効く</description>

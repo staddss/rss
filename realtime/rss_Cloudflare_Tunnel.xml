@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>12/18、Cloudflareが Cloudflare Tunnel で、耐量子のML-DSA-44証明書による認証をベータとして公開した。 cloudflared 2026.12.2以降で使え、cloudflaredとCloudflareのネットワークのあいだでトンネルの通信を運ぶTLS接続が対象になっている。</title>
+      <link>https://x.com/multilayer/status/2133793842591879638</link>
+      <description>multilayer: 12/18、Cloudflareが Cloudflare Tunnel で、耐量子のML-DSA-44証明書による認証をベータとして公開した。 cloudflared 2026.12.2以降で使え、cloudflaredとCloudflareのネットワークのあいだでトンネルの通信を運ぶTLS接続が対象になっている。</description>
+      <pubDate>Fri, 18 Dec 2026 05:17:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/multilayer/status/2133793842591879638</guid>
+    </item>
+    <item>
       <title>@dskdsk_ana @kanaxpon @96ssbike - VPS/クラウドなど → Cloudflare Tunnel - 共用サーバー → .htaccess に秘密の文字列 といった感じがよさそうですね</title>
       <link>https://x.com/nanasess/status/2133737247514227126</link>
       <description>🍣大河内健太郎🕊🩸: @dskdsk_ana @kanaxpon @96ssbike - VPS/クラウドなど → Cloudflare Tunnel - 共用サーバー → .htaccess に秘密の文字列 といった感じがよさそうですね</description>
@@ -17,6 +24,13 @@
       <description>🍣大河内健太郎🕊🩸: @dskdsk_ana @kanaxpon @96ssbike 共有レンタルサーバーで Cloudflare WAF を使用する場合の注意点として、 オリジンのIPを直接指定すれば Cloudflare を迂回できてしまう認識ですがあってますかね？ (VPSやクラウドなら Cloudflare Tunnel を使えば安全)</description>
       <pubDate>Fri, 18 Dec 2026 00:04:08 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/nanasess/status/2133714894541468101</guid>
+    </item>
+    <item>
+      <title>apacheのmod_php経由の脆弱性あるやん 家のノーガードラズパイ大丈夫かな あっちも Cloudflare Tunnel 経由だけにしようかな</title>
+      <link>https://x.com/hakase329/status/2133708375523574186</link>
+      <description>hakase329: apacheのmod_php経由の脆弱性あるやん 家のノーガードラズパイ大丈夫かな あっちも Cloudflare Tunnel 経由だけにしようかな</description>
+      <pubDate>Thu, 17 Dec 2026 23:38:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hakase329/status/2133708375523574186</guid>
     </item>
     <item>
       <title>Cloudflare Tunnel を設定してきたから出先から家のラズパイに入れたウェブアプリに安全にアクセスできるぜ！をやりたかったんだけど 地下鉄の電波がめちゃくちゃ悪くてCloudflareの認証ページでエラーでまくってストレス 事前にスマホで認証済ませておくべきなのかな</title>
@@ -262,20 +276,6 @@
       <description>あごよわ: Cloudflare Tunnel とAccessで、photos.●●.f5.si→immich tv.→konomitv epg.→emwui にいつでも外からアクセスできるようになった</description>
       <pubDate>Thu, 10 Dec 2026 13:10:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/nerv_oshu/status/2131013565285064734</guid>
-    </item>
-    <item>
-      <title>cloudflare tunnel って TCP 対応したんだっけ</title>
-      <link>https://x.com/koupicoupi/status/2130953306717741306</link>
-      <description>koupi: cloudflare tunnel って TCP 対応したんだっけ</description>
-      <pubDate>Thu, 10 Dec 2026 09:10:34 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/koupicoupi/status/2130953306717741306</guid>
-    </item>
-    <item>
-      <title>@c_o_z_i_c_a_o G400ならこのHACSを使えば簡単に実装できました！ https://t.co/jPS5DihdCP ただ、UDPを通す必要があって Cloudflare Tunnel ではできないので、DDNSを構築してそちらから通すようにしています🫠</title>
-      <link>https://x.com/nana4devel/status/2130869167834476999</link>
-      <description>AKI: @c_o_z_i_c_a_o G400ならこのHACSを使えば簡単に実装できました！ https://t.co/jPS5DihdCP ただ、UDPを通す必要があって Cloudflare Tunnel ではできないので、DDNSを構築してそちらから通すようにしています🫠</description>
-      <pubDate>Thu, 10 Dec 2026 03:36:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/nana4devel/status/2130869167834476999</guid>
     </item>
   </channel>
 </rss>
