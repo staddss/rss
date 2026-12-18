@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>自宅PCのdev環境を Cloudflare Tunnel 経由でスマホから見れるようにして、移動中の電車でもAIに指示出しながら作業してたらうっかり降り過ごしてしまった 便利な反面なんだか疲れるデジタルデトックスと真逆のムーブ</title>
+      <link>https://x.com/nocebojp/status/2133852251114631450</link>
+      <description>ポンタ: 自宅PCのdev環境を Cloudflare Tunnel 経由でスマホから見れるようにして、移動中の電車でもAIに指示出しながら作業してたらうっかり降り過ごしてしまった 便利な反面なんだか疲れるデジタルデトックスと真逆のムーブ</description>
+      <pubDate>Fri, 18 Dec 2026 09:09:56 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nocebojp/status/2133852251114631450</guid>
+    </item>
+    <item>
       <title>12/18、Cloudflareが Cloudflare Tunnel で、耐量子のML-DSA-44証明書による認証をベータとして公開した。 cloudflared 2026.12.2以降で使え、cloudflaredとCloudflareのネットワークのあいだでトンネルの通信を運ぶTLS接続が対象になっている。</title>
       <link>https://x.com/multilayer/status/2133793842591879638</link>
       <description>multilayer: 12/18、Cloudflareが Cloudflare Tunnel で、耐量子のML-DSA-44証明書による認証をベータとして公開した。 cloudflared 2026.12.2以降で使え、cloudflaredとCloudflareのネットワークのあいだでトンネルの通信を運ぶTLS接続が対象になっている。</description>
@@ -269,13 +276,6 @@
       <description>blackmammoth: @_nogu66 詳しい記事ありがとうございます！ Cloudflare Tunnel との組み合わせ、すごく参考になります</description>
       <pubDate>Thu, 10 Dec 2026 17:46:41 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/blackmammothdev/status/2131083191050199097</guid>
-    </item>
-    <item>
-      <title>Cloudflare Tunnel とAccessで、photos.●●.f5.si→immich tv.→konomitv epg.→emwui にいつでも外からアクセスできるようになった</title>
-      <link>https://x.com/nerv_oshu/status/2131013565285064734</link>
-      <description>あごよわ: Cloudflare Tunnel とAccessで、photos.●●.f5.si→immich tv.→konomitv epg.→emwui にいつでも外からアクセスできるようになった</description>
-      <pubDate>Thu, 10 Dec 2026 13:10:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/nerv_oshu/status/2131013565285064734</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>zram が苦手です。</title>
+      <link>https://x.com/mforce4/status/2133897806901580173</link>
+      <description>mForce4: zram が苦手です。</description>
+      <pubDate>Fri, 18 Dec 2026 12:10:57 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mforce4/status/2133897806901580173</guid>
+    </item>
+    <item>
       <title>あと、Arch の中身も整理して色々更新した zram 入れたり、xmonad整理したり etc… wsl もちょっと整理し直したので、だいぶ満たされた。</title>
       <link>https://x.com/more_awamori/status/2133137879593263152</link>
       <description>泡盛 盛太郎: あと、Arch の中身も整理して色々更新した zram 入れたり、xmonad整理したり etc… wsl もちょっと整理し直したので、だいぶ満たされた。</description>
@@ -269,20 +276,6 @@
       <description>HackerNews要約※非公式: RAMを買い増すな、圧縮せよ。 https://t.co/CzPt4I3HPv 要約:RAM不足への対策として、メモリ圧縮技術「 zram 」を紹介。Linuxでの実験では5.7GBのデータを1.7GBに圧縮できた。CPU負荷や遅延がわずかに増えるものの、RAMの増設なしでメモリを効率的に利用でき、クラウド費用の削減にもつながる。Therry</description>
       <pubDate>Fri, 20 Nov 2026 08:35:05 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/DerkiesAd001/status/2123696620374298695</guid>
-    </item>
-    <item>
-      <title>@grok kvmのゲストのメモリって、ホストの zram でスワップできるの？</title>
-      <link>https://x.com/moguno/status/2123696535192088704</link>
-      <description>もぐの: @grok kvmのゲストのメモリって、ホストの zram でスワップできるの？</description>
-      <pubDate>Fri, 20 Nov 2026 08:34:45 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/moguno/status/2123696535192088704</guid>
-    </item>
-    <item>
-      <title>「久しぶりだな zram 。いや、compacacheと呼んだ方がいいか？」 「なぜ私が子供の頃の名前を⋯ヘンリー王子！」</title>
-      <link>https://x.com/moguno/status/2123694262814728575</link>
-      <description>もぐの: 「久しぶりだな zram 。いや、compacacheと呼んだ方がいいか？」 「なぜ私が子供の頃の名前を⋯ヘンリー王子！」</description>
-      <pubDate>Fri, 20 Nov 2026 08:25:43 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/moguno/status/2123694262814728575</guid>
     </item>
   </channel>
 </rss>

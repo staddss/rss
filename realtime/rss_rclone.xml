@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>サーバのバックアップをBOXでやろうとしたらやっぱ rclone ブロックされてた https://t.co/WxsSvzjqPw</title>
+      <link>https://x.com/KarugamoKaihatu/status/2133989175267639371</link>
+      <description>かるがも: サーバのバックアップをBOXでやろうとしたらやっぱ rclone ブロックされてた https://t.co/WxsSvzjqPw</description>
+      <pubDate>Fri, 18 Dec 2026 18:14:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/KarugamoKaihatu/status/2133989175267639371</guid>
+    </item>
+    <item>
+      <title>#maestral が更新終了で # rclone に乗り換えようとしてるんだけど，#googledrive との同期で使い始めたらWeb上で見えてる容量を喰いまくるんだけどなにこれ．消せるファイルないし， rclone sizeで見たら全然喰ってないのに．どうやったら一回リセットできるんだ？？</title>
+      <link>https://x.com/uKitago/status/2133985256881480188</link>
+      <description>Yu Kitago: #maestral が更新終了で # rclone に乗り換えようとしてるんだけど，#googledrive との同期で使い始めたらWeb上で見えてる容量を喰いまくるんだけどなにこれ．消せるファイルないし， rclone sizeで見たら全然喰ってないのに．どうやったら一回リセットできるんだ？？</description>
+      <pubDate>Fri, 18 Dec 2026 17:58:27 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/uKitago/status/2133985256881480188</guid>
+    </item>
+    <item>
+      <title>ConoHa WINGのトラブル起因でバックアップの重要性が広まってそうなので、自分が以前書いたやつを。 ぶっちゃけ中見なくてもAIがやってくれると思うけどね。 Rclone って単語だけ覚えておけばなんとかなる。 https://t.co/sjKNwGOLMt</title>
+      <link>https://x.com/yamaguroiob1/status/2133854396857598316</link>
+      <description>やまぐろ@SE: ConoHa WINGのトラブル起因でバックアップの重要性が広まってそうなので、自分が以前書いたやつを。 ぶっちゃけ中見なくてもAIがやってくれると思うけどね。 Rclone って単語だけ覚えておけばなんとかなる。 https://t.co/sjKNwGOLMt</description>
+      <pubDate>Fri, 18 Dec 2026 09:18:27 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yamaguroiob1/status/2133854396857598316</guid>
+    </item>
+    <item>
       <title>お名前サーバー復活しないな～。 （クライアントには「待ち」で了承とってある。 サボっちゃいないよ✌️） 念の為 rclone で自動バックアップ作るかなぁ。 小規模サイトなんでGoogle Driveの無料枠で十分だろうし🤔</title>
       <link>https://x.com/zuttoWEB/status/2133527035410882651</link>
       <description>ずっとWEB勉強中: お名前サーバー復活しないな～。 （クライアントには「待ち」で了承とってある。 サボっちゃいないよ✌️） 念の為 rclone で自動バックアップ作るかなぁ。 小規模サイトなんでGoogle Driveの無料枠で十分だろうし🤔</description>
@@ -255,27 +276,6 @@
       <description>Yunoji: 今の記憶ファイルが消えてしまったら結構なダメージを受ける程度になってしまったのでバックアップを構築、 rclone が標準で入っていたので既存のBackblaze B2にバケット追加してあっさり完了、コネクティビティの高さも大変ありがたい。</description>
       <pubDate>Sun, 22 Nov 2026 18:43:17 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Yunoji/status/2124574455620088261</guid>
-    </item>
-    <item>
-      <title>夜活朝活 MoonblasterでOPLL/Y8950音源堪能。その他ホビパソコン3の32bitLinuxで rclone セットアップしてDropbox接続。もはやブラウザでGUIログインできないので最後の命綱。スマホ、ノーパソ間のデータ連携ひとまず完成。これで外出先でもThinkPadで生きていける。</title>
-      <link>https://x.com/kumokosi/status/2124288649596653785</link>
-      <description>KUMO: 夜活朝活 MoonblasterでOPLL/Y8950音源堪能。その他ホビパソコン3の32bitLinuxで rclone セットアップしてDropbox接続。もはやブラウザでGUIログインできないので最後の命綱。スマホ、ノーパソ間のデータ連携ひとまず完成。これで外出先でもThinkPadで生きていける。</description>
-      <pubDate>Sat, 21 Nov 2026 23:47:36 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kumokosi/status/2124288649596653785</guid>
-    </item>
-    <item>
-      <title>ちなみに rclone でSSH経由マウント、そこから直接テープに書き込み／読み込みする方式ですが実用的な速度という認識です。なお、SSHから標準入出力経由でtarを使うと「テープから読み出してリストアするのが洒落にならないほど遅い」です。</title>
-      <link>https://x.com/MR_NiNi/status/2124187955162165424</link>
-      <description>MR.NiNi: ちなみに rclone でSSH経由マウント、そこから直接テープに書き込み／読み込みする方式ですが実用的な速度という認識です。なお、SSHから標準入出力経由でtarを使うと「テープから読み出してリストアするのが洒落にならないほど遅い」です。</description>
-      <pubDate>Sat, 21 Nov 2026 17:07:28 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/MR_NiNi/status/2124187955162165424</guid>
-    </item>
-    <item>
-      <title>VagrantとOpenTofuと Rclone が入ってる謎ラップトップ...(う、うん家庭内カソーカ基盤にOpenTofuはでかすぎる)</title>
-      <link>https://x.com/g_plains/status/2123392997983440939</link>
-      <description>こてつ(ONO,Tetsuo): VagrantとOpenTofuと Rclone が入ってる謎ラップトップ...(う、うん家庭内カソーカ基盤にOpenTofuはでかすぎる)</description>
-      <pubDate>Thu, 19 Nov 2026 12:28:36 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/g_plains/status/2123392997983440939</guid>
     </item>
   </channel>
 </rss>

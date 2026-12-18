@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>原来是 Syncthing 每小时重新扫描一次🫠 予想通り https://t.co/EzWBehlDHS</title>
+      <link>https://x.com/__nanonymouse__/status/2133924628787790135</link>
+      <description>__nanonymouse__: 原来是 Syncthing 每小时重新扫描一次🫠 予想通り https://t.co/EzWBehlDHS</description>
+      <pubDate>Fri, 18 Dec 2026 13:57:32 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/__nanonymouse__/status/2133924628787790135</guid>
+    </item>
+    <item>
+      <title>Syncthing 1.29.5 から 2.1.7 への移行中、データベースの置き場が大きくなりました。 合成した小さなファイル 1万・10万・50万個(各 1 回)で、移行中の設定ディレクトリは旧データベースの 2.24〜3.10 倍。旧の約 3.5 倍の空きがあれば、この範囲では足りました。これより大きい環境は未測定です。</title>
+      <link>https://x.com/tane_log/status/2133851622950174833</link>
+      <description>tanelog: Syncthing 1.29.5 から 2.1.7 への移行中、データベースの置き場が大きくなりました。 合成した小さなファイル 1万・10万・50万個(各 1 回)で、移行中の設定ディレクトリは旧データベースの 2.24〜3.10 倍。旧の約 3.5 倍の空きがあれば、この範囲では足りました。これより大きい環境は未測定です。</description>
+      <pubDate>Fri, 18 Dec 2026 09:07:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tane_log/status/2133851622950174833</guid>
+    </item>
+    <item>
       <title>iPhoneも Syncthing に連ねてセーブテータ共有しようとしたらsrmではいてくれないのね</title>
       <link>https://x.com/nyx_lawliet/status/2133339244840325459</link>
       <description>くろは: iPhoneも Syncthing に連ねてセーブテータ共有しようとしたらsrmではいてくれないのね</description>
@@ -262,20 +276,6 @@
       <description>たんたるそーす: 右下の Syncthing v2.1.5みたいなやつは無視してね</description>
       <pubDate>Sat, 28 Nov 2026 03:10:31 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/tantarusauce/status/2126514044127658326</guid>
-    </item>
-    <item>
-      <title>@imoni778G_AMD NAS欲しいけどまだ金ないから Syncthing で我慢</title>
-      <link>https://x.com/tohto_ch/status/2126320131135676576</link>
-      <description>とーとー: @imoni778G_AMD NAS欲しいけどまだ金ないから Syncthing で我慢</description>
-      <pubDate>Fri, 27 Nov 2026 14:19:59 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tohto_ch/status/2126320131135676576</guid>
-    </item>
-    <item>
-      <title>スマホとPCでプレイリストを共有できるようにm3u8でファイルを作成して syncthing で自動ファイル共有をさせているあとはPC側でiTunesでプレイリストとして読み込めるようにするだけや</title>
-      <link>https://x.com/t_a_k_e1220/status/2125961583864275290</link>
-      <description>take: スマホとPCでプレイリストを共有できるようにm3u8でファイルを作成して syncthing で自動ファイル共有をさせているあとはPC側でiTunesでプレイリストとして読み込めるようにするだけや</description>
-      <pubDate>Thu, 26 Nov 2026 14:35:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/t_a_k_e1220/status/2125961583864275290</guid>
     </item>
   </channel>
 </rss>
