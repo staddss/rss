@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@dskdsk_ana @kanaxpon @96ssbike - VPS/クラウドなど → Cloudflare Tunnel - 共用サーバー → .htaccess に秘密の文字列 といった感じがよさそうですね</title>
+      <link>https://x.com/nanasess/status/2133737247514227126</link>
+      <description>🍣大河内健太郎🕊🩸: @dskdsk_ana @kanaxpon @96ssbike - VPS/クラウドなど → Cloudflare Tunnel - 共用サーバー → .htaccess に秘密の文字列 といった感じがよさそうですね</description>
+      <pubDate>Fri, 18 Dec 2026 01:32:57 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nanasess/status/2133737247514227126</guid>
+    </item>
+    <item>
+      <title>@dskdsk_ana @kanaxpon @96ssbike 共有レンタルサーバーで Cloudflare WAF を使用する場合の注意点として、 オリジンのIPを直接指定すれば Cloudflare を迂回できてしまう認識ですがあってますかね？ (VPSやクラウドなら Cloudflare Tunnel を使えば安全)</title>
+      <link>https://x.com/nanasess/status/2133714894541468101</link>
+      <description>🍣大河内健太郎🕊🩸: @dskdsk_ana @kanaxpon @96ssbike 共有レンタルサーバーで Cloudflare WAF を使用する場合の注意点として、 オリジンのIPを直接指定すれば Cloudflare を迂回できてしまう認識ですがあってますかね？ (VPSやクラウドなら Cloudflare Tunnel を使えば安全)</description>
+      <pubDate>Fri, 18 Dec 2026 00:04:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nanasess/status/2133714894541468101</guid>
+    </item>
+    <item>
+      <title>Cloudflare Tunnel を設定してきたから出先から家のラズパイに入れたウェブアプリに安全にアクセスできるぜ！をやりたかったんだけど 地下鉄の電波がめちゃくちゃ悪くてCloudflareの認証ページでエラーでまくってストレス 事前にスマホで認証済ませておくべきなのかな</title>
+      <link>https://x.com/hakase329/status/2133702628081332576</link>
+      <description>hakase329: Cloudflare Tunnel を設定してきたから出先から家のラズパイに入れたウェブアプリに安全にアクセスできるぜ！をやりたかったんだけど 地下鉄の電波がめちゃくちゃ悪くてCloudflareの認証ページでエラーでまくってストレス 事前にスマホで認証済ませておくべきなのかな</description>
+      <pubDate>Thu, 17 Dec 2026 23:15:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hakase329/status/2133702628081332576</guid>
+    </item>
+    <item>
+      <title>自宅サーバー稼働させ始めて開発もできるようになった ただ自宅ネットワークがくそなので、ちょっとした切断とかでsshが切れちゃう 今は cloudflare tunnel だけだけど、meshも使うようにするとか考えないとしばらくは快適開発ライフにならなさそう。 あとmoshとかね……</title>
+      <link>https://x.com/okaken_taro/status/2133599548300009644</link>
+      <description>おかけん太郎右衛門督: 自宅サーバー稼働させ始めて開発もできるようになった ただ自宅ネットワークがくそなので、ちょっとした切断とかでsshが切れちゃう 今は cloudflare tunnel だけだけど、meshも使うようにするとか考えないとしばらくは快適開発ライフにならなさそう。 あとmoshとかね……</description>
+      <pubDate>Thu, 17 Dec 2026 16:25:47 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/okaken_taro/status/2133599548300009644</guid>
+    </item>
+    <item>
       <title>Hermes mobileがリリースされたので無料VPS上でセルフホスティングして。 Cloudflare Tunnel 経由で接続しました。 https://t.co/EC7yDpBO0O</title>
       <link>https://x.com/core_ra123/status/2133528965541409187</link>
       <description>こあーら: Hermes mobileがリリースされたので無料VPS上でセルフホスティングして。 Cloudflare Tunnel 経由で接続しました。 https://t.co/EC7yDpBO0O</description>
@@ -248,34 +276,6 @@
       <description>AKI: @c_o_z_i_c_a_o G400ならこのHACSを使えば簡単に実装できました！ https://t.co/jPS5DihdCP ただ、UDPを通す必要があって Cloudflare Tunnel ではできないので、DDNSを構築してそちらから通すようにしています🫠</description>
       <pubDate>Thu, 10 Dec 2026 03:36:13 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/nana4devel/status/2130869167834476999</guid>
-    </item>
-    <item>
-      <title>「社内だけのAPI、Workerから呼べたら…」 Workers VPC（ベータ）なら、 Cloudflare Tunnel （社内とつなぐ通り道）経由で、行き先をVPC Serviceに登録するだけ。外に公開せずWorkerから届きます。ベータ中は無料。 #Cloudflare https://t.co/kWcaVquXqu https://t.co/LCsTcDll6B</title>
-      <link>https://x.com/kumo3_lab/status/2130692051511746819</link>
-      <description>KUMO3｜Cloudflareを極めたい: 「社内だけのAPI、Workerから呼べたら…」 Workers VPC（ベータ）なら、 Cloudflare Tunnel （社内とつなぐ通り道）経由で、行き先をVPC Serviceに登録するだけ。外に公開せずWorkerから届きます。ベータ中は無料。 #Cloudflare https://t.co/kWcaVquXqu https://t.co/LCsTcDll6B</description>
-      <pubDate>Wed, 09 Dec 2026 15:52:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kumo3_lab/status/2130692051511746819</guid>
-    </item>
-    <item>
-      <title>@RichMilkCocoa 年間のドメイン料さえ払えば Cloudflare Tunnel とZero Trust使ってtailscale使わなくてもセキュアに同期取れるからおすすめ(?)</title>
-      <link>https://x.com/root_micro/status/2130683463657464300</link>
-      <description>るーと: @RichMilkCocoa 年間のドメイン料さえ払えば Cloudflare Tunnel とZero Trust使ってtailscale使わなくてもセキュアに同期取れるからおすすめ(?)</description>
-      <pubDate>Wed, 09 Dec 2026 15:18:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/root_micro/status/2130683463657464300</guid>
-    </item>
-    <item>
-      <title>Gemini TaskからTailnet参加できなくて泣いた Cloudflare Tunnel かTailscale Funnelか使うか</title>
-      <link>https://x.com/__abelia/status/2130627046707712062</link>
-      <description>Abelia: Gemini TaskからTailnet参加できなくて泣いた Cloudflare Tunnel かTailscale Funnelか使うか</description>
-      <pubDate>Wed, 09 Dec 2026 11:34:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/__abelia/status/2130627046707712062</guid>
-    </item>
-    <item>
-      <title>@RUMI_SYSTEM32 Windows11 Home+Caddyでサーバー建てて Cloudflare Tunnel で公開してますがドM判定でいいですか？</title>
-      <link>https://x.com/MF235XBR/status/2130624029795229701</link>
-      <description>MF235: @RUMI_SYSTEM32 Windows11 Home+Caddyでサーバー建てて Cloudflare Tunnel で公開してますがドM判定でいいですか？</description>
-      <pubDate>Wed, 09 Dec 2026 11:22:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/MF235XBR/status/2130624029795229701</guid>
     </item>
   </channel>
 </rss>
