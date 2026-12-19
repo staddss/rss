@@ -5,18 +5,11 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22NextDNS%22</link>
     <description>Latest search results for '"NextDNS"' on Yahoo! Realtime Search</description>
     <item>
-      <title>NordVPNとAdGuardの組み合わせは調子悪くなった。 Cloudflare Zero Trustと NextDNS の組み合わせでテスト中。 しかし、CloudFlareってすごい会社だ。 ドメインだけ取らせたもらったが、無料でここまでできるとは。</title>
-      <link>https://x.com/maruojix/status/2133912809612415118</link>
-      <description>maruojix | まるおじ | 丸投げおじさんという人間: NordVPNとAdGuardの組み合わせは調子悪くなった。 Cloudflare Zero Trustと NextDNS の組み合わせでテスト中。 しかし、CloudFlareってすごい会社だ。 ドメインだけ取らせたもらったが、無料でここまでできるとは。</description>
-      <pubDate>Fri, 18 Dec 2026 13:10:34 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/maruojix/status/2133912809612415118</guid>
-    </item>
-    <item>
-      <title>NordVPNとAdGuardの組み合わせは調子悪くなった Cloudflare Zero Trustと NextDNS の組み合わせでテスト中 しかし、CloudFlareってすごい会社だ</title>
-      <link>https://x.com/maruojix/status/2133912609460285854</link>
-      <description>maruojix | まるおじ | 丸投げおじさんという人間: NordVPNとAdGuardの組み合わせは調子悪くなった Cloudflare Zero Trustと NextDNS の組み合わせでテスト中 しかし、CloudFlareってすごい会社だ</description>
-      <pubDate>Fri, 18 Dec 2026 13:09:46 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/maruojix/status/2133912609460285854</guid>
+      <title>子どものYouTubeを規制するためにスマホ取り上げたりしなくても良かった。 家のWi-Fiルーターを nextdns に繋げるだけ それだけでYouTubeもtiktokも各種SNSもブロック ネットの変な広告もブロック 無料で使えるし、今までの苦労はなんだったのか… https://t.co/AKzPIepYSl</title>
+      <link>https://x.com/kozikinurse/status/2133920731641811441</link>
+      <description>こじかん@ポイ活 不動産投資家😇元看護師: 子どものYouTubeを規制するためにスマホ取り上げたりしなくても良かった。 家のWi-Fiルーターを nextdns に繋げるだけ それだけでYouTubeもtiktokも各種SNSもブロック ネットの変な広告もブロック 無料で使えるし、今までの苦労はなんだったのか… https://t.co/AKzPIepYSl</description>
+      <pubDate>Fri, 18 Dec 2026 13:42:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kozikinurse/status/2133920731641811441</guid>
     </item>
     <item>
       <title>nextdns のyoutube広告ブロック、chromecastでおすすめの左端に消せないスポンサー枠が出始めたので、ものは試しで適用したら消えたわ</title>
@@ -276,6 +269,20 @@
       <description>株式会社Spelldata | デジタルサービスの性能、信頼性、セキュリティの専門企業: Tailscaleで NextDNS をグローバルネームサーバーにした場合は、ほかのグローバルネームサーバーを併せて設定しないように、と公式ドキュメントに書かれています。 NextDNS が拒否した問い合わせに別のネームサーバーが答え、制限をすり抜けるおそれがあるためです。 https://t.co/zgg2tFlRsk</description>
       <pubDate>Wed, 02 Dec 2026 03:21:19 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/spelldata/status/2127966314182382058</guid>
+    </item>
+    <item>
+      <title>Tailscaleに接続している社員の端末の名前解決を、TailscaleのOverride DNS serversと NextDNS の組み込み連携で、 NextDNS に集める試行を始めました。 社員の端末の設定は変えていません。 NextDNS のSecurityの設定は、作成時にオンだった3項目（Threat Intelligence Feeds、Google Safe</title>
+      <link>https://x.com/velumesh_jp/status/2127965294178001273</link>
+      <description>Velumesh - Tailscale日本正規代理店: Tailscaleに接続している社員の端末の名前解決を、TailscaleのOverride DNS serversと NextDNS の組み込み連携で、 NextDNS に集める試行を始めました。 社員の端末の設定は変えていません。 NextDNS のSecurityの設定は、作成時にオンだった3項目（Threat Intelligence Feeds、Google Safe</description>
+      <pubDate>Wed, 02 Dec 2026 03:17:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/velumesh_jp/status/2127965294178001273</guid>
+    </item>
+    <item>
+      <title>私の設定が下手なのか、Debian 13のKDEでMozcがバグってキーボードも英語で固定になってしまい詰んだので、結局Linux Mintにした Linux Mintで NextDNS が動く方法は見つけました!</title>
+      <link>https://x.com/Barracuda_Dan/status/2127935203222098378</link>
+      <description>PonPoko🏳️‍🌈: 私の設定が下手なのか、Debian 13のKDEでMozcがバグってキーボードも英語で固定になってしまい詰んだので、結局Linux Mintにした Linux Mintで NextDNS が動く方法は見つけました!</description>
+      <pubDate>Wed, 02 Dec 2026 01:17:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Barracuda_Dan/status/2127935203222098378</guid>
     </item>
   </channel>
 </rss>

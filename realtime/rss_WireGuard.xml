@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>普段開発をレンタルサーバー上で行ってて、 wireguard 接続にして外出先でもやってます。 mac studioみたいな高級機材を持ってたら、それで24時間ぶん回せばいいんだろうけど、持たぬ勢ってどういう環境で開発してるんだろう…。</title>
+      <link>https://x.com/sakura_oikaze/status/2134233993088565596</link>
+      <description>Sakuraguchi Ryuya: 普段開発をレンタルサーバー上で行ってて、 wireguard 接続にして外出先でもやってます。 mac studioみたいな高級機材を持ってたら、それで24時間ぶん回せばいいんだろうけど、持たぬ勢ってどういう環境で開発してるんだろう…。</description>
+      <pubDate>Sat, 19 Dec 2026 10:26:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sakura_oikaze/status/2134233993088565596</guid>
+    </item>
+    <item>
       <title>@0xDC_MA 用 wireguard</title>
       <link>https://x.com/heyjo_Z/status/2134176212843205107</link>
       <description>Joy: @0xDC_MA 用 wireguard</description>
@@ -269,13 +276,6 @@
       <description>hirohiroto112607/リアルバースS高生: @Fail_MU VPNを使う場合、 大学だと WireGuard 系の51820番閉じられがちなので ポート偽装・プロトコル偽装できるVPNがおすすめだよ〜 （具体的にどれがいいのかはしらんけど）</description>
       <pubDate>Mon, 14 Dec 2026 05:27:37 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/hirohiroto1126/status/2132346754020614348</guid>
-    </item>
-    <item>
-      <title>@kakuni_0730 自宅ラボのVLANや WireGuard 設定を触るとき、日本語UI付きのコンテナで立ち上げられるならVyOS移行の腰が一気に軽くなりそう</title>
-      <link>https://x.com/maruo_select/status/2132337834887655800</link>
-      <description>まるお📝: @kakuni_0730 自宅ラボのVLANや WireGuard 設定を触るとき、日本語UI付きのコンテナで立ち上げられるならVyOS移行の腰が一気に軽くなりそう</description>
-      <pubDate>Mon, 14 Dec 2026 04:52:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/maruo_select/status/2132337834887655800</guid>
     </item>
   </channel>
 </rss>
