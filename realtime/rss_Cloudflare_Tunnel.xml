@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>VPS で動いてたものを全部自宅の Proxmox に移設して Cloudflare Tunnel つけた。これで出費かなり減る</title>
+      <link>https://x.com/yancya/status/2133896212915147105</link>
+      <description>yancya: VPS で動いてたものを全部自宅の Proxmox に移設して Cloudflare Tunnel つけた。これで出費かなり減る</description>
+      <pubDate>Fri, 18 Dec 2026 12:04:37 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yancya/status/2133896212915147105</guid>
+    </item>
+    <item>
       <title>自宅PCのdev環境を Cloudflare Tunnel 経由でスマホから見れるようにして、移動中の電車でもAIに指示出しながら作業してたらうっかり降り過ごしてしまった 便利な反面なんだか疲れるデジタルデトックスと真逆のムーブ</title>
       <link>https://x.com/nocebojp/status/2133852251114631450</link>
       <description>ポンタ: 自宅PCのdev環境を Cloudflare Tunnel 経由でスマホから見れるようにして、移動中の電車でもAIに指示出しながら作業してたらうっかり降り過ごしてしまった 便利な反面なんだか疲れるデジタルデトックスと真逆のムーブ</description>
@@ -269,13 +276,6 @@
       <description>がちもとさん: AIエージェント（Muse）に仕事を任せるためのチケット管理を、自宅のWindows PCでセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで、受信ポート開放なし。通知はiCloud SMTPでエージェントのメールボックスへ届き、コメントにはエージェントが返信します。費用は実質0円です。 #Cloudflare https://t.co/FOH07ze1EJ</description>
       <pubDate>Fri, 11 Dec 2026 00:44:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/sotongshi/status/2131188224676737374</guid>
-    </item>
-    <item>
-      <title>@_nogu66 詳しい記事ありがとうございます！ Cloudflare Tunnel との組み合わせ、すごく参考になります</title>
-      <link>https://x.com/blackmammothdev/status/2131083191050199097</link>
-      <description>blackmammoth: @_nogu66 詳しい記事ありがとうございます！ Cloudflare Tunnel との組み合わせ、すごく参考になります</description>
-      <pubDate>Thu, 10 Dec 2026 17:46:41 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/blackmammothdev/status/2131083191050199097</guid>
     </item>
   </channel>
 </rss>
