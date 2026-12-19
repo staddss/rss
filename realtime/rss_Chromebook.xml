@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Chromebook%22</link>
     <description>Latest search results for '"Chromebook"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Chromebook はそのままでは音声のloopbackに対応していないので、ループバックが必要なときはCrostiniのマイク入力を有効にしてからpw-loopbackを使う。これによって、USB接続されたサウンドデバイスからのLINE入力をbluetooth接続されたスピーカーから鳴らすことができる。と、わかった。</title>
+      <link>https://x.com/y_mikou/status/2134327114744918152</link>
+      <description>みこう悠長: Chromebook はそのままでは音声のloopbackに対応していないので、ループバックが必要なときはCrostiniのマイク入力を有効にしてからpw-loopbackを使う。これによって、USB接続されたサウンドデバイスからのLINE入力をbluetooth接続されたスピーカーから鳴らすことができる。と、わかった。</description>
+      <pubDate>Sat, 19 Dec 2026 16:36:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/y_mikou/status/2134327114744918152</guid>
+    </item>
+    <item>
+      <title>Chromebook は音声のloopbackに対応していないので、ループバックが必要なときはCrostiniのマイク入力を有効にしてからpw-loopbackを使う。これによって、USB接続されたサウンドデバイスからのLINE入力をbluetooth接続されたスピーカーから鳴らすことができる。と、わかった。</title>
+      <link>https://x.com/y_mikou/status/2134325828058304874</link>
+      <description>みこう悠長: Chromebook は音声のloopbackに対応していないので、ループバックが必要なときはCrostiniのマイク入力を有効にしてからpw-loopbackを使う。これによって、USB接続されたサウンドデバイスからのLINE入力をbluetooth接続されたスピーカーから鳴らすことができる。と、わかった。</description>
+      <pubDate>Sat, 19 Dec 2026 16:31:45 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/y_mikou/status/2134325828058304874</guid>
+    </item>
+    <item>
       <title>悪天候でネット30分近く死んで終わったと思ったんだけど、辛うじて繋がったタイミングで「ダイス回してていいですよ！」って言ったら、うんともすんとも言わなかった Chromebook が急にファンブルミュージックを流し出した</title>
       <link>https://x.com/TRPGokaki/status/2134305968817328624</link>
       <description>🍘年内新規・継続〆: 悪天候でネット30分近く死んで終わったと思ったんだけど、辛うじて繋がったタイミングで「ダイス回してていいですよ！」って言ったら、うんともすんとも言わなかった Chromebook が急にファンブルミュージックを流し出した</description>
@@ -262,20 +276,6 @@
       <description>ゆーらん: @ridesuyoro Chromebook に慣れすぎたのでPCを手に入れても絶対に指でタップする自信があります。</description>
       <pubDate>Fri, 18 Dec 2026 15:50:50 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/yu_ran691/status/2133953143344095631</guid>
-    </item>
-    <item>
-      <title>生徒アカウントにログインして検索できない学校の Chromebook 、調べ学習時終了のお知らせ AIモードでなんでもかんでも代替できると思うなよ https://t.co/OxBQCy4g09</title>
-      <link>https://x.com/Bis_CzE/status/2133952850271318040</link>
-      <description>Bis: 生徒アカウントにログインして検索できない学校の Chromebook 、調べ学習時終了のお知らせ AIモードでなんでもかんでも代替できると思うなよ https://t.co/OxBQCy4g09</description>
-      <pubDate>Fri, 18 Dec 2026 15:49:41 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Bis_CzE/status/2133952850271318040</guid>
-    </item>
-    <item>
-      <title>それかChatGPTのAndroidアプリを Chromebook のような広い画面で使うときはリモートコントロールのセッションを開いているときにサイドバーを表示できるようにして欲しい</title>
-      <link>https://x.com/_foriru_/status/2133950489943535975</link>
-      <description>ふぉりる: それかChatGPTのAndroidアプリを Chromebook のような広い画面で使うときはリモートコントロールのセッションを開いているときにサイドバーを表示できるようにして欲しい</description>
-      <pubDate>Fri, 18 Dec 2026 15:40:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/_foriru_/status/2133950489943535975</guid>
     </item>
   </channel>
 </rss>
