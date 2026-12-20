@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「 Cloudflare Tunnel 」と、高速で自宅LAN丸ごと繋げる「WireGuard」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</title>
+      <link>https://x.com/Red_Structure/status/2134570719963156525</link>
+      <description>Red Structure: 自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「 Cloudflare Tunnel 」と、高速で自宅LAN丸ごと繋げる「WireGuard」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</description>
+      <pubDate>Sun, 20 Dec 2026 08:44:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Red_Structure/status/2134570719963156525</guid>
+    </item>
+    <item>
+      <title>もしかして、VPSよりミニPCの方が優秀なのでは？ 自社で使用しているサーバー3台を比較してみたら、なかなか面白い結果に。 しかも Cloudflare Tunnel を使えば固定IPも不要。 クラウド全盛の時代に、あえてオンプレミスを再検討しています。 #ミニPC #VPS #Linux https://t.co/fYUw5EYvv8</title>
+      <link>https://x.com/taka_1960/status/2134437202323243014</link>
+      <description>yoshi taka: もしかして、VPSよりミニPCの方が優秀なのでは？ 自社で使用しているサーバー3台を比較してみたら、なかなか面白い結果に。 しかも Cloudflare Tunnel を使えば固定IPも不要。 クラウド全盛の時代に、あえてオンプレミスを再検討しています。 #ミニPC #VPS #Linux https://t.co/fYUw5EYvv8</description>
+      <pubDate>Sat, 19 Dec 2026 23:54:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/taka_1960/status/2134437202323243014</guid>
+    </item>
+    <item>
       <title>Tailscaleじゃなくて Cloudflare Tunnel にすれば色々楽になるけど、Cloudflareに全ベッドすぎてなあ…</title>
       <link>https://x.com/chouxcreams__/status/2134207309970829645</link>
       <description>chouxcreams: Tailscaleじゃなくて Cloudflare Tunnel にすれば色々楽になるけど、Cloudflareに全ベッドすぎてなあ…</description>
@@ -262,20 +276,6 @@
       <description>Kei Okutani: GeminiやMuseなどのクラウドAIから自宅Mac miniを動かすとき、「SSH鍵をそのまま渡す」のは怖い＆単純コマンドでAPI代が溶けるので、依存ゼロ・1ファイルのHTTPブリッジを作ってOSS公開しました。 ・SSH鍵不要（Tailscale / Cloudflare Tunnel 越しにHTTP API限定） ・シェル直叩きの0トークン `/exec`</description>
       <pubDate>Fri, 11 Dec 2026 11:39:52 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/keiokutani/status/2131353266848190670</guid>
-    </item>
-    <item>
-      <title>AIエージェントの仕事をチケット管理するために、Tasklogを自宅PCにセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで受信ポート開放なし、通知はiCloud</title>
-      <link>https://x.com/sotongshi/status/2131200620283773139</link>
-      <description>がちもとさん: AIエージェントの仕事をチケット管理するために、Tasklogを自宅PCにセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで受信ポート開放なし、通知はiCloud</description>
-      <pubDate>Fri, 11 Dec 2026 01:33:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sotongshi/status/2131200620283773139</guid>
-    </item>
-    <item>
-      <title>@sotongshi Cloudflare Tunnel ＋Accessでポート開放なしなのは安心感がありますね。エージェントのコメント返信がメールボックスに届く形は、実際に使っていて見落としは出ませんか？自分はエージェントに任せる範囲をまだ決めきれていなくて…</title>
-      <link>https://x.com/toji_ai/status/2131188478998392854</link>
-      <description>トジ｜AIを分解して学ぶ: @sotongshi Cloudflare Tunnel ＋Accessでポート開放なしなのは安心感がありますね。エージェントのコメント返信がメールボックスに届く形は、実際に使っていて見落としは出ませんか？自分はエージェントに任せる範囲をまだ決めきれていなくて…</description>
-      <pubDate>Fri, 11 Dec 2026 00:45:03 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/toji_ai/status/2131188478998392854</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>https://t.co/7Gmhp5Yh3n 一年の半分以上出張でフェイトラまでしてる僕の知見あげる❤ ・WoLのNAT超えがめんどいのでalexaおすすめ ・書いてないけどQuest3の Wireguard いれてフェイトラしてる ・Virtualhereでフルトラもいけそう https://t.co/gIJeNmQlgD</title>
+      <link>https://x.com/NEDO_JP/status/2134580126126121218</link>
+      <description>NEDO: https://t.co/7Gmhp5Yh3n 一年の半分以上出張でフェイトラまでしてる僕の知見あげる❤ ・WoLのNAT超えがめんどいのでalexaおすすめ ・書いてないけどQuest3の Wireguard いれてフェイトラしてる ・Virtualhereでフルトラもいけそう https://t.co/gIJeNmQlgD</description>
+      <pubDate>Sun, 20 Dec 2026 09:22:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/NEDO_JP/status/2134580126126121218</guid>
+    </item>
+    <item>
+      <title>自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「Cloudflare Tunnel」と、高速で自宅LAN丸ごと繋げる「 WireGuard 」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</title>
+      <link>https://x.com/Red_Structure/status/2134570719963156525</link>
+      <description>Red Structure: 自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「Cloudflare Tunnel」と、高速で自宅LAN丸ごと繋げる「 WireGuard 」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</description>
+      <pubDate>Sun, 20 Dec 2026 08:44:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Red_Structure/status/2134570719963156525</guid>
+    </item>
+    <item>
       <title>WoLは wireguard とかのVPNだと直接送れないのとVPNが死んだ時に使えるからアリか</title>
       <link>https://x.com/sora_suke_beta/status/2134485992933671028</link>
       <description>凍結されたソラスケ: WoLは wireguard とかのVPNだと直接送れないのとVPNが死んだ時に使えるからアリか</description>
@@ -262,20 +276,6 @@
       <description>24Wireless: 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/jZSdVrOZUE</description>
       <pubDate>Mon, 14 Dec 2026 13:52:20 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/24wireless_tw/status/2132473769717555215</guid>
-    </item>
-    <item>
-      <title>@sounisi5011 headscaleである程度解決しますが そこまでやるなら wireguard とかでもよくなるという.... 私の場合P2Pのメッシュを重視しているので headscaleで 使い続けていますが。</title>
-      <link>https://x.com/Sio04122/status/2132356754898038952</link>
-      <description>本塩おり: @sounisi5011 headscaleである程度解決しますが そこまでやるなら wireguard とかでもよくなるという.... 私の場合P2Pのメッシュを重視しているので headscaleで 使い続けていますが。</description>
-      <pubDate>Mon, 14 Dec 2026 06:07:22 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Sio04122/status/2132356754898038952</guid>
-    </item>
-    <item>
-      <title>@sashisashi569 WireGuard 入れたりVLAN切ったりは面白いですよ</title>
-      <link>https://x.com/Aomaru_S/status/2132347309711339900</link>
-      <description>Aomaru.S: @sashisashi569 WireGuard 入れたりVLAN切ったりは面白いですよ</description>
-      <pubDate>Mon, 14 Dec 2026 05:29:50 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Aomaru_S/status/2132347309711339900</guid>
     </item>
   </channel>
 </rss>
