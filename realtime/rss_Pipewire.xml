@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Pipewire%22</link>
     <description>Latest search results for '"Pipewire"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Fedora Jam 45 インストール後、ログインできない問題は、存在しない jackuser グループに所属させようとしているのが原因かな https://t.co/E01oGaII3x インストール途中で /mnt/sysroot/etc/xdg/plasmasetuprc の jackuser を pipewire に書き換えたらログインできるようになった</title>
+      <link>https://x.com/tree3yama/status/2134593060105576599</link>
+      <description>森山将之: Fedora Jam 45 インストール後、ログインできない問題は、存在しない jackuser グループに所属させようとしているのが原因かな https://t.co/E01oGaII3x インストール途中で /mnt/sysroot/etc/xdg/plasmasetuprc の jackuser を pipewire に書き換えたらログインできるようになった</description>
+      <pubDate>Sun, 20 Dec 2026 10:13:39 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tree3yama/status/2134593060105576599</guid>
+    </item>
+    <item>
       <title>LinuxでFLちゃん、普通に走るね。走るだけではなく、 Pipewire 経由でそんなにレイテンシは感じない。5msくらいでも問題ない。 https://t.co/PQKtt6BrZ2</title>
       <link>https://x.com/qu13tud3/status/2133831573808218119</link>
       <description>Quiétude: LinuxでFLちゃん、普通に走るね。走るだけではなく、 Pipewire 経由でそんなにレイテンシは感じない。5msくらいでも問題ない。 https://t.co/PQKtt6BrZ2</description>

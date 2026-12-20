@@ -5,11 +5,11 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
-      <title>https://t.co/7Gmhp5Yh3n 一年の半分以上出張でフェイトラまでしてる僕の知見あげる❤ ・WoLのNAT超えがめんどいのでalexaおすすめ ・書いてないけどQuest3の Wireguard いれてフェイトラしてる ・Virtualhereでフルトラもいけそう https://t.co/gIJeNmQlgD</title>
-      <link>https://x.com/NEDO_JP/status/2134580126126121218</link>
-      <description>NEDO: https://t.co/7Gmhp5Yh3n 一年の半分以上出張でフェイトラまでしてる僕の知見あげる❤ ・WoLのNAT超えがめんどいのでalexaおすすめ ・書いてないけどQuest3の Wireguard いれてフェイトラしてる ・Virtualhereでフルトラもいけそう https://t.co/gIJeNmQlgD</description>
-      <pubDate>Sun, 20 Dec 2026 09:22:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NEDO_JP/status/2134580126126121218</guid>
+      <title>@igameta_vr うちは Wireguard だけ開けてWoL用のWebページ建ててる</title>
+      <link>https://x.com/Tayutafu_VRC/status/2134654160482320538</link>
+      <description>Tayu: @igameta_vr うちは Wireguard だけ開けてWoL用のWebページ建ててる</description>
+      <pubDate>Sun, 20 Dec 2026 14:16:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Tayutafu_VRC/status/2134654160482320538</guid>
     </item>
     <item>
       <title>自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「Cloudflare Tunnel」と、高速で自宅LAN丸ごと繋げる「 WireGuard 」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</title>
@@ -38,6 +38,13 @@
       <description>Joy: @0xDC_MA 用 wireguard</description>
       <pubDate>Sat, 19 Dec 2026 06:37:14 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/heyjo_Z/status/2134176212843205107</guid>
+    </item>
+    <item>
+      <title>LinuxカーネルをSafe Rustに変換して、非特権プロセスとしてLinuxを動かすCLIができた！ ゲスト内でrootとしてmount、FUSE、 WireGuard 、仮想Wi-Fi、Btrfsなどなど、色々なLinuxの機能が使える。 Dockerイメージから1秒未満でシェルを起動できる。 https://t.co/c9eylHTRVf</title>
+      <link>https://x.com/nwtgck/status/2134133860267069741</link>
+      <description>nwtgck: LinuxカーネルをSafe Rustに変換して、非特権プロセスとしてLinuxを動かすCLIができた！ ゲスト内でrootとしてmount、FUSE、 WireGuard 、仮想Wi-Fi、Btrfsなどなど、色々なLinuxの機能が使える。 Dockerイメージから1秒未満でシェルを起動できる。 https://t.co/c9eylHTRVf</description>
+      <pubDate>Sat, 19 Dec 2026 03:48:57 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nwtgck/status/2134133860267069741</guid>
     </item>
     <item>
       <title>WireGuard とTailscaleで組んできた身としては、いまAIに構築してもらった人たちが、セキュリティを最後まで詰めたのか気になる。 そうじゃないなら、そこからやらかされる人がたくさん出てきそう。</title>
@@ -269,13 +276,6 @@
       <description>あさつき: OpenWrt + WireGuard を設定してＶＰＮが構築出来ました、OpenVPN と比べて壓倒的な速さですね・・・ ＰＣ（Windows / Linux）との接続でＧＵＩを使いたくなった次第です</description>
       <pubDate>Mon, 14 Dec 2026 15:08:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/asatuki_world/status/2132492817385848914</guid>
-    </item>
-    <item>
-      <title>小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/jZSdVrOZUE</title>
-      <link>https://x.com/24wireless_tw/status/2132473769717555215</link>
-      <description>24Wireless: 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 https://t.co/jZSdVrOZUE</description>
-      <pubDate>Mon, 14 Dec 2026 13:52:20 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/24wireless_tw/status/2132473769717555215</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>長年のEvernoteやめた後のメモ運用。 課金Geminiから参照しやすいようGoogle Driveにmdファイル置き、MacではGoogle Driveアプリ＋Obsidianで使ってた。 ただLinuxでは自力 rclone ＋Obsidianが使い勝手悪く使わなくなっていた。 少し前に Rclone Bisyncというプラグインを見つけ、これがとても快適だ。</title>
+      <link>https://x.com/mckosei/status/2134623851544010884</link>
+      <description>MC KOSEI: 長年のEvernoteやめた後のメモ運用。 課金Geminiから参照しやすいようGoogle Driveにmdファイル置き、MacではGoogle Driveアプリ＋Obsidianで使ってた。 ただLinuxでは自力 rclone ＋Obsidianが使い勝手悪く使わなくなっていた。 少し前に Rclone Bisyncというプラグインを見つけ、これがとても快適だ。</description>
+      <pubDate>Sun, 20 Dec 2026 12:16:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mckosei/status/2134623851544010884</guid>
+    </item>
+    <item>
       <title>個人ならGoogleアカウントに2段階認証をかけた上で、無料版UpdraftPlus利用して、月1だけ外付けHDDの方がラク？🤔 プラグインの脆弱性が露呈した時は… rclone （crypt機能）ならDBもファイルも丸ごと暗号化出来そうだけど、鍵無くしたら… どのやり方にも一長一短付きまとう？🤔 https://t.co/s5t8yjvARR</title>
       <link>https://x.com/1912Kanta/status/2134033308225044728</link>
       <description>キーマーヒロ　ブロガー歴11カ月目！: 個人ならGoogleアカウントに2段階認証をかけた上で、無料版UpdraftPlus利用して、月1だけ外付けHDDの方がラク？🤔 プラグインの脆弱性が露呈した時は… rclone （crypt機能）ならDBもファイルも丸ごと暗号化出来そうだけど、鍵無くしたら… どのやり方にも一長一短付きまとう？🤔 https://t.co/s5t8yjvARR</description>
@@ -269,20 +276,6 @@
       <description>MR.NiNi: Raspberry Piにテープデバイス接続してバックアップする話、結局、iSCSIで他のサーバにテープを直接触らせる方法に落ち着きました。 rclone は一定容量以上になると速度低下が著しく、バックアップ用途では不向きでした。</description>
       <pubDate>Tue, 24 Nov 2026 14:25:16 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/MR_NiNi/status/2125234299830239396</guid>
-    </item>
-    <item>
-      <title>@studio_yebisu Googleドライブに rclone して削除して凌いでます。。</title>
-      <link>https://x.com/aku_aipc/status/2125148534953611678</link>
-      <description>Aku AI-PCガジェット: @studio_yebisu Googleドライブに rclone して削除して凌いでます。。</description>
-      <pubDate>Tue, 24 Nov 2026 08:44:28 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/aku_aipc/status/2125148534953611678</guid>
-    </item>
-    <item>
-      <title>今の記憶ファイルが消えてしまったら結構なダメージを受ける程度になってしまったのでバックアップを構築、 rclone が標準で入っていたので既存のBackblaze B2にバケット追加してあっさり完了、コネクティビティの高さも大変ありがたい。</title>
-      <link>https://x.com/Yunoji/status/2124574455620088261</link>
-      <description>Yunoji: 今の記憶ファイルが消えてしまったら結構なダメージを受ける程度になってしまったのでバックアップを構築、 rclone が標準で入っていたので既存のBackblaze B2にバケット追加してあっさり完了、コネクティビティの高さも大変ありがたい。</description>
-      <pubDate>Sun, 22 Nov 2026 18:43:17 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Yunoji/status/2124574455620088261</guid>
     </item>
   </channel>
 </rss>
