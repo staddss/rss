@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>WoLは wireguard とかのVPNだと直接送れないのとVPNが死んだ時に使えるからアリか</title>
+      <link>https://x.com/sora_suke_beta/status/2134485992933671028</link>
+      <description>凍結されたソラスケ: WoLは wireguard とかのVPNだと直接送れないのとVPNが死んだ時に使えるからアリか</description>
+      <pubDate>Sun, 20 Dec 2026 03:08:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sora_suke_beta/status/2134485992933671028</guid>
+    </item>
+    <item>
       <title>普段開発をレンタルサーバー上で行ってて、 wireguard 接続にして外出先でもやってます。 mac studioみたいな高級機材を持ってたら、それで24時間ぶん回せばいいんだろうけど、持たぬ勢ってどういう環境で開発してるんだろう…。</title>
       <link>https://x.com/sakura_oikaze/status/2134233993088565596</link>
       <description>Sakuraguchi Ryuya: 普段開発をレンタルサーバー上で行ってて、 wireguard 接続にして外出先でもやってます。 mac studioみたいな高級機材を持ってたら、それで24時間ぶん回せばいいんだろうけど、持たぬ勢ってどういう環境で開発してるんだろう…。</description>
@@ -269,13 +276,6 @@
       <description>Aomaru.S: @sashisashi569 WireGuard 入れたりVLAN切ったりは面白いですよ</description>
       <pubDate>Mon, 14 Dec 2026 05:29:50 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Aomaru_S/status/2132347309711339900</guid>
-    </item>
-    <item>
-      <title>@Fail_MU VPNを使う場合、 大学だと WireGuard 系の51820番閉じられがちなので ポート偽装・プロトコル偽装できるVPNがおすすめだよ〜 （具体的にどれがいいのかはしらんけど）</title>
-      <link>https://x.com/hirohiroto1126/status/2132346754020614348</link>
-      <description>hirohiroto112607/リアルバースS高生: @Fail_MU VPNを使う場合、 大学だと WireGuard 系の51820番閉じられがちなので ポート偽装・プロトコル偽装できるVPNがおすすめだよ〜 （具体的にどれがいいのかはしらんけど）</description>
-      <pubDate>Mon, 14 Dec 2026 05:27:37 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hirohiroto1126/status/2132346754020614348</guid>
     </item>
   </channel>
 </rss>

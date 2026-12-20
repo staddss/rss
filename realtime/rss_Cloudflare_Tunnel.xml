@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Tailscaleじゃなくて Cloudflare Tunnel にすれば色々楽になるけど、Cloudflareに全ベッドすぎてなあ…</title>
+      <link>https://x.com/chouxcreams__/status/2134207309970829645</link>
+      <description>chouxcreams: Tailscaleじゃなくて Cloudflare Tunnel にすれば色々楽になるけど、Cloudflareに全ベッドすぎてなあ…</description>
+      <pubDate>Sat, 19 Dec 2026 08:40:49 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/chouxcreams__/status/2134207309970829645</guid>
+    </item>
+    <item>
       <title>VPS で動いてたものを全部自宅の Proxmox に移設して Cloudflare Tunnel つけた。これで出費かなり減る</title>
       <link>https://x.com/yancya/status/2133896212915147105</link>
       <description>yancya: VPS で動いてたものを全部自宅の Proxmox に移設して Cloudflare Tunnel つけた。これで出費かなり減る</description>
@@ -269,13 +276,6 @@
       <description>トジ｜AIを分解して学ぶ: @sotongshi Cloudflare Tunnel ＋Accessでポート開放なしなのは安心感がありますね。エージェントのコメント返信がメールボックスに届く形は、実際に使っていて見落としは出ませんか？自分はエージェントに任せる範囲をまだ決めきれていなくて…</description>
       <pubDate>Fri, 11 Dec 2026 00:45:03 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/toji_ai/status/2131188478998392854</guid>
-    </item>
-    <item>
-      <title>AIエージェント（Muse）に仕事を任せるためのチケット管理を、自宅のWindows PCでセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで、受信ポート開放なし。通知はiCloud SMTPでエージェントのメールボックスへ届き、コメントにはエージェントが返信します。費用は実質0円です。 #Cloudflare https://t.co/FOH07ze1EJ</title>
-      <link>https://x.com/sotongshi/status/2131188224676737374</link>
-      <description>がちもとさん: AIエージェント（Muse）に仕事を任せるためのチケット管理を、自宅のWindows PCでセルフホストしました。 公開は Cloudflare Tunnel ＋Accessで、受信ポート開放なし。通知はiCloud SMTPでエージェントのメールボックスへ届き、コメントにはエージェントが返信します。費用は実質0円です。 #Cloudflare https://t.co/FOH07ze1EJ</description>
-      <pubDate>Fri, 11 Dec 2026 00:44:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sotongshi/status/2131188224676737374</guid>
     </item>
   </channel>
 </rss>
