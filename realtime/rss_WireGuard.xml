@@ -5,6 +5,41 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>導入はできたが wireguard が入らない ABI hashが一致しないらしい</title>
+      <link>https://x.com/kume_negitoro/status/2135038992718671957</link>
+      <description>ねぎまぐろ 税込110円: 導入はできたが wireguard が入らない ABI hashが一致しないらしい</description>
+      <pubDate>Mon, 21 Dec 2026 15:45:37 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kume_negitoro/status/2135038992718671957</guid>
+    </item>
+    <item>
+      <title>Qiitaに色々備忘録書かないとなぁ…BIRDでのprepend, preferenceでの調整とか。bogon経路の拒否とか。 あとは暗号化方式のパフォーマンスとか汎用性も。色々やったが Wireguard が1番何も考えんでいいから楽ではある。その次はネイティブ接続。TCP-AOとかIPSecでの暗号化も悪くはないがGREはガチでカス。</title>
+      <link>https://x.com/shumaikun0716/status/2135026338088308935</link>
+      <description>shumaikun0716: Qiitaに色々備忘録書かないとなぁ…BIRDでのprepend, preferenceでの調整とか。bogon経路の拒否とか。 あとは暗号化方式のパフォーマンスとか汎用性も。色々やったが Wireguard が1番何も考えんでいいから楽ではある。その次はネイティブ接続。TCP-AOとかIPSecでの暗号化も悪くはないがGREはガチでカス。</description>
+      <pubDate>Mon, 21 Dec 2026 14:55:20 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shumaikun0716/status/2135026338088308935</guid>
+    </item>
+    <item>
+      <title>ローカルPC ↓ インターネット（ WireGuard ） FW(OPNSence) ↓ インターネット（IPSec） ルータ(Yamaha) ↓ LAN リモートPC</title>
+      <link>https://x.com/suyaniki/status/2134984436429316211</link>
+      <description>( ˘ω˘)ｽﾔﾆｷ: ローカルPC ↓ インターネット（ WireGuard ） FW(OPNSence) ↓ インターネット（IPSec） ルータ(Yamaha) ↓ LAN リモートPC</description>
+      <pubDate>Mon, 21 Dec 2026 12:08:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/suyaniki/status/2134984436429316211</guid>
+    </item>
+    <item>
+      <title>@stcatcom 今だったら Ryzen 5 とか Intel の第6-8世代 の CPU に DDR 4 で動作するちょっと性能良い PC 2台をルーターにして WireGuard の上で伝送してみるのも楽しそうかもしれないですねー と Interop とか JANOG とかでネタにして発表してもと思ったのは(ｵﾏｴﾀﾞｹﾀﾞﾖ</title>
+      <link>https://x.com/ura_onarpos1125/status/2134974056478974362</link>
+      <description>そぷらのさん＠公開用 / RN:そぷらの: @stcatcom 今だったら Ryzen 5 とか Intel の第6-8世代 の CPU に DDR 4 で動作するちょっと性能良い PC 2台をルーターにして WireGuard の上で伝送してみるのも楽しそうかもしれないですねー と Interop とか JANOG とかでネタにして発表してもと思ったのは(ｵﾏｴﾀﾞｹﾀﾞﾖ</description>
+      <pubDate>Mon, 21 Dec 2026 11:27:35 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ura_onarpos1125/status/2134974056478974362</guid>
+    </item>
+    <item>
+      <title>wireguard で go 本体にパッチ当ててる件を思い出した #aicoding</title>
+      <link>https://x.com/mtsmfm/status/2134962433898991814</link>
+      <description>まっちまー / Fumiaki MATSUSHIMA: wireguard で go 本体にパッチ当ててる件を思い出した #aicoding</description>
+      <pubDate>Mon, 21 Dec 2026 10:41:24 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mtsmfm/status/2134962433898991814</guid>
+    </item>
+    <item>
       <title>「 WireGuard 」は、設定する項目が少なく、プログラムも小さいVPNの方式。Linuxの中核部分（カーネル）に入っています。お互いの公開鍵を登録してつなぐ相手を決め、秘密鍵は自分の機械だけで使います。設定ファイルは通常/etc/ wireguard /に置き、wg-quickで接続し、wgで状態を見ます。 #LinuC #Linux https://t.co/so7oGRm24n</title>
       <link>https://x.com/ikijimacom/status/2134831372242239873</link>
       <description>Masaya Ashitani: 「 WireGuard 」は、設定する項目が少なく、プログラムも小さいVPNの方式。Linuxの中核部分（カーネル）に入っています。お互いの公開鍵を登録してつなぐ相手を決め、秘密鍵は自分の機械だけで使います。設定ファイルは通常/etc/ wireguard /に置き、wg-quickで接続し、wgで状態を見ます。 #LinuC #Linux https://t.co/so7oGRm24n</description>
@@ -241,41 +276,6 @@
       <description>あさつき: x86_64 等でOpenVPN で動かしていたときはより遅かった（ＧＵＩの操作もコマ送りになっていた）ことを比べると、速度が段違いですね SSH＋CUI は遠隔操作で違和感を感じないため、 WireGuard が如何に速いか解りました （機構の違いと推測）</description>
       <pubDate>Tue, 15 Dec 2026 02:40:03 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/asatuki_world/status/2132666972710347161</guid>
-    </item>
-    <item>
-      <title>自宅で WireGuard の試験をしました、スマートフォンからＰＣに接続した形ですね 思ったより速く動いた形で、YouTube のショート動画で動画がコマ送りになるが見られる（約５～１０[fps] 位）になることが解りました モバイル回線での挙動であるため、より速く動かせそうです＠そろそろ出ます</title>
-      <link>https://x.com/asatuki_world/status/2132666281518412124</link>
-      <description>あさつき: 自宅で WireGuard の試験をしました、スマートフォンからＰＣに接続した形ですね 思ったより速く動いた形で、YouTube のショート動画で動画がコマ送りになるが見られる（約５～１０[fps] 位）になることが解りました モバイル回線での挙動であるため、より速く動かせそうです＠そろそろ出ます</description>
-      <pubDate>Tue, 15 Dec 2026 02:37:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/asatuki_world/status/2132666281518412124</guid>
-    </item>
-    <item>
-      <title>おはよう御座います、本日以降から仕事が増えそうなため、少し早めに動く形になりそうです WireGuard の登録作業を行うこともしようかと考えます（想定より早く動作するため）</title>
-      <link>https://x.com/asatuki_world/status/2132623470551060676</link>
-      <description>あさつき: おはよう御座います、本日以降から仕事が増えそうなため、少し早めに動く形になりそうです WireGuard の登録作業を行うこともしようかと考えます（想定より早く動作するため）</description>
-      <pubDate>Mon, 14 Dec 2026 23:47:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/asatuki_world/status/2132623470551060676</guid>
-    </item>
-    <item>
-      <title>Windowsをリモート操作するならもうこれ一択ですね。通信の口もUDPポートひとつで良い( WireGuard みたいなステルス設計ではないが) https://t.co/kXq8kJJXRE</title>
-      <link>https://x.com/shimarin/status/2132604609067987271</link>
-      <description>嶋田大貴: Windowsをリモート操作するならもうこれ一択ですね。通信の口もUDPポートひとつで良い( WireGuard みたいなステルス設計ではないが) https://t.co/kXq8kJJXRE</description>
-      <pubDate>Mon, 14 Dec 2026 22:32:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shimarin/status/2132604609067987271</guid>
-    </item>
-    <item>
-      <title>小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 | 24Wireless - https://t.co/NaXQiTODEO</title>
-      <link>https://x.com/haturatutaro/status/2132591555513065594</link>
-      <description>今も元気ハツラツ太郎: 小型Wi-Fiルーター「Mango 2」が10,199円で国内発売、ポケットに入るサイズで WireGuard やTailscale等に対応 | 24Wireless - https://t.co/NaXQiTODEO</description>
-      <pubDate>Mon, 14 Dec 2026 21:40:23 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/haturatutaro/status/2132591555513065594</guid>
-    </item>
-    <item>
-      <title>@vlijiang @Kira199601 用 wireguard 啊</title>
-      <link>https://x.com/freecoder443/status/2132519276909330757</link>
-      <description>FreeCoder: @vlijiang @Kira199601 用 wireguard 啊</description>
-      <pubDate>Mon, 14 Dec 2026 16:53:10 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/freecoder443/status/2132519276909330757</guid>
     </item>
   </channel>
 </rss>

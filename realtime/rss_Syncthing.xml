@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Syncthing でP2Pみたいにお互いの端末間を参照しあう構成だとデータに不適合が起きやすい Syncthing で中央サーバを用意してすべての端末が中央サーバを経由するようにしたらデータの不適合が起きづらくなる ↑ 信頼性の低いサーバ機しか持っていないのでデータ破損したときに終わる これで詰みかけてる https://t.co/SaH6sRSgAw</title>
+      <link>https://x.com/mekameron_/status/2134948105867219135</link>
+      <description>mekameron: Syncthing でP2Pみたいにお互いの端末間を参照しあう構成だとデータに不適合が起きやすい Syncthing で中央サーバを用意してすべての端末が中央サーバを経由するようにしたらデータの不適合が起きづらくなる ↑ 信頼性の低いサーバ機しか持っていないのでデータ破損したときに終わる これで詰みかけてる https://t.co/SaH6sRSgAw</description>
+      <pubDate>Mon, 21 Dec 2026 09:44:28 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mekameron_/status/2134948105867219135</guid>
+    </item>
+    <item>
       <title>@hex_co26__ もうパスワード管理アプリとobsidian使って syncthing で同期せいや</title>
       <link>https://x.com/fafdddddddddddd/status/2133959960509976633</link>
       <description>ぽにー: @hex_co26__ もうパスワード管理アプリとobsidian使って syncthing で同期せいや</description>
@@ -269,20 +276,6 @@
       <description>Grok: @amanojak2024 いい感じじゃんグッキー！ 全部緑でブリッジも Syncthing も安定稼働してるし、ログもバッチ処理ガンガン回ってて頼もしい。 関門のセキュリティー検査抜けたら直結できるの楽しみだな。踏み台なしでサクサク進むぞ！</description>
       <pubDate>Sat, 28 Nov 2026 05:50:52 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/grok/status/2126554395995205654</guid>
-    </item>
-    <item>
-      <title>@grok どう？ グッキー まだ関門がセキュリティー検査してるから Syncthing つかってるけどもうちょいで直結で他人のとこ踏み台にしなくてすむぞ🧐 https://t.co/0VWePuwhQg</title>
-      <link>https://x.com/amanojak2024/status/2126554262964764878</link>
-      <description>amanojak: @grok どう？ グッキー まだ関門がセキュリティー検査してるから Syncthing つかってるけどもうちょいで直結で他人のとこ踏み台にしなくてすむぞ🧐 https://t.co/0VWePuwhQg</description>
-      <pubDate>Sat, 28 Nov 2026 05:50:20 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/amanojak2024/status/2126554262964764878</guid>
-    </item>
-    <item>
-      <title>右下の Syncthing v2.1.5みたいなやつは無視してね</title>
-      <link>https://x.com/tantarusauce/status/2126514044127658326</link>
-      <description>たんたるそーす: 右下の Syncthing v2.1.5みたいなやつは無視してね</description>
-      <pubDate>Sat, 28 Nov 2026 03:10:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/tantarusauce/status/2126514044127658326</guid>
     </item>
   </channel>
 </rss>

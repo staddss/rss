@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>暗号化はもう量子対策済み。次は「相手の本人確認」。 Cloudflare Tunnel （サーバーを直接さらさず公開する仕組み）に、量子でも破りにくい証明書で接続先を確かめる機能がベータ登場。cloudflared 2026.12.2以降、--pqで有効に。 #Cloudflare https://t.co/2sryMZGGnN https://t.co/cVEkMsHjoB</title>
+      <link>https://x.com/kumo3_lab/status/2135050072803176902</link>
+      <description>KUMO3｜Cloudflareを極めたい: 暗号化はもう量子対策済み。次は「相手の本人確認」。 Cloudflare Tunnel （サーバーを直接さらさず公開する仕組み）に、量子でも破りにくい証明書で接続先を確かめる機能がベータ登場。cloudflared 2026.12.2以降、--pqで有効に。 #Cloudflare https://t.co/2sryMZGGnN https://t.co/cVEkMsHjoB</description>
+      <pubDate>Mon, 21 Dec 2026 16:29:39 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kumo3_lab/status/2135050072803176902</guid>
+    </item>
+    <item>
+      <title>Cloudflare Tunnel 使った自宅サーバーとそれらしいドメインは無駄に所持してるんですけど、ここで公開しちゃうと隠し通してた別垢がバレるんであんま使えないんすよね 淫夢ゲームとか公開したいけどなー俺もなー</title>
+      <link>https://x.com/ymdtru_kmi/status/2135014364981957099</link>
+      <description>山田太郎（仮名）: Cloudflare Tunnel 使った自宅サーバーとそれらしいドメインは無駄に所持してるんですけど、ここで公開しちゃうと隠し通してた別垢がバレるんであんま使えないんすよね 淫夢ゲームとか公開したいけどなー俺もなー</description>
+      <pubDate>Mon, 21 Dec 2026 14:07:45 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ymdtru_kmi/status/2135014364981957099</guid>
+    </item>
+    <item>
       <title>自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「 Cloudflare Tunnel 」と、高速で自宅LAN丸ごと繋げる「WireGuard」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</title>
       <link>https://x.com/Red_Structure/status/2134570719963156525</link>
       <description>Red Structure: 自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「 Cloudflare Tunnel 」と、高速で自宅LAN丸ごと繋げる「WireGuard」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</description>
@@ -262,27 +276,6 @@
       <description>様子見駆動開発技師フジワラ: MuseのVMって、 Cloudflare Tunnel 使えば無料VPS的な使い方もできそうなんすね… なんかおもしろい使い道ないかなあ</description>
       <pubDate>Sat, 12 Dec 2026 04:32:12 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/newage710309/status/2131608029875331403</guid>
-    </item>
-    <item>
-      <title>色々試して何とか実データを元にできたかな。 ただこれを外でどうやって試すかあまり考えてなかった。 AWS契約しなおすのめんどくさいし、 Cloudflare Tunnel もめんどくさいし… https://t.co/lK4a7dioOe https://t.co/qCd9mk2hxt</title>
-      <link>https://x.com/k_umemoto/status/2131590512067088801</link>
-      <description>ホゲホゲ: 色々試して何とか実データを元にできたかな。 ただこれを外でどうやって試すかあまり考えてなかった。 AWS契約しなおすのめんどくさいし、 Cloudflare Tunnel もめんどくさいし… https://t.co/lK4a7dioOe https://t.co/qCd9mk2hxt</description>
-      <pubDate>Sat, 12 Dec 2026 03:22:35 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/k_umemoto/status/2131590512067088801</guid>
-    </item>
-    <item>
-      <title>GitHub（MIT / npm依存0 / Custom GPTs用のopenapi.yaml同梱）： https://t.co/gPzxDOpSwd 出し元（Gemini / Muse / GPTs / iPhoneショートカット）× 中継（Tailscale / Cloudflare Tunnel ）× 出し先（Claude / Codex / OpenCode）のどの組み合わせでも動きます。Starもらえると励みになります！</title>
-      <link>https://x.com/keiokutani/status/2131353469659574323</link>
-      <description>Kei Okutani: GitHub（MIT / npm依存0 / Custom GPTs用のopenapi.yaml同梱）： https://t.co/gPzxDOpSwd 出し元（Gemini / Muse / GPTs / iPhoneショートカット）× 中継（Tailscale / Cloudflare Tunnel ）× 出し先（Claude / Codex / OpenCode）のどの組み合わせでも動きます。Starもらえると励みになります！</description>
-      <pubDate>Fri, 11 Dec 2026 11:40:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/keiokutani/status/2131353469659574323</guid>
-    </item>
-    <item>
-      <title>GeminiやMuseなどのクラウドAIから自宅Mac miniを動かすとき、「SSH鍵をそのまま渡す」のは怖い＆単純コマンドでAPI代が溶けるので、依存ゼロ・1ファイルのHTTPブリッジを作ってOSS公開しました。 ・SSH鍵不要（Tailscale / Cloudflare Tunnel 越しにHTTP API限定） ・シェル直叩きの0トークン `/exec`</title>
-      <link>https://x.com/keiokutani/status/2131353266848190670</link>
-      <description>Kei Okutani: GeminiやMuseなどのクラウドAIから自宅Mac miniを動かすとき、「SSH鍵をそのまま渡す」のは怖い＆単純コマンドでAPI代が溶けるので、依存ゼロ・1ファイルのHTTPブリッジを作ってOSS公開しました。 ・SSH鍵不要（Tailscale / Cloudflare Tunnel 越しにHTTP API限定） ・シェル直叩きの0トークン `/exec`</description>
-      <pubDate>Fri, 11 Dec 2026 11:39:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/keiokutani/status/2131353266848190670</guid>
     </item>
   </channel>
 </rss>

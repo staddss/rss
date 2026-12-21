@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
-      <title>muse腐らせるのは勿体ないかと思い、 rclone 使ってPC上の開発データのバックアップをR2とmuseのVM上の2種に置くシステム作ってもらった。</title>
-      <link>https://x.com/kushuchi/status/2134881247025594409</link>
-      <description>くしゅち: muse腐らせるのは勿体ないかと思い、 rclone 使ってPC上の開発データのバックアップをR2とmuseのVM上の2種に置くシステム作ってもらった。</description>
-      <pubDate>Mon, 21 Dec 2026 05:18:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kushuchi/status/2134881247025594409</guid>
+      <title>そして、起きたこと自体は rclone のバグではなく仕様であるのをAIが勘違いしたことと、削除対象の一覧を作って確認せずに消しちゃったことらしい。</title>
+      <link>https://x.com/false/status/2135103133328236834</link>
+      <description>false: そして、起きたこと自体は rclone のバグではなく仕様であるのをAIが勘違いしたことと、削除対象の一覧を作って確認せずに消しちゃったことらしい。</description>
+      <pubDate>Mon, 21 Dec 2026 20:00:29 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/false/status/2135103133328236834</guid>
+    </item>
+    <item>
+      <title>reply見ると rclone わかってない人が多すぎる。 確かに、技術者じゃない人がAI使ってたらどんなツールで何をやらせてたかは理解してないことが多いか。</title>
+      <link>https://x.com/false/status/2135099103843635409</link>
+      <description>false: reply見ると rclone わかってない人が多すぎる。 確かに、技術者じゃない人がAI使ってたらどんなツールで何をやらせてたかは理解してないことが多いか。</description>
+      <pubDate>Mon, 21 Dec 2026 19:44:29 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/false/status/2135099103843635409</guid>
+    </item>
+    <item>
+      <title>持て余しているmuseに仕事させようとローカルファイルのバックアップをmuseのVMで取るようにするかと考えたが、museが rclone 使ってGoogledriveとかS3とかでやれと言い出したので終わった。（一応管理用GUIウェブアプリ作ってもらった）</title>
+      <link>https://x.com/kushuchi/status/2134895669882339552</link>
+      <description>くしゅち: 持て余しているmuseに仕事させようとローカルファイルのバックアップをmuseのVMで取るようにするかと考えたが、museが rclone 使ってGoogledriveとかS3とかでやれと言い出したので終わった。（一応管理用GUIウェブアプリ作ってもらった）</description>
+      <pubDate>Mon, 21 Dec 2026 06:16:06 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kushuchi/status/2134895669882339552</guid>
     </item>
     <item>
       <title>rclone ってやつ便利なのねそうなのね</title>
@@ -262,20 +276,6 @@
       <description>ノメル: まあそもそもGoogle driveって速度がめちゃくちゃ遅いんだけど。 rclone で共有トークン使うと当然遅い。</description>
       <pubDate>Mon, 30 Nov 2026 12:00:07 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NolmerPortion/status/2127372096443662556</guid>
-    </item>
-    <item>
-      <title>pCloudは公式アプリが**なのでResticと Rclone から使う（お約束</title>
-      <link>https://x.com/esumii/status/2127216651930403069</link>
-      <description>S (投稿はﾂﾘｰ全体をご確認ください): pCloudは公式アプリが**なのでResticと Rclone から使う（お約束</description>
-      <pubDate>Mon, 30 Nov 2026 01:42:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/esumii/status/2127216651930403069</guid>
-    </item>
-    <item>
-      <title>rclone の crypt で暗号化したファイルは、password / password2 が暗号化時と1つでも違うと復号できない – ラボラジアン https://t.co/ZYHbaoL7Wm</title>
-      <link>https://x.com/laboradian/status/2126319739442270369</link>
-      <description>Takase@laboradian (IT/Linux/Web): rclone の crypt で暗号化したファイルは、password / password2 が暗号化時と1つでも違うと復号できない – ラボラジアン https://t.co/ZYHbaoL7Wm</description>
-      <pubDate>Fri, 27 Nov 2026 14:18:25 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/laboradian/status/2126319739442270369</guid>
     </item>
   </channel>
 </rss>
