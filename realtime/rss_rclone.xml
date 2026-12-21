@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>muse腐らせるのは勿体ないかと思い、 rclone 使ってPC上の開発データのバックアップをR2とmuseのVM上の2種に置くシステム作ってもらった。</title>
+      <link>https://x.com/kushuchi/status/2134881247025594409</link>
+      <description>くしゅち: muse腐らせるのは勿体ないかと思い、 rclone 使ってPC上の開発データのバックアップをR2とmuseのVM上の2種に置くシステム作ってもらった。</description>
+      <pubDate>Mon, 21 Dec 2026 05:18:48 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kushuchi/status/2134881247025594409</guid>
+    </item>
+    <item>
+      <title>rclone ってやつ便利なのねそうなのね</title>
+      <link>https://x.com/takuminmin0718/status/2134673783760003240</link>
+      <description>Takumi Maeda (旧taku minmin): rclone ってやつ便利なのねそうなのね</description>
+      <pubDate>Sun, 20 Dec 2026 15:34:25 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/takuminmin0718/status/2134673783760003240</guid>
+    </item>
+    <item>
       <title>長年のEvernoteやめた後のメモ運用。 課金Geminiから参照しやすいようGoogle Driveにmdファイル置き、MacではGoogle Driveアプリ＋Obsidianで使ってた。 ただLinuxでは自力 rclone ＋Obsidianが使い勝手悪く使わなくなっていた。 少し前に Rclone Bisyncというプラグインを見つけ、これがとても快適だ。</title>
       <link>https://x.com/mckosei/status/2134623851544010884</link>
       <description>MC KOSEI: 長年のEvernoteやめた後のメモ運用。 課金Geminiから参照しやすいようGoogle Driveにmdファイル置き、MacではGoogle Driveアプリ＋Obsidianで使ってた。 ただLinuxでは自力 rclone ＋Obsidianが使い勝手悪く使わなくなっていた。 少し前に Rclone Bisyncというプラグインを見つけ、これがとても快適だ。</description>
@@ -262,20 +276,6 @@
       <description>Takase@laboradian (IT/Linux/Web): rclone の crypt で暗号化したファイルは、password / password2 が暗号化時と1つでも違うと復号できない – ラボラジアン https://t.co/ZYHbaoL7Wm</description>
       <pubDate>Fri, 27 Nov 2026 14:18:25 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/laboradian/status/2126319739442270369</guid>
-    </item>
-    <item>
-      <title>id なしで rclone で引っ付けてる Google Drive のサービス終了しちゃうんだ</title>
-      <link>https://x.com/sui4u5/status/2125970498786033735</link>
-      <description>水すこ⚙️9廻天: id なしで rclone で引っ付けてる Google Drive のサービス終了しちゃうんだ</description>
-      <pubDate>Thu, 26 Nov 2026 15:10:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sui4u5/status/2125970498786033735</guid>
-    </item>
-    <item>
-      <title>Raspberry Piにテープデバイス接続してバックアップする話、結局、iSCSIで他のサーバにテープを直接触らせる方法に落ち着きました。 rclone は一定容量以上になると速度低下が著しく、バックアップ用途では不向きでした。</title>
-      <link>https://x.com/MR_NiNi/status/2125234299830239396</link>
-      <description>MR.NiNi: Raspberry Piにテープデバイス接続してバックアップする話、結局、iSCSIで他のサーバにテープを直接触らせる方法に落ち着きました。 rclone は一定容量以上になると速度低下が著しく、バックアップ用途では不向きでした。</description>
-      <pubDate>Tue, 24 Nov 2026 14:25:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/MR_NiNi/status/2125234299830239396</guid>
     </item>
   </channel>
 </rss>

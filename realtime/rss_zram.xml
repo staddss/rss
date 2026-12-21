@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/moguno/status/2134495184683733428</guid>
     </item>
     <item>
+      <title>zram -toolsをインストールする...</title>
+      <link>https://x.com/datsu00111/status/2134492149714682019</link>
+      <description>datsuryoku: zram -toolsをインストールする...</description>
+      <pubDate>Sun, 20 Dec 2026 03:32:40 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/datsu00111/status/2134492149714682019</guid>
+    </item>
+    <item>
       <title>zram でいいわもう</title>
       <link>https://x.com/oreshinya/status/2134292186716164188</link>
       <description>oreshinya: zram でいいわもう</description>
@@ -269,13 +276,6 @@
       <description>beepcap: おいこらふざけんな、メモリの圧縮技術はLinuxの方が先行だわ。 Linux kernelへの zram 投入が2010年、MacへのCompressed Memory登載が2013年、Windowsへの圧縮ストアが2015年だ。 GIGAZINEが歴史改ざんするな。 https://t.co/ozZDkELycZ</description>
       <pubDate>Sun, 22 Nov 2026 23:49:12 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/beepcap/status/2124651441281499171</guid>
-    </item>
-    <item>
-      <title>メモリが8GBのヘボノートにUbuntu入れて常用しているんだけどふと思い立って zram を入れてみる。RAM DoublerだのDIETだの使っていたのを思い出した・・・いつまで経っても同じことしてるなと・・・ｗ まぁ正直ちょっと使う分には全然入れなくても普通に使えているんだけどね</title>
-      <link>https://x.com/celvarn/status/2124487276357169620</link>
-      <description>せるばそ: メモリが8GBのヘボノートにUbuntu入れて常用しているんだけどふと思い立って zram を入れてみる。RAM DoublerだのDIETだの使っていたのを思い出した・・・いつまで経っても同じことしてるなと・・・ｗ まぁ正直ちょっと使う分には全然入れなくても普通に使えているんだけどね</description>
-      <pubDate>Sun, 22 Nov 2026 12:56:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/celvarn/status/2124487276357169620</guid>
     </item>
   </channel>
 </rss>
