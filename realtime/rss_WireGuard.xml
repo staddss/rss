@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>「 WireGuard 」は、設定する項目が少なく、プログラムも小さいVPNの方式。Linuxの中核部分（カーネル）に入っています。お互いの公開鍵を登録してつなぐ相手を決め、秘密鍵は自分の機械だけで使います。設定ファイルは通常/etc/ wireguard /に置き、wg-quickで接続し、wgで状態を見ます。 #LinuC #Linux https://t.co/so7oGRm24n</title>
+      <link>https://x.com/ikijimacom/status/2134831372242239873</link>
+      <description>Masaya Ashitani: 「 WireGuard 」は、設定する項目が少なく、プログラムも小さいVPNの方式。Linuxの中核部分（カーネル）に入っています。お互いの公開鍵を登録してつなぐ相手を決め、秘密鍵は自分の機械だけで使います。設定ファイルは通常/etc/ wireguard /に置き、wg-quickで接続し、wgで状態を見ます。 #LinuC #Linux https://t.co/so7oGRm24n</description>
+      <pubDate>Mon, 21 Dec 2026 02:00:37 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ikijimacom/status/2134831372242239873</guid>
+    </item>
+    <item>
       <title>@igameta_vr うちは Wireguard だけ開けてWoL用のWebページ建ててる</title>
       <link>https://x.com/Tayutafu_VRC/status/2134654160482320538</link>
       <description>Tayu: @igameta_vr うちは Wireguard だけ開けてWoL用のWebページ建ててる</description>
@@ -269,13 +276,6 @@
       <description>FreeCoder: @vlijiang @Kira199601 用 wireguard 啊</description>
       <pubDate>Mon, 14 Dec 2026 16:53:10 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/freecoder443/status/2132519276909330757</guid>
-    </item>
-    <item>
-      <title>OpenWrt + WireGuard を設定してＶＰＮが構築出来ました、OpenVPN と比べて壓倒的な速さですね・・・ ＰＣ（Windows / Linux）との接続でＧＵＩを使いたくなった次第です</title>
-      <link>https://x.com/asatuki_world/status/2132492817385848914</link>
-      <description>あさつき: OpenWrt + WireGuard を設定してＶＰＮが構築出来ました、OpenVPN と比べて壓倒的な速さですね・・・ ＰＣ（Windows / Linux）との接続でＧＵＩを使いたくなった次第です</description>
-      <pubDate>Mon, 14 Dec 2026 15:08:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/asatuki_world/status/2132492817385848914</guid>
     </item>
   </channel>
 </rss>
