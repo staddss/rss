@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>LinuxMint 27に゙アップグレードして半日。今のところの問題点はログイン時にSynching Trayでエラーが発生するぐらいかな。改めてスタートメニューから Syncthing Trayを起動してあげると普通に起動するんだけれども。</title>
+      <link>https://x.com/_samy_3/status/2135311795783135603</link>
+      <description>さみぃ🌃: LinuxMint 27に゙アップグレードして半日。今のところの問題点はログイン時にSynching Trayでエラーが発生するぐらいかな。改めてスタートメニューから Syncthing Trayを起動してあげると普通に起動するんだけれども。</description>
+      <pubDate>Tue, 22 Dec 2026 09:49:38 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_samy_3/status/2135311795783135603</guid>
+    </item>
+    <item>
+      <title>同期はObsidianのものは使わず Syncthing でスマホと繋いで雑多なことはPCでやりつつ、細かな推敲はスマホで見つつ</title>
+      <link>https://x.com/inosinity_plea/status/2135195964537524508</link>
+      <description>いのしん: 同期はObsidianのものは使わず Syncthing でスマホと繋いで雑多なことはPCでやりつつ、細かな推敲はスマホで見つつ</description>
+      <pubDate>Tue, 22 Dec 2026 02:09:22 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/inosinity_plea/status/2135195964537524508</guid>
+    </item>
+    <item>
       <title>@rin_natume Syncthing とWinのタスクスケジューラーで全デバイスに同期していたりします（GPhotoとかは流石に垢BAN怖いので）</title>
       <link>https://x.com/retrace544/status/2135013045969801549</link>
       <description>Retrace: @rin_natume Syncthing とWinのタスクスケジューラーで全デバイスに同期していたりします（GPhotoとかは流石に垢BAN怖いので）</description>
@@ -262,20 +276,6 @@
       <description>𝓢o𝓲c𝓱i🟨️⏩️⏩️: Syncthing かなりありかも</description>
       <pubDate>Sun, 29 Nov 2026 10:56:13 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/soichi1208tenko/status/2126993630586130934</guid>
-    </item>
-    <item>
-      <title>@_lll_ll_l_ なくなってきましたよね。自分で開発しなくても、AIに聞いて代替品が見つかったり。 最近はDropbox解約して、 syncthing とsolid exploreになりました。タダです。</title>
-      <link>https://x.com/466inae/status/2126871420601061720</link>
-      <description>稲枝シムロ@救急科医@4コマ漫画家: @_lll_ll_l_ なくなってきましたよね。自分で開発しなくても、AIに聞いて代替品が見つかったり。 最近はDropbox解約して、 syncthing とsolid exploreになりました。タダです。</description>
-      <pubDate>Sun, 29 Nov 2026 02:50:36 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/466inae/status/2126871420601061720</guid>
-    </item>
-    <item>
-      <title>Syncthing 使ってみたけど凄いなこれ けっこう色んなことに使えそう</title>
-      <link>https://x.com/manga2mutyuu/status/2126858060752994565</link>
-      <description>えるなんです: Syncthing 使ってみたけど凄いなこれ けっこう色んなことに使えそう</description>
-      <pubDate>Sun, 29 Nov 2026 01:57:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/manga2mutyuu/status/2126858060752994565</guid>
     </item>
   </channel>
 </rss>

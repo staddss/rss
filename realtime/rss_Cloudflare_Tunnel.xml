@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>自宅サーバーのアーキテクチャ図も載せておきます Proxmox 1台に用途ごとのコンテナを分けて載せて、常時稼働はサーバー側、声の生成みたいな重い処理はメインPCのGPUが担当してます 外からは Tailscale / Cloudflare Tunnel 経由のみで、ポート開放はしていません。 どなたかの参考になれば幸いです。 https://t.co/IVff3hWhJm</title>
+      <link>https://x.com/nanoiyasaretai/status/2135420288368275733</link>
+      <description>闇猫/小原涼宣伝部👉👈: 自宅サーバーのアーキテクチャ図も載せておきます Proxmox 1台に用途ごとのコンテナを分けて載せて、常時稼働はサーバー側、声の生成みたいな重い処理はメインPCのGPUが担当してます 外からは Tailscale / Cloudflare Tunnel 経由のみで、ポート開放はしていません。 どなたかの参考になれば幸いです。 https://t.co/IVff3hWhJm</description>
+      <pubDate>Tue, 22 Dec 2026 17:00:45 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nanoiyasaretai/status/2135420288368275733</guid>
+    </item>
+    <item>
       <title>自分だけのAIと喋れるI/F作ろうと思って .@aya_exai さんの『Kote AI』を参考にいろいろ見たら、スクロールする度に技術力にだんだん冷や汗でてきた⋯。もうこわいよう。バックアップは何重にも行います！！Tailscaleなるほど⋯ Cloudflare Tunnel じゃなくてもいいのか、そうか⋯</title>
       <link>https://x.com/ogoshi_/status/2135213926623453668</link>
       <description>おごし: 自分だけのAIと喋れるI/F作ろうと思って .@aya_exai さんの『Kote AI』を参考にいろいろ見たら、スクロールする度に技術力にだんだん冷や汗でてきた⋯。もうこわいよう。バックアップは何重にも行います！！Tailscaleなるほど⋯ Cloudflare Tunnel じゃなくてもいいのか、そうか⋯</description>
@@ -31,6 +38,13 @@
       <description>山田太郎（仮名）: Cloudflare Tunnel 使った自宅サーバーとそれらしいドメインは無駄に所持してるんですけど、ここで公開しちゃうと隠し通してた別垢がバレるんであんま使えないんすよね 淫夢ゲームとか公開したいけどなー俺もなー</description>
       <pubDate>Mon, 21 Dec 2026 14:07:45 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ymdtru_kmi/status/2135014364981957099</guid>
+    </item>
+    <item>
+      <title>アドカレ書きました。（なんとか、間に合った） Cloudflare Tunnel を試してみた https://t.co/xTpaDpakLJ</title>
+      <link>https://x.com/shimabox/status/2135008900089000231</link>
+      <description>しまぶ: アドカレ書きました。（なんとか、間に合った） Cloudflare Tunnel を試してみた https://t.co/xTpaDpakLJ</description>
+      <pubDate>Mon, 21 Dec 2026 13:46:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shimabox/status/2135008900089000231</guid>
     </item>
     <item>
       <title>自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「 Cloudflare Tunnel 」と、高速で自宅LAN丸ごと繋げる「WireGuard」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</title>
@@ -262,20 +276,6 @@
       <description>flug@チーバくんのお腹: 【ゆるぼ】 Muse Secure VMのシェルに、簡単かつ直接アクセスする方法 決まりきったコマンドを叩くだけで毎回チャットを経由するのは無駄なので、直接実行する用途で使おうかなと。 Cloudflare Tunnel 、Accessも考えましたが、運用がちょっと面倒だなと感じてまして…</description>
       <pubDate>Sun, 13 Dec 2026 08:01:31 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/flug1030/status/2132023096748184017</guid>
-    </item>
-    <item>
-      <title>@naru_eoj 私は、公開前にCloudflareのWAFやレート制限、 Cloudflare Tunnel によるサーバーの直接公開回避、Nginxのリクエスト制限あたりをやってますね。 アプリ側でもアカウント単位の投稿・操作制限を設けると、十分だと思ってます。</title>
-      <link>https://x.com/Yu_muimi/status/2132018916465717490</link>
-      <description>Yu-muimi／アプリ開発: @naru_eoj 私は、公開前にCloudflareのWAFやレート制限、 Cloudflare Tunnel によるサーバーの直接公開回避、Nginxのリクエスト制限あたりをやってますね。 アプリ側でもアカウント単位の投稿・操作制限を設けると、十分だと思ってます。</description>
-      <pubDate>Sun, 13 Dec 2026 07:44:55 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Yu_muimi/status/2132018916465717490</guid>
-    </item>
-    <item>
-      <title>そういえば公開されてました 忘れてた... 12日目！ Cloudflare Tunnel とCUPSを使って外から家のプリンターを動かす https://t.co/f9ZNmiyoTU #Qiitaアドカレ #Qiita @hrgohanより</title>
-      <link>https://x.com/hrgohan/status/2131769738657509540</link>
-      <description>お昼ごはん: そういえば公開されてました 忘れてた... 12日目！ Cloudflare Tunnel とCUPSを使って外から家のプリンターを動かす https://t.co/f9ZNmiyoTU #Qiitaアドカレ #Qiita @hrgohanより</description>
-      <pubDate>Sat, 12 Dec 2026 15:14:46 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hrgohan/status/2131769738657509540</guid>
     </item>
   </channel>
 </rss>
