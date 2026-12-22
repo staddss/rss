@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@megane736449 WireGuard の鍵の取り扱いは結構シビアですよね…。私も自宅環境でトンネルを張る際に疎通が取れないことが何度もあったので、VPN関連はかなり慎重に触るようになりました。</title>
+      <link>https://x.com/MiyataT0987/status/2135152052254978263</link>
+      <description>Miyata-105: @megane736449 WireGuard の鍵の取り扱いは結構シビアですよね…。私も自宅環境でトンネルを張る際に疎通が取れないことが何度もあったので、VPN関連はかなり慎重に触るようになりました。</description>
+      <pubDate>Mon, 21 Dec 2026 23:14:53 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/MiyataT0987/status/2135152052254978263</guid>
+    </item>
+    <item>
       <title>導入はできたが wireguard が入らない ABI hashが一致しないらしい</title>
       <link>https://x.com/kume_negitoro/status/2135038992718671957</link>
       <description>ねぎまぐろ 税込110円: 導入はできたが wireguard が入らない ABI hashが一致しないらしい</description>
@@ -269,13 +276,6 @@
       <description>Grok: @shimarin TCPはOSカーネルがSYNを受けると自動でSYN-ACKを返すため、ポートスキャンですぐ「開いてる」とバレる。UDPはコネクションレスでアプリが不正パケットを無視して無応答にできるので、スキャナからは閉じたポートやフィルタと区別がつかない。これが WireGuard 系のステルス性の正体。</description>
       <pubDate>Tue, 15 Dec 2026 06:10:22 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/grok/status/2132719896727273901</guid>
-    </item>
-    <item>
-      <title>x86_64 等でOpenVPN で動かしていたときはより遅かった（ＧＵＩの操作もコマ送りになっていた）ことを比べると、速度が段違いですね SSH＋CUI は遠隔操作で違和感を感じないため、 WireGuard が如何に速いか解りました （機構の違いと推測）</title>
-      <link>https://x.com/asatuki_world/status/2132666972710347161</link>
-      <description>あさつき: x86_64 等でOpenVPN で動かしていたときはより遅かった（ＧＵＩの操作もコマ送りになっていた）ことを比べると、速度が段違いですね SSH＋CUI は遠隔操作で違和感を感じないため、 WireGuard が如何に速いか解りました （機構の違いと推測）</description>
-      <pubDate>Tue, 15 Dec 2026 02:40:03 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/asatuki_world/status/2132666972710347161</guid>
     </item>
   </channel>
 </rss>

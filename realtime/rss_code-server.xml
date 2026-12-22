@@ -88,12 +88,5 @@
       <pubDate>Tue, 24 Nov 2026 05:29:56 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/icoxfog417/status/2125099579163176982</guid>
     </item>
-    <item>
-      <title>NextCloudにCollabora Online Built-in CODE Server (pre v.26.4.303)入れてる人注意っすね！オフィスのやつ richdocumentscode/proxy.phpでアクセスログgrepしてecho${IFS}base64文字列でこの中にコマンド埋め込まれてるかも！ 任意コマンド実行されてバックドア仕込まれる！ https://t.co/xogUh8K9jC</title>
-      <link>https://x.com/mumvall/status/2124321977657905525</link>
-      <description>まむばる@OUJ: NextCloudにCollabora Online Built-in CODE Server (pre v.26.4.303)入れてる人注意っすね！オフィスのやつ richdocumentscode/proxy.phpでアクセスログgrepしてecho${IFS}base64文字列でこの中にコマンド埋め込まれてるかも！ 任意コマンド実行されてバックドア仕込まれる！ https://t.co/xogUh8K9jC</description>
-      <pubDate>Sun, 22 Nov 2026 02:00:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/mumvall/status/2124321977657905525</guid>
-    </item>
   </channel>
 </rss>

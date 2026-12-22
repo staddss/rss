@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>自分だけのAIと喋れるI/F作ろうと思って .@aya_exai さんの『Kote AI』を参考にいろいろ見たら、スクロールする度に技術力にだんだん冷や汗でてきた⋯。もうこわいよう。バックアップは何重にも行います！！Tailscaleなるほど⋯ Cloudflare Tunnel じゃなくてもいいのか、そうか⋯</title>
+      <link>https://x.com/ogoshi_/status/2135213926623453668</link>
+      <description>おごし: 自分だけのAIと喋れるI/F作ろうと思って .@aya_exai さんの『Kote AI』を参考にいろいろ見たら、スクロールする度に技術力にだんだん冷や汗でてきた⋯。もうこわいよう。バックアップは何重にも行います！！Tailscaleなるほど⋯ Cloudflare Tunnel じゃなくてもいいのか、そうか⋯</description>
+      <pubDate>Tue, 22 Dec 2026 03:20:45 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ogoshi_/status/2135213926623453668</guid>
+    </item>
+    <item>
+      <title>Cloudflare Tunnel を使えば、サーバーに固定のグローバルIPアドレスがなくても、設定したURLからアクセスできるのね。これは便利だな。</title>
+      <link>https://x.com/HiranoYuki922/status/2135165681838829588</link>
+      <description>平野勇樹 | ラナナ代表: Cloudflare Tunnel を使えば、サーバーに固定のグローバルIPアドレスがなくても、設定したURLからアクセスできるのね。これは便利だな。</description>
+      <pubDate>Tue, 22 Dec 2026 00:09:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/HiranoYuki922/status/2135165681838829588</guid>
+    </item>
+    <item>
       <title>暗号化はもう量子対策済み。次は「相手の本人確認」。 Cloudflare Tunnel （サーバーを直接さらさず公開する仕組み）に、量子でも破りにくい証明書で接続先を確かめる機能がベータ登場。cloudflared 2026.12.2以降、--pqで有効に。 #Cloudflare https://t.co/2sryMZGGnN https://t.co/cVEkMsHjoB</title>
       <link>https://x.com/kumo3_lab/status/2135050072803176902</link>
       <description>KUMO3｜Cloudflareを極めたい: 暗号化はもう量子対策済み。次は「相手の本人確認」。 Cloudflare Tunnel （サーバーを直接さらさず公開する仕組み）に、量子でも破りにくい証明書で接続先を確かめる機能がベータ登場。cloudflared 2026.12.2以降、--pqで有効に。 #Cloudflare https://t.co/2sryMZGGnN https://t.co/cVEkMsHjoB</description>
@@ -262,20 +276,6 @@
       <description>お昼ごはん: そういえば公開されてました 忘れてた... 12日目！ Cloudflare Tunnel とCUPSを使って外から家のプリンターを動かす https://t.co/f9ZNmiyoTU #Qiitaアドカレ #Qiita @hrgohanより</description>
       <pubDate>Sat, 12 Dec 2026 15:14:46 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/hrgohan/status/2131769738657509540</guid>
-    </item>
-    <item>
-      <title>@Sin0707Sin こんばんは。Muse自身にも送ってもらって、その後アプリのフォームからも行いましたが、特になにも帰ってきてないですね・・・ 仕方ないので別の用事で取ったドメインで Cloudflare Tunnel 使ってSSH接続してもらってます。</title>
-      <link>https://x.com/rinsan11201/status/2131711856909901938</link>
-      <description>りん（rinsan1120）@VRC: @Sin0707Sin こんばんは。Muse自身にも送ってもらって、その後アプリのフォームからも行いましたが、特になにも帰ってきてないですね・・・ 仕方ないので別の用事で取ったドメインで Cloudflare Tunnel 使ってSSH接続してもらってます。</description>
-      <pubDate>Sat, 12 Dec 2026 11:24:46 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rinsan11201/status/2131711856909901938</guid>
-    </item>
-    <item>
-      <title>MuseのVMって、 Cloudflare Tunnel 使えば無料VPS的な使い方もできそうなんすね… なんかおもしろい使い道ないかなあ</title>
-      <link>https://x.com/newage710309/status/2131608029875331403</link>
-      <description>様子見駆動開発技師フジワラ: MuseのVMって、 Cloudflare Tunnel 使えば無料VPS的な使い方もできそうなんすね… なんかおもしろい使い道ないかなあ</description>
-      <pubDate>Sat, 12 Dec 2026 04:32:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/newage710309/status/2131608029875331403</guid>
     </item>
   </channel>
 </rss>

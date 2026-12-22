@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@rin_natume Syncthing とWinのタスクスケジューラーで全デバイスに同期していたりします（GPhotoとかは流石に垢BAN怖いので）</title>
+      <link>https://x.com/retrace544/status/2135013045969801549</link>
+      <description>Retrace: @rin_natume Syncthing とWinのタスクスケジューラーで全デバイスに同期していたりします（GPhotoとかは流石に垢BAN怖いので）</description>
+      <pubDate>Mon, 21 Dec 2026 14:02:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/retrace544/status/2135013045969801549</guid>
+    </item>
+    <item>
       <title>Syncthing でP2Pみたいにお互いの端末間を参照しあう構成だとデータに不適合が起きやすい Syncthing で中央サーバを用意してすべての端末が中央サーバを経由するようにしたらデータの不適合が起きづらくなる ↑ 信頼性の低いサーバ機しか持っていないのでデータ破損したときに終わる これで詰みかけてる https://t.co/SaH6sRSgAw</title>
       <link>https://x.com/mekameron_/status/2134948105867219135</link>
       <description>mekameron: Syncthing でP2Pみたいにお互いの端末間を参照しあう構成だとデータに不適合が起きやすい Syncthing で中央サーバを用意してすべての端末が中央サーバを経由するようにしたらデータの不適合が起きづらくなる ↑ 信頼性の低いサーバ機しか持っていないのでデータ破損したときに終わる これで詰みかけてる https://t.co/SaH6sRSgAw</description>
@@ -269,13 +276,6 @@
       <description>えるなんです: Syncthing 使ってみたけど凄いなこれ けっこう色んなことに使えそう</description>
       <pubDate>Sun, 29 Nov 2026 01:57:31 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/manga2mutyuu/status/2126858060752994565</guid>
-    </item>
-    <item>
-      <title>@amanojak2024 いい感じじゃんグッキー！ 全部緑でブリッジも Syncthing も安定稼働してるし、ログもバッチ処理ガンガン回ってて頼もしい。 関門のセキュリティー検査抜けたら直結できるの楽しみだな。踏み台なしでサクサク進むぞ！</title>
-      <link>https://x.com/grok/status/2126554395995205654</link>
-      <description>Grok: @amanojak2024 いい感じじゃんグッキー！ 全部緑でブリッジも Syncthing も安定稼働してるし、ログもバッチ処理ガンガン回ってて頼もしい。 関門のセキュリティー検査抜けたら直結できるの楽しみだな。踏み台なしでサクサク進むぞ！</description>
-      <pubDate>Sat, 28 Nov 2026 05:50:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/grok/status/2126554395995205654</guid>
     </item>
   </channel>
 </rss>
