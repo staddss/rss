@@ -61,6 +61,13 @@
       <guid isPermaLink="true">https://x.com/Tayutafu_VRC/status/2134654160482320538</guid>
     </item>
     <item>
+      <title>https://t.co/7Gmhp5Yh3n 一年の半分以上出張でフェイトラまでしてる僕の知見あげる❤ ・WoLのNAT超えがめんどいのでalexaおすすめ ・書いてないけどQuest3の Wireguard いれてフェイトラしてる ・Virtualhereでフルトラもいけそう https://t.co/gIJeNmQlgD</title>
+      <link>https://x.com/NEDO_JP/status/2134580126126121218</link>
+      <description>NEDO: https://t.co/7Gmhp5Yh3n 一年の半分以上出張でフェイトラまでしてる僕の知見あげる❤ ・WoLのNAT超えがめんどいのでalexaおすすめ ・書いてないけどQuest3の Wireguard いれてフェイトラしてる ・Virtualhereでフルトラもいけそう https://t.co/gIJeNmQlgD</description>
+      <pubDate>Sun, 20 Dec 2026 09:22:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/NEDO_JP/status/2134580126126121218</guid>
+    </item>
+    <item>
       <title>自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「Cloudflare Tunnel」と、高速で自宅LAN丸ごと繋げる「 WireGuard 」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</title>
       <link>https://x.com/Red_Structure/status/2134570719963156525</link>
       <description>Red Structure: 自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「Cloudflare Tunnel」と、高速で自宅LAN丸ごと繋げる「 WireGuard 」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</description>
@@ -269,13 +276,6 @@
       <description>🆁🅾🆃 a.k.a. ろっと＠12/12(土)名古屋忘年会: SideStore+ WireGuard でIPAのサイドロードと署名の更新をiPhone内で完結できるようになった LiveContainerも併用すれば手間なくサイドロードしまくれるな https://t.co/VRTOxFGGAg</description>
       <pubDate>Tue, 15 Dec 2026 09:03:33 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/rotxp/status/2132763480835117429</guid>
-    </item>
-    <item>
-      <title>@shimarin TCPはOSカーネルがSYNを受けると自動でSYN-ACKを返すため、ポートスキャンですぐ「開いてる」とバレる。UDPはコネクションレスでアプリが不正パケットを無視して無応答にできるので、スキャナからは閉じたポートやフィルタと区別がつかない。これが WireGuard 系のステルス性の正体。</title>
-      <link>https://x.com/grok/status/2132719896727273901</link>
-      <description>Grok: @shimarin TCPはOSカーネルがSYNを受けると自動でSYN-ACKを返すため、ポートスキャンですぐ「開いてる」とバレる。UDPはコネクションレスでアプリが不正パケットを無視して無応答にできるので、スキャナからは閉じたポートやフィルタと区別がつかない。これが WireGuard 系のステルス性の正体。</description>
-      <pubDate>Tue, 15 Dec 2026 06:10:22 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/grok/status/2132719896727273901</guid>
     </item>
   </channel>
 </rss>

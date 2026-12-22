@@ -173,13 +173,6 @@
       <guid isPermaLink="true">https://x.com/kokushing/status/2131205783824265357</guid>
     </item>
     <item>
-      <title>HDDに保存してるデータを rclone で暗号化してクラウドストレージにアップロードすればまず誤BANされることないんじゃないのか</title>
-      <link>https://x.com/r60369820/status/2130489901787627657</link>
-      <description>おじさん: HDDに保存してるデータを rclone で暗号化してクラウドストレージにアップロードすればまず誤BANされることないんじゃないのか</description>
-      <pubDate>Wed, 09 Dec 2026 02:29:09 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/r60369820/status/2130489901787627657</guid>
-    </item>
-    <item>
       <title>MuseのVMに入れて、便利になったもの Rclone これ入れると、GoogleDrive内の移動や削除で認証カードが出なくなる Rclone 入れてGoogle Driveとリモート接続して これからはコネクター使わずに Rclone で操作して といえばやってくれる 招待コード貼っときます コード: 69YD0A</title>
       <link>https://x.com/seitwo/status/2130232323400679823</link>
       <description>sei2: MuseのVMに入れて、便利になったもの Rclone これ入れると、GoogleDrive内の移動や削除で認証カードが出なくなる Rclone 入れてGoogle Driveとリモート接続して これからはコネクター使わずに Rclone で操作して といえばやってくれる 招待コード貼っときます コード: 69YD0A</description>
@@ -276,6 +269,13 @@
       <description>ノメル: まあそもそもGoogle driveって速度がめちゃくちゃ遅いんだけど。 rclone で共有トークン使うと当然遅い。</description>
       <pubDate>Mon, 30 Nov 2026 12:00:07 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NolmerPortion/status/2127372096443662556</guid>
+    </item>
+    <item>
+      <title>pCloudは公式アプリが**なのでResticと Rclone から使う（お約束</title>
+      <link>https://x.com/esumii/status/2127216651930403069</link>
+      <description>S (投稿はﾂﾘｰ全体をご確認ください): pCloudは公式アプリが**なのでResticと Rclone から使う（お約束</description>
+      <pubDate>Mon, 30 Nov 2026 01:42:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/esumii/status/2127216651930403069</guid>
     </item>
   </channel>
 </rss>
