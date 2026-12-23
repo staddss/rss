@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>株式会社カオナビ Advent Calendar 2026 シリーズ1: 21日目！ ✏️「 Cloudflare Tunnel を試してみた」 by. shimabox 是非ご覧ください！ https://t.co/9estrIyVhn</title>
+      <link>https://x.com/kaonavi_devs/status/2135567373210120360</link>
+      <description>カオナビ技術広報: 株式会社カオナビ Advent Calendar 2026 シリーズ1: 21日目！ ✏️「 Cloudflare Tunnel を試してみた」 by. shimabox 是非ご覧ください！ https://t.co/9estrIyVhn</description>
+      <pubDate>Wed, 23 Dec 2026 02:45:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kaonavi_devs/status/2135567373210120360</guid>
+    </item>
+    <item>
       <title>自宅サーバーのアーキテクチャ図も載せておきます Proxmox 1台に用途ごとのコンテナを分けて載せて、常時稼働はサーバー側、声の生成みたいな重い処理はメインPCのGPUが担当してます 外からは Tailscale / Cloudflare Tunnel 経由のみで、ポート開放はしていません。 どなたかの参考になれば幸いです。 https://t.co/IVff3hWhJm</title>
       <link>https://x.com/nanoiyasaretai/status/2135420288368275733</link>
       <description>闇猫/小原涼宣伝部👉👈: 自宅サーバーのアーキテクチャ図も載せておきます Proxmox 1台に用途ごとのコンテナを分けて載せて、常時稼働はサーバー側、声の生成みたいな重い処理はメインPCのGPUが担当してます 外からは Tailscale / Cloudflare Tunnel 経由のみで、ポート開放はしていません。 どなたかの参考になれば幸いです。 https://t.co/IVff3hWhJm</description>
       <pubDate>Tue, 22 Dec 2026 17:00:45 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/nanoiyasaretai/status/2135420288368275733</guid>
+    </item>
+    <item>
+      <title>tailscale じゃなくて cloudflare tunnel を使うようになって早２年</title>
+      <link>https://x.com/XiroGA3/status/2135334134377746730</link>
+      <description>しろがみちゃんーむやみに金を使わない: tailscale じゃなくて cloudflare tunnel を使うようになって早２年</description>
+      <pubDate>Tue, 22 Dec 2026 11:18:24 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/XiroGA3/status/2135334134377746730</guid>
     </item>
     <item>
       <title>自分だけのAIと喋れるI/F作ろうと思って .@aya_exai さんの『Kote AI』を参考にいろいろ見たら、スクロールする度に技術力にだんだん冷や汗でてきた⋯。もうこわいよう。バックアップは何重にも行います！！Tailscaleなるほど⋯ Cloudflare Tunnel じゃなくてもいいのか、そうか⋯</title>
@@ -262,20 +276,6 @@
       <description>夏侑: cloudflare tunnel とaccessでWANにexposeせずに任意のサービスを認可付きで公開できて神</description>
       <pubDate>Sun, 13 Dec 2026 14:33:36 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Nayufs/status/2132121765984002399</guid>
-    </item>
-    <item>
-      <title>わかる。一番鬼門なのが、IAM の設定で誤訳してるのを想像して設定する必要あるのがきつい。あと、 Cloudflare Tunnel で設定項目が別の箇所開いても前に操作したやつが残っていて、設定ミスをするのがきつい。 https://t.co/1Njq6oAbZI</title>
-      <link>https://x.com/SeahalJa/status/2132118840964477265</link>
-      <description>SEAHAL(Ja): わかる。一番鬼門なのが、IAM の設定で誤訳してるのを想像して設定する必要あるのがきつい。あと、 Cloudflare Tunnel で設定項目が別の箇所開いても前に操作したやつが残っていて、設定ミスをするのがきつい。 https://t.co/1Njq6oAbZI</description>
-      <pubDate>Sun, 13 Dec 2026 14:21:59 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/SeahalJa/status/2132118840964477265</guid>
-    </item>
-    <item>
-      <title>【ゆるぼ】 Muse Secure VMのシェルに、簡単かつ直接アクセスする方法 決まりきったコマンドを叩くだけで毎回チャットを経由するのは無駄なので、直接実行する用途で使おうかなと。 Cloudflare Tunnel 、Accessも考えましたが、運用がちょっと面倒だなと感じてまして…</title>
-      <link>https://x.com/flug1030/status/2132023096748184017</link>
-      <description>flug@チーバくんのお腹: 【ゆるぼ】 Muse Secure VMのシェルに、簡単かつ直接アクセスする方法 決まりきったコマンドを叩くだけで毎回チャットを経由するのは無駄なので、直接実行する用途で使おうかなと。 Cloudflare Tunnel 、Accessも考えましたが、運用がちょっと面倒だなと感じてまして…</description>
-      <pubDate>Sun, 13 Dec 2026 08:01:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/flug1030/status/2132023096748184017</guid>
     </item>
   </channel>
 </rss>

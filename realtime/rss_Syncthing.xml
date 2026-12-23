@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>まずはよしっと syncthing コンテナセルフホストできたので設定はいつかやる https://t.co/sB2riEYY2t</title>
+      <link>https://x.com/mekameron_/status/2135488659583635624</link>
+      <description>mekameron: まずはよしっと syncthing コンテナセルフホストできたので設定はいつかやる https://t.co/sB2riEYY2t</description>
+      <pubDate>Tue, 22 Dec 2026 21:32:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mekameron_/status/2135488659583635624</guid>
+    </item>
+    <item>
+      <title>あとAndroidにして快適になったシリーズだとObsidian連携かな。Android は Syncthing のラッパーアプリがあるのでかなり同期まわりが安定している。 https://t.co/Z6R9mmIrYC</title>
+      <link>https://x.com/shotovim/status/2135344619944825115</link>
+      <description>松濤Vimmer: あとAndroidにして快適になったシリーズだとObsidian連携かな。Android は Syncthing のラッパーアプリがあるのでかなり同期まわりが安定している。 https://t.co/Z6R9mmIrYC</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shotovim/status/2135344619944825115</guid>
+    </item>
+    <item>
       <title>LinuxMint 27に゙アップグレードして半日。今のところの問題点はログイン時にSynching Trayでエラーが発生するぐらいかな。改めてスタートメニューから Syncthing Trayを起動してあげると普通に起動するんだけれども。</title>
       <link>https://x.com/_samy_3/status/2135311795783135603</link>
       <description>さみぃ🌃: LinuxMint 27に゙アップグレードして半日。今のところの問題点はログイン時にSynching Trayでエラーが発生するぐらいかな。改めてスタートメニューから Syncthing Trayを起動してあげると普通に起動するんだけれども。</description>
@@ -262,20 +276,6 @@
       <description>嶋田大貴: うちのルーターは悪用リストに載ってるIPアドレスとの通信を検出したら即アラート発報するようになってるんだけど、こないだ Syncthing を設定していたら鳴ったんですよね。どうもTorの出口アドレスが悪用リストに載っててそれが引っ掛かったみたい。P2P系はどうしてもそういうのが混ざるよねえ。</description>
       <pubDate>Mon, 30 Nov 2026 01:25:48 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/shimarin/status/2127212467742990386</guid>
-    </item>
-    <item>
-      <title>Syncthing は、いいぞ</title>
-      <link>https://x.com/lunaticlives/status/2127052047182860714</link>
-      <description>雷之電.jl@古明地ゲー体験版出ました: Syncthing は、いいぞ</description>
-      <pubDate>Sun, 29 Nov 2026 14:48:21 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/lunaticlives/status/2127052047182860714</guid>
-    </item>
-    <item>
-      <title>Syncthing かなりありかも</title>
-      <link>https://x.com/soichi1208tenko/status/2126993630586130934</link>
-      <description>𝓢o𝓲c𝓱i🟨️⏩️⏩️: Syncthing かなりありかも</description>
-      <pubDate>Sun, 29 Nov 2026 10:56:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/soichi1208tenko/status/2126993630586130934</guid>
     </item>
   </channel>
 </rss>
