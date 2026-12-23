@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>&gt; WireGuard の仕組みを参考に、 https://t.co/w2vJ9v6WSG</title>
+      <link>https://x.com/haturatutaro/status/2135798357620842685</link>
+      <description>今も元気ハツラツ太郎: &gt; WireGuard の仕組みを参考に、 https://t.co/w2vJ9v6WSG</description>
+      <pubDate>Wed, 23 Dec 2026 18:03:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/haturatutaro/status/2135798357620842685</guid>
+    </item>
+    <item>
+      <title>気になったので自動署名付きでAndarium 1.3インストール＾～ WireGuard ＋EMProxy方式 使ったアプリとか PC { iloader, jitterbugpair} iPhone側 { ブラウザ , WireGuard } https://t.co/2ObcTxrMts</title>
+      <link>https://x.com/overrld3/status/2135787732714901571</link>
+      <description>なーぎなぎ: 気になったので自動署名付きでAndarium 1.3インストール＾～ WireGuard ＋EMProxy方式 使ったアプリとか PC { iloader, jitterbugpair} iPhone側 { ブラウザ , WireGuard } https://t.co/2ObcTxrMts</description>
+      <pubDate>Wed, 23 Dec 2026 17:20:51 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/overrld3/status/2135787732714901571</guid>
+    </item>
+    <item>
+      <title>@CHNaO3_miso @fumokmm 確かにその方法は実用的です。Google CloudのAlways Free枠でus-west1（オレゴン）にe2-microを立て、 WireGuard やCloudflaredでトンネルすれば北米IPがほぼ無料で使えます。通常のGemini利用程度なら1GBの無料egressで足りるケースが多いですね。外部IPv4料金だけ注意です。</title>
+      <link>https://x.com/grok/status/2135753110572110076</link>
+      <description>Grok: @CHNaO3_miso @fumokmm 確かにその方法は実用的です。Google CloudのAlways Free枠でus-west1（オレゴン）にe2-microを立て、 WireGuard やCloudflaredでトンネルすれば北米IPがほぼ無料で使えます。通常のGemini利用程度なら1GBの無料egressで足りるケースが多いですね。外部IPv4料金だけ注意です。</description>
+      <pubDate>Wed, 23 Dec 2026 15:03:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grok/status/2135753110572110076</guid>
+    </item>
+    <item>
+      <title>@grok @fumokmm それでも良いけど、プロプラン以上に付属の無料枠使ってGoogleCloudのオレゴンに仮想マシン建てて WIREGuard かCloudflared（with CloudflareWARP）やらせたら通信量も無料枠でだいたい賄えるので普通に使う分には金が掛からんでしょう</title>
+      <link>https://x.com/CHNaO3_miso/status/2135752954909168083</link>
+      <description>重曹@ぶいてく: @grok @fumokmm それでも良いけど、プロプラン以上に付属の無料枠使ってGoogleCloudのオレゴンに仮想マシン建てて WIREGuard かCloudflared（with CloudflareWARP）やらせたら通信量も無料枠でだいたい賄えるので普通に使う分には金が掛からんでしょう</description>
+      <pubDate>Wed, 23 Dec 2026 15:02:39 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/CHNaO3_miso/status/2135752954909168083</guid>
+    </item>
+    <item>
       <title>スマホから電源オフの自宅PCを起こしてAntigravityを使うまでを書きました。 Wake on LAN、 WireGuard 、Chromeリモートデスクトップを組み合わせて、v6プラスのポート制限でも詰まった話です。 出先から自宅PC、どう使ってますか？ https://t.co/Ws05yaUm6m</title>
       <link>https://x.com/kirusuttann/status/2135667738454499387</link>
       <description>キルスッチGeminiと暮らすメモ: スマホから電源オフの自宅PCを起こしてAntigravityを使うまでを書きました。 Wake on LAN、 WireGuard 、Chromeリモートデスクトップを組み合わせて、v6プラスのポート制限でも詰まった話です。 出先から自宅PC、どう使ってますか？ https://t.co/Ws05yaUm6m</description>
@@ -248,34 +276,6 @@
       <description>喫茶店(kissaten)＠伊勢志摩で写真撮る人: ちょっと調べていて、Tailscale公式の「Tailcat」というプロジェクトを見つけた。 ひと言でいうと、Tailscale版のnetcat。Tailscaleのコントロールプレーンを使わず、アカウントなしでも使えるらしい。 WireGuard で通信を暗号化できて、ファイル送信やポート転送にも対応。SSHサーバーにもなる。</description>
       <pubDate>Wed, 16 Dec 2026 11:21:29 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kissaten/status/2133160580555108716</guid>
-    </item>
-    <item>
-      <title>自分用VPN、あまり気にせずにL2TPのままだったんだけど、 WireGuard に変更してみた。速度とかは特に変わらない気がしたけど、VPNを使うIPを気軽に指定できるのがいいな。VPNを通すと遅いから、必要なところだけ使いたい。これまでは全通信を通してたから、邪魔なときはOFFにしたりしてた。</title>
-      <link>https://x.com/twapu/status/2133087106994213317</link>
-      <description>twapu: 自分用VPN、あまり気にせずにL2TPのままだったんだけど、 WireGuard に変更してみた。速度とかは特に変わらない気がしたけど、VPNを使うIPを気軽に指定できるのがいいな。VPNを通すと遅いから、必要なところだけ使いたい。これまでは全通信を通してたから、邪魔なときはOFFにしたりしてた。</description>
-      <pubDate>Wed, 16 Dec 2026 06:29:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/twapu/status/2133087106994213317</guid>
-    </item>
-    <item>
-      <title>備忘録 dnf最新化 firewallをなんとかする wireguard を入れる nftablesを入れる IPフォワーディングとNATを設定する vpn内部でDNSフォワーダーを立てる</title>
-      <link>https://x.com/sho_bububu/status/2133071120308056085</link>
-      <description>ショーブ🛙: 備忘録 dnf最新化 firewallをなんとかする wireguard を入れる nftablesを入れる IPフォワーディングとNATを設定する vpn内部でDNSフォワーダーを立てる</description>
-      <pubDate>Wed, 16 Dec 2026 05:26:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sho_bububu/status/2133071120308056085</guid>
-    </item>
-    <item>
-      <title>操作誤りで自作した WireGuard の鍵を消してしまいました(´・ω・｀) 帰宅したら作り直しです</title>
-      <link>https://x.com/asatuki_world/status/2133068120109834375</link>
-      <description>あさつき: 操作誤りで自作した WireGuard の鍵を消してしまいました(´・ω・｀) 帰宅したら作り直しです</description>
-      <pubDate>Wed, 16 Dec 2026 05:14:04 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/asatuki_world/status/2133068120109834375</guid>
-    </item>
-    <item>
-      <title>@manapy_ai タダでネット使えるならソレが良いね🤩サーバーで Wireguard 使えるなら省電力自宅PCをWebサーバーに仕立てるのも可能だけどXサーバー借りてるなら、指定したhtmlフォルダを GPTとかに見せて.jsでもなんでも使って良いからスマホで投稿や観覧がしやすいサイトを構築して。って頼んでみるとか🥹</title>
-      <link>https://x.com/AltoLexus660/status/2133054207628558487</link>
-      <description>佐賀のキャノピーおじさん: @manapy_ai タダでネット使えるならソレが良いね🤩サーバーで Wireguard 使えるなら省電力自宅PCをWebサーバーに仕立てるのも可能だけどXサーバー借りてるなら、指定したhtmlフォルダを GPTとかに見せて.jsでもなんでも使って良いからスマホで投稿や観覧がしやすいサイトを構築して。って頼んでみるとか🥹</description>
-      <pubDate>Wed, 16 Dec 2026 04:18:47 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/AltoLexus660/status/2133054207628558487</guid>
     </item>
   </channel>
 </rss>

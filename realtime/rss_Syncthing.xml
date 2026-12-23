@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>「子どもの写真は老後の宝物」を実践するため、容量を気にせず残せる環境を作りました。 中古Pixel× Syncthing -ForkでGoogleフォト無制限バックアップを自動化。 アンケート実績やAmazon Photos併用術もnoteにまとめました。 https://t.co/rTEtHpVijg</title>
+      <link>https://x.com/sunabax/status/2135528526078189946</link>
+      <description>すなば📦お得・セール情報: 「子どもの写真は老後の宝物」を実践するため、容量を気にせず残せる環境を作りました。 中古Pixel× Syncthing -ForkでGoogleフォト無制限バックアップを自動化。 アンケート実績やAmazon Photos併用術もnoteにまとめました。 https://t.co/rTEtHpVijg</description>
+      <pubDate>Wed, 23 Dec 2026 00:10:51 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sunabax/status/2135528526078189946</guid>
+    </item>
+    <item>
       <title>まずはよしっと syncthing コンテナセルフホストできたので設定はいつかやる https://t.co/sB2riEYY2t</title>
       <link>https://x.com/mekameron_/status/2135488659583635624</link>
       <description>mekameron: まずはよしっと syncthing コンテナセルフホストできたので設定はいつかやる https://t.co/sB2riEYY2t</description>
@@ -269,13 +276,6 @@
       <description>Carry Adder: WAN介して1対1でデータ送るときに、なぜかなんちゃら便みたいな外部の企業傘下のデータホスティングサービスに預けて、向こうがDLするということしてるなら普通にTailscaleでトンネリングして Syncthing 使えって話だよな 弊大情報学部はメールだチャットサービスで添付送信だとかグロすぎることしてた</description>
       <pubDate>Mon, 30 Nov 2026 05:52:18 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/CarryAdder/status/2127279532298400139</guid>
-    </item>
-    <item>
-      <title>うちのルーターは悪用リストに載ってるIPアドレスとの通信を検出したら即アラート発報するようになってるんだけど、こないだ Syncthing を設定していたら鳴ったんですよね。どうもTorの出口アドレスが悪用リストに載っててそれが引っ掛かったみたい。P2P系はどうしてもそういうのが混ざるよねえ。</title>
-      <link>https://x.com/shimarin/status/2127212467742990386</link>
-      <description>嶋田大貴: うちのルーターは悪用リストに載ってるIPアドレスとの通信を検出したら即アラート発報するようになってるんだけど、こないだ Syncthing を設定していたら鳴ったんですよね。どうもTorの出口アドレスが悪用リストに載っててそれが引っ掛かったみたい。P2P系はどうしてもそういうのが混ざるよねえ。</description>
-      <pubDate>Mon, 30 Nov 2026 01:25:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shimarin/status/2127212467742990386</guid>
     </item>
   </channel>
 </rss>
