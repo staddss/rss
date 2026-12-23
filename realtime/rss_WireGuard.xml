@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>スマホから電源オフの自宅PCを起こしてAntigravityを使うまでを書きました。 Wake on LAN、 WireGuard 、Chromeリモートデスクトップを組み合わせて、v6プラスのポート制限でも詰まった話です。 出先から自宅PC、どう使ってますか？ https://t.co/Ws05yaUm6m</title>
+      <link>https://x.com/kirusuttann/status/2135667738454499387</link>
+      <description>キルスッチGeminiと暮らすメモ: スマホから電源オフの自宅PCを起こしてAntigravityを使うまでを書きました。 Wake on LAN、 WireGuard 、Chromeリモートデスクトップを組み合わせて、v6プラスのポート制限でも詰まった話です。 出先から自宅PC、どう使ってますか？ https://t.co/Ws05yaUm6m</description>
+      <pubDate>Wed, 23 Dec 2026 09:24:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kirusuttann/status/2135667738454499387</guid>
+    </item>
+    <item>
+      <title>いい加減 wireGuard に引っ越しした</title>
+      <link>https://x.com/seki0913/status/2135663224414769273</link>
+      <description>せっきー！: いい加減 wireGuard に引っ越しした</description>
+      <pubDate>Wed, 23 Dec 2026 09:06:06 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/seki0913/status/2135663224414769273</guid>
+    </item>
+    <item>
       <title>ChromeOSのベータチャンネルにM160が降ってきた。 Chromeのメニュー刷新、検索窓と項目追加。下の方どれが何か分からん。 デフォルト検索エンジンの選択肢が爆増した。 タブ右クリックにタブにフォーカスが追加。 croshから wireguard コマンドが消えたけど画面側で設定できるからお役御免なだけかな。 https://t.co/3Zwy5YiyTU</title>
       <link>https://x.com/staddss/status/2135321792059453872</link>
       <description>ハタナカ: ChromeOSのベータチャンネルにM160が降ってきた。 Chromeのメニュー刷新、検索窓と項目追加。下の方どれが何か分からん。 デフォルト検索エンジンの選択肢が爆増した。 タブ右クリックにタブにフォーカスが追加。 croshから wireguard コマンドが消えたけど画面側で設定できるからお役御免なだけかな。 https://t.co/3Zwy5YiyTU</description>
@@ -262,20 +276,6 @@
       <description>佐賀のキャノピーおじさん: @manapy_ai タダでネット使えるならソレが良いね🤩サーバーで Wireguard 使えるなら省電力自宅PCをWebサーバーに仕立てるのも可能だけどXサーバー借りてるなら、指定したhtmlフォルダを GPTとかに見せて.jsでもなんでも使って良いからスマホで投稿や観覧がしやすいサイトを構築して。って頼んでみるとか🥹</description>
       <pubDate>Wed, 16 Dec 2026 04:18:47 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/AltoLexus660/status/2133054207628558487</guid>
-    </item>
-    <item>
-      <title>何気にtailscale一個で提供されてる機能が多いからやと思うけど それか機能バラして考えてまずコアな wireguard によるP2P通信だけ実現するとかかな〜</title>
-      <link>https://x.com/grdevtom2gramp1/status/2133018015616901138</link>
-      <description>tommy: 何気にtailscale一個で提供されてる機能が多いからやと思うけど それか機能バラして考えてまずコアな wireguard によるP2P通信だけ実現するとかかな〜</description>
-      <pubDate>Wed, 16 Dec 2026 01:54:59 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/grdevtom2gramp1/status/2133018015616901138</guid>
-    </item>
-    <item>
-      <title>tailscaleはすごい楽だが… wireguard で構築を続けるか悩む</title>
-      <link>https://x.com/m5z_misosoup/status/2132840626127528278</link>
-      <description>みそしる @雑多ゲーム垢: tailscaleはすごい楽だが… wireguard で構築を続けるか悩む</description>
-      <pubDate>Tue, 15 Dec 2026 14:10:06 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/m5z_misosoup/status/2132840626127528278</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22code-server%22</link>
     <description>Latest search results for '"code-server"' on Yahoo! Realtime Search</description>
     <item>
+      <title>ブラウザで開けるコードエディタの code - server をラズパイで動かすと、別の端末のブラウザから、ラズパイ上のファイルを編集できます。手元のPCを替えても、同じ開発環境に戻れる使い方です。 公式の配布はamd64とarm64向けなので、64bit版のRaspberry Pi https://t.co/xoBObSWuRS</title>
+      <link>https://x.com/murasametech/status/2135223843560284528</link>
+      <description>むらさん(Murasan): ブラウザで開けるコードエディタの code - server をラズパイで動かすと、別の端末のブラウザから、ラズパイ上のファイルを編集できます。手元のPCを替えても、同じ開発環境に戻れる使い方です。 公式の配布はamd64とarm64向けなので、64bit版のRaspberry Pi https://t.co/xoBObSWuRS</description>
+      <pubDate>Tue, 22 Dec 2026 04:00:09 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/murasametech/status/2135223843560284528</guid>
+    </item>
+    <item>
       <title>次の実験 どこでもソース管理のAndroid版も実は用意してて、hako@linux のUbuntu土台の上でnodeとgoを動かして code - server とforgejoを動かしてたんだけど、なんと、BIONICで全部済みそうです。 敬愛する、秀丸エディターの作者様のGitcodesを参考にRustで同じものが動くように組み直しました。 https://t.co/jfBtTz7elq</title>
       <link>https://x.com/oosawak/status/2130897340206821699</link>
       <description>K-Sama: 次の実験 どこでもソース管理のAndroid版も実は用意してて、hako@linux のUbuntu土台の上でnodeとgoを動かして code - server とforgejoを動かしてたんだけど、なんと、BIONICで全部済みそうです。 敬愛する、秀丸エディターの作者様のGitcodesを参考にRustで同じものが動くように組み直しました。 https://t.co/jfBtTz7elq</description>
