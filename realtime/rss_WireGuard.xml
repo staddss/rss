@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Tailscale を最新版にして、よりセキュアにしよう。 11月に、Tailscale の VPN でつなぎ、その中を SSH で通すので、かなりセキュアだと書きました。 そのあと、Tailscale v1.106 以降同士の接続では、 WireGuard</title>
+      <link>https://x.com/asopitech_iot/status/2135953613646159913</link>
+      <description>あそぴテック｜アーキテクトの見方: Tailscale を最新版にして、よりセキュアにしよう。 11月に、Tailscale の VPN でつなぎ、その中を SSH で通すので、かなりセキュアだと書きました。 そのあと、Tailscale v1.106 以降同士の接続では、 WireGuard</description>
+      <pubDate>Thu, 24 Dec 2026 04:20:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asopitech_iot/status/2135953613646159913</guid>
+    </item>
+    <item>
       <title>@argonote_vox @grok @fumokmm 確かに WireGuard はACL的なものの実装が難しいので、単純にクライアントからのVPNで使うならその辺Cloudflareがよしなにやってくれるcloudflared+WARPのが良いと思ってます。（着信ポート不要も強い） ウチはルータから繋いでるので通信制御はそっちが受け持ってて WireGuard ですね</title>
       <link>https://x.com/CHNaO3_miso/status/2135902398233334083</link>
       <description>重曹@ぶいてく: @argonote_vox @grok @fumokmm 確かに WireGuard はACL的なものの実装が難しいので、単純にクライアントからのVPNで使うならその辺Cloudflareがよしなにやってくれるcloudflared+WARPのが良いと思ってます。（着信ポート不要も強い） ウチはルータから繋いでるので通信制御はそっちが受け持ってて WireGuard ですね</description>
@@ -24,13 +31,6 @@
       <description>笹山登生: いつのまにか「 Wireguard 」が増殖していたので、GB制限をかけたよ。 警備体制でいえば、ガードマンが多すぎたって感じかな?</description>
       <pubDate>Wed, 23 Dec 2026 21:52:31 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/keyaki1117/status/2135856102990635074</guid>
-    </item>
-    <item>
-      <title>&gt; WireGuard の仕組みを参考に、 https://t.co/w2vJ9v6WSG</title>
-      <link>https://x.com/haturatutaro/status/2135798357620842685</link>
-      <description>今も元気ハツラツ太郎: &gt; WireGuard の仕組みを参考に、 https://t.co/w2vJ9v6WSG</description>
-      <pubDate>Wed, 23 Dec 2026 18:03:04 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/haturatutaro/status/2135798357620842685</guid>
     </item>
     <item>
       <title>気になったので自動署名付きでAndarium 1.3インストール＾～ WireGuard ＋EMProxy方式 使ったアプリとか PC { iloader, jitterbugpair} iPhone側 { ブラウザ , WireGuard } https://t.co/2ObcTxrMts</title>
@@ -66,6 +66,13 @@
       <description>せっきー！: いい加減 wireGuard に引っ越しした</description>
       <pubDate>Wed, 23 Dec 2026 09:06:06 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/seki0913/status/2135663224414769273</guid>
+    </item>
+    <item>
+      <title>🎅N.F.Laboratories Advent Calendar 2026🎄 12月23日の記事を公開しました！ 「 WireGuard を使ったMulti-hop VPNの検証」 https://t.co/VPEj544FwI #AdventCalendar</title>
+      <link>https://x.com/NFLaboratories/status/2135573610685505910</link>
+      <description>エヌ・エフ・ラボラトリーズ: 🎅N.F.Laboratories Advent Calendar 2026🎄 12月23日の記事を公開しました！ 「 WireGuard を使ったMulti-hop VPNの検証」 https://t.co/VPEj544FwI #AdventCalendar</description>
+      <pubDate>Wed, 23 Dec 2026 03:10:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/NFLaboratories/status/2135573610685505910</guid>
     </item>
     <item>
       <title>ChromeOSのベータチャンネルにM160が降ってきた。 Chromeのメニュー刷新、検索窓と項目追加。下の方どれが何か分からん。 デフォルト検索エンジンの選択肢が爆増した。 タブ右クリックにタブにフォーカスが追加。 croshから wireguard コマンドが消えたけど画面側で設定できるからお役御免なだけかな。 https://t.co/3Zwy5YiyTU</title>
@@ -269,13 +276,6 @@
       <description>なるみな 🫧: RethinkDNSの WireGuard はまだテスト段階だったか</description>
       <pubDate>Thu, 17 Dec 2026 01:11:58 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/cantare_carmina/status/2133369580664115625</guid>
-    </item>
-    <item>
-      <title>おはよう御座います、 WireGuard の公開鍵ですがルーター側も１回作り直しました(´・ω・｀) LuCi から再生成して問題無いことを確認したため、ＰＣでの作業を再開します</title>
-      <link>https://x.com/asatuki_world/status/2133348115705147695</link>
-      <description>あさつき: おはよう御座います、 WireGuard の公開鍵ですがルーター側も１回作り直しました(´・ω・｀) LuCi から再生成して問題無いことを確認したため、ＰＣでの作業を再開します</description>
-      <pubDate>Wed, 16 Dec 2026 23:46:41 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/asatuki_world/status/2133348115705147695</guid>
     </item>
   </channel>
 </rss>
