@@ -12,13 +12,6 @@
       <guid isPermaLink="true">https://x.com/Kesin11/status/2135885751313387993</guid>
     </item>
     <item>
-      <title>GitHub Codespaces を使ってハンズオンする時にはプレビルド機能はとても便利！ #LINEDC https://t.co/Aao8HJLuDu</title>
-      <link>https://x.com/linedc_jp/status/2135688403954053475</link>
-      <description>LINE Developer Community(JP): GitHub Codespaces を使ってハンズオンする時にはプレビルド機能はとても便利！ #LINEDC https://t.co/Aao8HJLuDu</description>
-      <pubDate>Wed, 23 Dec 2026 10:46:09 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/linedc_jp/status/2135688403954053475</guid>
-    </item>
-    <item>
       <title>@mikoto2000 https://t.co/2MRVQ0tHWU とかだと思います 公式は「これはセキュリティ境界ではない」と明言しているので、隔離はできないというか使う道具がそもそも間違ってます https://t.co/fpVx8xosoC 一方でGitHub Codespaces とかはホスト隔離とかに使えます</title>
       <link>https://x.com/umireon/status/2135631407787675995</link>
       <description>うみれおん（Kaito Udagawa）: @mikoto2000 https://t.co/2MRVQ0tHWU とかだと思います 公式は「これはセキュリティ境界ではない」と明言しているので、隔離はできないというか使う道具がそもそも間違ってます https://t.co/fpVx8xosoC 一方でGitHub Codespaces とかはホスト隔離とかに使えます</description>
@@ -283,6 +276,13 @@
       <description>EngiNear: 【新着記事】クラウドIDEの最短決定ガイド：GitHub Codespaces ・Gitpod・AWS Cloud9 の最適選択と15日PoC手順 https://t.co/DuoAokJ0O9 #エンジニア #ChatGPT #AI</description>
       <pubDate>Sun, 29 Nov 2026 00:06:26 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NearEngi/status/2126830105099981208</guid>
+    </item>
+    <item>
+      <title>GitHub Codespaces で起動する Dev Container に DHI のイメージ使おうとしたら全然認証できなくて詰んだ</title>
+      <link>https://x.com/holymoat/status/2126617748780527712</link>
+      <description>ほーりー: GitHub Codespaces で起動する Dev Container に DHI のイメージ使おうとしたら全然認証できなくて詰んだ</description>
+      <pubDate>Sat, 28 Nov 2026 10:02:36 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/holymoat/status/2126617748780527712</guid>
     </item>
   </channel>
 </rss>
