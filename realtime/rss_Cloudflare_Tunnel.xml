@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Cloudflare Tunnel の使い方｜自宅PCをポート開放なしで外部公開 | frural https://t.co/DNP9jlqKTd</title>
+      <link>https://x.com/NOBUdesukedo/status/2136123113498931676</link>
+      <description>NOBU: Cloudflare Tunnel の使い方｜自宅PCをポート開放なしで外部公開 | frural https://t.co/DNP9jlqKTd</description>
+      <pubDate>Thu, 24 Dec 2026 15:33:32 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/NOBUdesukedo/status/2136123113498931676</guid>
+    </item>
+    <item>
       <title>AIエージェント「Hermes Agent」の公式スマホアプリが登場。 Nous Researchの「Hermes Mobile」、iOS/Android対応。自宅PCやサーバーのHermesにTailscale Serveか Cloudflare Tunnel 経由で接続、この場合サブスク不要。マネージド版のHermes</title>
       <link>https://x.com/nagasawatsubasa/status/2136077436685058251</link>
       <description>長沢 翼@LIFULL CTO &amp; CAIO: AIエージェント「Hermes Agent」の公式スマホアプリが登場。 Nous Researchの「Hermes Mobile」、iOS/Android対応。自宅PCやサーバーのHermesにTailscale Serveか Cloudflare Tunnel 経由で接続、この場合サブスク不要。マネージド版のHermes</description>
@@ -269,13 +276,6 @@
       <description>Kyohei - OSS, 外資IT: 自分も気になって考えてみたんだけど、Tailscale で npm run dev -- --host "$(tailscale ip -4)" とか ngrokや Cloudflare Tunnel で公開してるケース？？ https://t.co/Cccb75Ar8q</description>
       <pubDate>Mon, 14 Dec 2026 21:08:40 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/labelmake/status/2132583573530292354</guid>
-    </item>
-    <item>
-      <title>Astra新版をDotsから使う話題があり、かつDotsはヘッドレスで動かせる、というので、好奇心に負け、Plus契約を再開し、MuseからDots(Astra)を叩けるよう設定させてたが、めちゃ苦労して設定した後で、PC常時起動なら、 Cloudflare Tunnel とか使う方が楽だった、と今更のように言うので唖然としている</title>
-      <link>https://x.com/hiroki_yasuba/status/2132479781493195244</link>
-      <description>ヒロキヤス: Astra新版をDotsから使う話題があり、かつDotsはヘッドレスで動かせる、というので、好奇心に負け、Plus契約を再開し、MuseからDots(Astra)を叩けるよう設定させてたが、めちゃ苦労して設定した後で、PC常時起動なら、 Cloudflare Tunnel とか使う方が楽だった、と今更のように言うので唖然としている</description>
-      <pubDate>Mon, 14 Dec 2026 14:16:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hiroki_yasuba/status/2132479781493195244</guid>
     </item>
   </channel>
 </rss>

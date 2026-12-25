@@ -68,13 +68,6 @@
       <guid isPermaLink="true">https://x.com/fafdddddddddddd/status/2133959960509976633</guid>
     </item>
     <item>
-      <title>原来是 Syncthing 每小时重新扫描一次🫠 予想通り https://t.co/EzWBehlDHS</title>
-      <link>https://x.com/__nanonymouse__/status/2133924628787790135</link>
-      <description>__nanonymouse__: 原来是 Syncthing 每小时重新扫描一次🫠 予想通り https://t.co/EzWBehlDHS</description>
-      <pubDate>Fri, 18 Dec 2026 13:57:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/__nanonymouse__/status/2133924628787790135</guid>
-    </item>
-    <item>
       <title>Syncthing 1.29.5 から 2.1.7 への移行中、データベースの置き場が大きくなりました。 合成した小さなファイル 1万・10万・50万個(各 1 回)で、移行中の設定ディレクトリは旧データベースの 2.24〜3.10 倍。旧の約 3.5 倍の空きがあれば、この範囲では足りました。これより大きい環境は未測定です。</title>
       <link>https://x.com/tane_log/status/2133851622950174833</link>
       <description>tanelog: Syncthing 1.29.5 から 2.1.7 への移行中、データベースの置き場が大きくなりました。 合成した小さなファイル 1万・10万・50万個(各 1 回)で、移行中の設定ディレクトリは旧データベースの 2.24〜3.10 倍。旧の約 3.5 倍の空きがあれば、この範囲では足りました。これより大きい環境は未測定です。</description>
@@ -276,6 +269,13 @@
       <description>松濤Vimmer: 課金できる人は公式Sync一択。 syncthing とgit組み合わせもよき。 https://t.co/XToasaZrVf</description>
       <pubDate>Mon, 30 Nov 2026 22:42:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/shotovim/status/2127533632315146466</guid>
+    </item>
+    <item>
+      <title>WAN介して1対1でデータ送るときに、なぜかなんちゃら便みたいな外部の企業傘下のデータホスティングサービスに預けて、向こうがDLするということしてるなら普通にTailscaleでトンネリングして Syncthing 使えって話だよな 弊大情報学部はメールだチャットサービスで添付送信だとかグロすぎることしてた</title>
+      <link>https://x.com/CarryAdder/status/2127279532298400139</link>
+      <description>Carry Adder: WAN介して1対1でデータ送るときに、なぜかなんちゃら便みたいな外部の企業傘下のデータホスティングサービスに預けて、向こうがDLするということしてるなら普通にTailscaleでトンネリングして Syncthing 使えって話だよな 弊大情報学部はメールだチャットサービスで添付送信だとかグロすぎることしてた</description>
+      <pubDate>Mon, 30 Nov 2026 05:52:18 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/CarryAdder/status/2127279532298400139</guid>
     </item>
   </channel>
 </rss>
