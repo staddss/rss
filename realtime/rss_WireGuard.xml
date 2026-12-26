@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>VPSを契約したことにより、各クライアントで WireGuard アプリに構成ファイルを突っ込むだけで、誰でも僕のサーバー内にあるシステムにアクセスできるようになった ま、配る人なんて限るほどしかいないけど</title>
+      <link>https://x.com/TSUGACHAN_JTC/status/2136669710683132272</link>
+      <description>つがちゃん💻💥（当面活動休止）: VPSを契約したことにより、各クライアントで WireGuard アプリに構成ファイルを突っ込むだけで、誰でも僕のサーバー内にあるシステムにアクセスできるようになった ま、配る人なんて限るほどしかいないけど</description>
+      <pubDate>Sat, 26 Dec 2026 03:45:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/TSUGACHAN_JTC/status/2136669710683132272</guid>
+    </item>
+    <item>
+      <title>@qash_NFT WireGuard 内の仮想Lanに割り当てられてた内部番号だったみたいで問題なかったみたいでしたが、AI執筆部分を流し見しただけだったので普通に見逃してたので報告助かります...！</title>
+      <link>https://x.com/kasousekai2/status/2136666101094453571</link>
+      <description>せっか: @qash_NFT WireGuard 内の仮想Lanに割り当てられてた内部番号だったみたいで問題なかったみたいでしたが、AI執筆部分を流し見しただけだったので普通に見逃してたので報告助かります...！</description>
+      <pubDate>Sat, 26 Dec 2026 03:31:10 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kasousekai2/status/2136666101094453571</guid>
+    </item>
+    <item>
       <title>素の Wireguard ならデーモンは要らないけども、tailscaledは最近も耐量子計算機暗号を追加したりしてて攻撃対象領域の増加に余念がない</title>
       <link>https://x.com/s3_odara/status/2136661408289092030</link>
       <description>odara: 素の Wireguard ならデーモンは要らないけども、tailscaledは最近も耐量子計算機暗号を追加したりしてて攻撃対象領域の増加に余念がない</description>
@@ -262,20 +276,6 @@
       <description>ニウム (나무늄): なんか最近tailscaleの話題多い…？私感↓ tailscaleの良いところ: 裏側は WireGuard なのでシンプルゆえに肝心な部分は信頼できる tailscaleの良くないところ: テイルフォーミング</description>
       <pubDate>Thu, 17 Dec 2026 13:12:13 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/namnium_01/status/2133550836882305083</guid>
-    </item>
-    <item>
-      <title>iPhoneの Wireguard アプリ、オンデマンド接続でモバイルとWiFiそれぞれでVPN使うか選択できるし、指定したSSIDのときはVPN使わない設定できるから何気に便利。自宅のSSIDに繋いだら自動で切れるようにしとけば常に自宅とL3で繋がれる。DNSも指定できるし。</title>
-      <link>https://x.com/VA2018AV/status/2133517885050110040</link>
-      <description>WAW: iPhoneの Wireguard アプリ、オンデマンド接続でモバイルとWiFiそれぞれでVPN使うか選択できるし、指定したSSIDのときはVPN使わない設定できるから何気に便利。自宅のSSIDに繋いだら自動で切れるようにしとけば常に自宅とL3で繋がれる。DNSも指定できるし。</description>
-      <pubDate>Thu, 17 Dec 2026 11:01:17 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/VA2018AV/status/2133517885050110040</guid>
-    </item>
-    <item>
-      <title>Claude に教えてもらいながら、やっと VPS に WireGuard セットアップした(´^ω^｀)</title>
-      <link>https://x.com/giw/status/2133510824807514564</link>
-      <description>giw: Claude に教えてもらいながら、やっと VPS に WireGuard セットアップした(´^ω^｀)</description>
-      <pubDate>Thu, 17 Dec 2026 10:33:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/giw/status/2133510824807514564</guid>
     </item>
   </channel>
 </rss>

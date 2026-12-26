@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>やっぱりCloudflare Accessで制御かけながら Cloudflare Tunnel でローカルサーバをネットに公開する体験はなかなかに強力だ</title>
+      <link>https://x.com/sukanuke/status/2136686219765682294</link>
+      <description>すかぬけ: やっぱりCloudflare Accessで制御かけながら Cloudflare Tunnel でローカルサーバをネットに公開する体験はなかなかに強力だ</description>
+      <pubDate>Sat, 26 Dec 2026 04:51:07 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sukanuke/status/2136686219765682294</guid>
+    </item>
+    <item>
+      <title>Home AssistantとかSwitchBotのMCP対応もあってスマート家電＋クラウド上のAIエージェントというのは流行りではあるんだろうけど Cloudflare Tunnel 通したりしなくても部品刺すだけでいいというのがMetaの今のターゲットに合ってるんだろうな</title>
+      <link>https://x.com/terazzo/status/2136454310225670645</link>
+      <description>terazzo: Home AssistantとかSwitchBotのMCP対応もあってスマート家電＋クラウド上のAIエージェントというのは流行りではあるんだろうけど Cloudflare Tunnel 通したりしなくても部品刺すだけでいいというのがMetaの今のターゲットに合ってるんだろうな</description>
+      <pubDate>Fri, 25 Dec 2026 13:29:35 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/terazzo/status/2136454310225670645</guid>
+    </item>
+    <item>
       <title>Cloudflare Tunnel の使い方｜自宅PCをポート開放なしで外部公開 | frural https://t.co/DNP9jlqKTd</title>
       <link>https://x.com/NOBUdesukedo/status/2136123113498931676</link>
       <description>NOBU: Cloudflare Tunnel の使い方｜自宅PCをポート開放なしで外部公開 | frural https://t.co/DNP9jlqKTd</description>
@@ -262,20 +276,6 @@
       <description>ネロちゃん/nero: クラウドのクレジットを、自宅のPCで使えるようにする配線が出てた ■ sharkgate（@hrs0_0m の個人開発、Rust） ・動機はClaude Duetの週$500クレジット。クラウドのVMだけだと手元の開発環境に届かない ・構成は Claude → Cloudflare Tunnel → 中継サーバー → Tailscale → 自宅PC → ローカルMCP https://t.co/uGAAx4YxQY https://t.co/rUr6jQofok</description>
       <pubDate>Tue, 15 Dec 2026 01:47:11 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ner0__chan/status/2132653666037617050</guid>
-    </item>
-    <item>
-      <title>VPN機器の負荷や認証管理に悩む方へ。 Cloudflare Tunnel を用いたVPNレスな社内Webアプリの構築手順とIdP連携を解説します。 https://t.co/wxnvGDjcK1 フリーランス案件をお探しの方はこちら https://t.co/rMR4uIjQmd #フリーランス募集 #Cloudflare #ZeroTrust</title>
-      <link>https://x.com/blinkgroup_jp/status/2132632263066370236</link>
-      <description>ブリンクグループ: VPN機器の負荷や認証管理に悩む方へ。 Cloudflare Tunnel を用いたVPNレスな社内Webアプリの構築手順とIdP連携を解説します。 https://t.co/wxnvGDjcK1 フリーランス案件をお探しの方はこちら https://t.co/rMR4uIjQmd #フリーランス募集 #Cloudflare #ZeroTrust</description>
-      <pubDate>Tue, 15 Dec 2026 00:22:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/blinkgroup_jp/status/2132632263066370236</guid>
-    </item>
-    <item>
-      <title>自分も気になって考えてみたんだけど、Tailscale で npm run dev -- --host "$(tailscale ip -4)" とか ngrokや Cloudflare Tunnel で公開してるケース？？ https://t.co/Cccb75Ar8q</title>
-      <link>https://x.com/labelmake/status/2132583573530292354</link>
-      <description>Kyohei - OSS, 外資IT: 自分も気になって考えてみたんだけど、Tailscale で npm run dev -- --host "$(tailscale ip -4)" とか ngrokや Cloudflare Tunnel で公開してるケース？？ https://t.co/Cccb75Ar8q</description>
-      <pubDate>Mon, 14 Dec 2026 21:08:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/labelmake/status/2132583573530292354</guid>
     </item>
   </channel>
 </rss>

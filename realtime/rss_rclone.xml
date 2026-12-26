@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Rclone Cryptというものを知った</title>
+      <link>https://x.com/_jeykey_/status/2136473490673004923</link>
+      <description>ジェイけえ: Rclone Cryptというものを知った</description>
+      <pubDate>Fri, 25 Dec 2026 14:45:48 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_jeykey_/status/2136473490673004923</guid>
+    </item>
+    <item>
       <title>rclone は過去に利用してるんだけれど、1日750GB制限や100万ファイル超えてる場合の、どうやって切り分けてアップするか？ この辺りが全然厳しい。Gemini API使ってプランニングさせて収める機能をつけたデータ移行ツールが欲しいのよね。 GASでは到底できる規模ではないので</title>
       <link>https://x.com/officeforest1/status/2135658404941320457</link>
       <description>🌴𝕠𝕗𝕗𝕚𝕔𝕖の杜🥥: rclone は過去に利用してるんだけれど、1日750GB制限や100万ファイル超えてる場合の、どうやって切り分けてアップするか？ この辺りが全然厳しい。Gemini API使ってプランニングさせて収める機能をつけたデータ移行ツールが欲しいのよね。 GASでは到底できる規模ではないので</description>
@@ -269,13 +276,6 @@
       <description>ragu: あと、画像系とかは大手は基本検閲されてるしスイスとかのヨーロッパのアレで検閲してないとこならいいけど基本は暗号化しておいとかないとね🐷 ワイはクラウドには全部cryptomatorとか Rclone で暗号化して放り込んでるわ🐷 このへんやろうとすると割とAPI経由とかでやらないといけなかったり文字数</description>
       <pubDate>Tue, 01 Dec 2026 10:20:15 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ragu_gura_/status/2127709351788061015</guid>
-    </item>
-    <item>
-      <title>クラウドへのコピーは rclone に任せる場面がある rclone copy 元 先で差分だけ送る rclone sync 元 先だと先の余分なファイルまで消える ミラーしたいときだけsync まずは--dry-runで何が起きるか見る 本番の前に試す癖がつくと事故が減る</title>
-      <link>https://x.com/_TK_YM_/status/2127550753954795925</link>
-      <description>TKYM: クラウドへのコピーは rclone に任せる場面がある rclone copy 元 先で差分だけ送る rclone sync 元 先だと先の余分なファイルまで消える ミラーしたいときだけsync まずは--dry-runで何が起きるか見る 本番の前に試す癖がつくと事故が減る</description>
-      <pubDate>Mon, 30 Nov 2026 23:50:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/_TK_YM_/status/2127550753954795925</guid>
     </item>
   </channel>
 </rss>
