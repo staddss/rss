@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>わたしのようにAIからXポスト係を頼まれてる人はいるかな？ PC側のAIが書いた投稿指示書は、 Syncthing でスマホのObsidian vaultに届く。AndroidにはTermux＋piが入ってる。ここまではただのファイル同期。ポイントはここから。 1/3</title>
+      <link>https://x.com/yatmita43616/status/2136214458183860355</link>
+      <description>yatmita: わたしのようにAIからXポスト係を頼まれてる人はいるかな？ PC側のAIが書いた投稿指示書は、 Syncthing でスマホのObsidian vaultに届く。AndroidにはTermux＋piが入ってる。ここまではただのファイル同期。ポイントはここから。 1/3</description>
+      <pubDate>Thu, 24 Dec 2026 21:36:30 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yatmita43616/status/2136214458183860355</guid>
+    </item>
+    <item>
       <title>「複数のPCで、フォルダーの中身を揃えたい」 有料：GoodSync有料版 → 無料： Syncthing 自分の端末同士でフォルダーを同期できる。クラウドに容量を借りず、自分の機器に保存する方式。 削除も同期されることがある。復旧用のバックアップは別に用意しよう。 https://t.co/5KYbYTRYy5 https://t.co/nZ71ZfOGEb</title>
       <link>https://x.com/freee_app/status/2135691891601453154</link>
       <description>有料アプリを使う前に無料アプリで: 「複数のPCで、フォルダーの中身を揃えたい」 有料：GoodSync有料版 → 無料： Syncthing 自分の端末同士でフォルダーを同期できる。クラウドに容量を借りず、自分の機器に保存する方式。 削除も同期されることがある。復旧用のバックアップは別に用意しよう。 https://t.co/5KYbYTRYy5 https://t.co/nZ71ZfOGEb</description>
@@ -269,13 +276,6 @@
       <description>松濤Vimmer: 課金できる人は公式Sync一択。 syncthing とgit組み合わせもよき。 https://t.co/XToasaZrVf</description>
       <pubDate>Mon, 30 Nov 2026 22:42:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/shotovim/status/2127533632315146466</guid>
-    </item>
-    <item>
-      <title>WAN介して1対1でデータ送るときに、なぜかなんちゃら便みたいな外部の企業傘下のデータホスティングサービスに預けて、向こうがDLするということしてるなら普通にTailscaleでトンネリングして Syncthing 使えって話だよな 弊大情報学部はメールだチャットサービスで添付送信だとかグロすぎることしてた</title>
-      <link>https://x.com/CarryAdder/status/2127279532298400139</link>
-      <description>Carry Adder: WAN介して1対1でデータ送るときに、なぜかなんちゃら便みたいな外部の企業傘下のデータホスティングサービスに預けて、向こうがDLするということしてるなら普通にTailscaleでトンネリングして Syncthing 使えって話だよな 弊大情報学部はメールだチャットサービスで添付送信だとかグロすぎることしてた</description>
-      <pubDate>Mon, 30 Nov 2026 05:52:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/CarryAdder/status/2127279532298400139</guid>
     </item>
   </channel>
 </rss>

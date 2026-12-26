@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>素の Wireguard ならデーモンは要らないけども、tailscaledは最近も耐量子計算機暗号を追加したりしてて攻撃対象領域の増加に余念がない</title>
+      <link>https://x.com/s3_odara/status/2136661408289092030</link>
+      <description>odara: 素の Wireguard ならデーモンは要らないけども、tailscaledは最近も耐量子計算機暗号を追加したりしてて攻撃対象領域の増加に余念がない</description>
+      <pubDate>Sat, 26 Dec 2026 03:12:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/s3_odara/status/2136661408289092030</guid>
+    </item>
+    <item>
+      <title>Tailscaleがデフォルトで全通しであることに今更驚いているポストを見てこっちが驚く。ACLが使える時点でTailscaleやNetbirdはマシだよ。素の Wireguard にはそんなものはないのだから。ACLがない場合、防御壁は各端末のfirewallしかないので、Windows firewallみたいな触れるのも嫌なものと戦うしかない</title>
+      <link>https://x.com/nu774_/status/2136657916371648668</link>
+      <description>nu774: Tailscaleがデフォルトで全通しであることに今更驚いているポストを見てこっちが驚く。ACLが使える時点でTailscaleやNetbirdはマシだよ。素の Wireguard にはそんなものはないのだから。ACLがない場合、防御壁は各端末のfirewallしかないので、Windows firewallみたいな触れるのも嫌なものと戦うしかない</description>
+      <pubDate>Sat, 26 Dec 2026 02:58:39 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nu774_/status/2136657916371648668</guid>
+    </item>
+    <item>
+      <title>AndroidでVPNを常時オンにしたいけれど、電池の減りが早くなるのが心配な方は設定を2つ見直してみてください。 ・通信プロトコルを省電力な WireGuard やNordLynxへ固定します ・安全な自宅Wi-Fiを自動接続から除外して電池消費を抑えます https://t.co/CjNLq5sYPt</title>
+      <link>https://x.com/gadgeshield/status/2136305672111399054</link>
+      <description>ガジェシールド｜外出先PC・スマホの安全防衛ナビ: AndroidでVPNを常時オンにしたいけれど、電池の減りが早くなるのが心配な方は設定を2つ見直してみてください。 ・通信プロトコルを省電力な WireGuard やNordLynxへ固定します ・安全な自宅Wi-Fiを自動接続から除外して電池消費を抑えます https://t.co/CjNLq5sYPt</description>
+      <pubDate>Fri, 25 Dec 2026 03:38:57 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gadgeshield/status/2136305672111399054</guid>
+    </item>
+    <item>
       <title>@raywang 用 wireguard</title>
       <link>https://x.com/zen_kirst/status/2136091348885471503</link>
       <description>zen Kristin: @raywang 用 wireguard</description>
@@ -255,27 +276,6 @@
       <description>giw: Claude に教えてもらいながら、やっと VPS に WireGuard セットアップした(´^ω^｀)</description>
       <pubDate>Thu, 17 Dec 2026 10:33:14 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/giw/status/2133510824807514564</guid>
-    </item>
-    <item>
-      <title>自宅のDNSサーバはAdguard Homeで、上流はquad9のDoH、フォールバックもCloudflareのマルウェアブロック付きDoT。Adguardフィルタも使用し、LAN内では53宛も強制的にAdguardへ転送。853宛もブロック。さらにiPhone等のモバイル機器も wireguard で自宅DNS使う。DNS周りはこれで良いか。443番DoHは未対策</title>
-      <link>https://x.com/VA2018AV/status/2133500589824999763</link>
-      <description>WAW: 自宅のDNSサーバはAdguard Homeで、上流はquad9のDoH、フォールバックもCloudflareのマルウェアブロック付きDoT。Adguardフィルタも使用し、LAN内では53宛も強制的にAdguardへ転送。853宛もブロック。さらにiPhone等のモバイル機器も wireguard で自宅DNS使う。DNS周りはこれで良いか。443番DoHは未対策</description>
-      <pubDate>Thu, 17 Dec 2026 09:52:33 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/VA2018AV/status/2133500589824999763</guid>
-    </item>
-    <item>
-      <title>ここまで手が込んだことしなくてもSideStore+ WireGuard だけで出来るんだけどな LocalDevVPNもAppStoreから退場したみたいだし https://t.co/o5OF8XME6x</title>
-      <link>https://x.com/rotxp/status/2133430936901738814</link>
-      <description>🆁🅾🆃 a.k.a. ろっと＠12/12(土)名古屋忘年会: ここまで手が込んだことしなくてもSideStore+ WireGuard だけで出来るんだけどな LocalDevVPNもAppStoreから退場したみたいだし https://t.co/o5OF8XME6x</description>
-      <pubDate>Thu, 17 Dec 2026 05:15:47 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rotxp/status/2133430936901738814</guid>
-    </item>
-    <item>
-      <title>FW更新ついでに WireGuard 設定と確認もChatGPT-ComputerUseで 安定感がある https://t.co/9fbtW5rhOT</title>
-      <link>https://x.com/limegreenpeper1/status/2133413155779051966</link>
-      <description>limegreenpeper753: FW更新ついでに WireGuard 設定と確認もChatGPT-ComputerUseで 安定感がある https://t.co/9fbtW5rhOT</description>
-      <pubDate>Thu, 17 Dec 2026 04:05:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/limegreenpeper1/status/2133413155779051966</guid>
     </item>
   </channel>
 </rss>
