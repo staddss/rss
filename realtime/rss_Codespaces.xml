@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Codespaces%22</link>
     <description>Latest search results for '"Codespaces"' on Yahoo! Realtime Search</description>
     <item>
+      <title>OrcaからGitHub Codespaces を立ち上げたり削除できるツールを作った。ほんとはissueとかprとかからワークスペースを作る段階で環境も展開できるとよかったんだけど、そこまではできなかった https://t.co/mi56aGQ0K2</title>
+      <link>https://x.com/otakakr/status/2136841732763607480</link>
+      <description>Akira Otaka: OrcaからGitHub Codespaces を立ち上げたり削除できるツールを作った。ほんとはissueとかprとかからワークスペースを作る段階で環境も展開できるとよかったんだけど、そこまではできなかった https://t.co/mi56aGQ0K2</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/otakakr/status/2136841732763607480</guid>
+    </item>
+    <item>
       <title>GitHub Copilotのクラウド上で実行するセッションでsandbox内のターミナルを実行したり、公開ポートにアクセス可能なプライベートなURLからwebアプリを直接確認などが可能になった。これもうほとんど Codespaces では / https://t.co/qvhBKYNvXR</title>
       <link>https://x.com/Kesin11/status/2135885751313387993</link>
       <description>Kenta.Kase: GitHub Copilotのクラウド上で実行するセッションでsandbox内のターミナルを実行したり、公開ポートにアクセス可能なプライベートなURLからwebアプリを直接確認などが可能になった。これもうほとんど Codespaces では / https://t.co/qvhBKYNvXR</description>
@@ -269,20 +276,6 @@
       <description>EngiNear: 【新着記事】クラウドIDEの最適解（2026年版）： Codespaces ・Gitpod・Cloud9 の選び方と実践PoCテンプレ https://t.co/Xa2JpPr2Oh #エンジニア #ChatGPT #AI</description>
       <pubDate>Sun, 29 Nov 2026 04:11:32 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NearEngi/status/2126891787780256191</guid>
-    </item>
-    <item>
-      <title>【新着記事】クラウドIDEの最短決定ガイド：GitHub Codespaces ・Gitpod・AWS Cloud9 の最適選択と15日PoC手順 https://t.co/DuoAokJ0O9 #エンジニア #ChatGPT #AI</title>
-      <link>https://x.com/NearEngi/status/2126830105099981208</link>
-      <description>EngiNear: 【新着記事】クラウドIDEの最短決定ガイド：GitHub Codespaces ・Gitpod・AWS Cloud9 の最適選択と15日PoC手順 https://t.co/DuoAokJ0O9 #エンジニア #ChatGPT #AI</description>
-      <pubDate>Sun, 29 Nov 2026 00:06:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NearEngi/status/2126830105099981208</guid>
-    </item>
-    <item>
-      <title>GitHub Codespaces で起動する Dev Container に DHI のイメージ使おうとしたら全然認証できなくて詰んだ</title>
-      <link>https://x.com/holymoat/status/2126617748780527712</link>
-      <description>ほーりー: GitHub Codespaces で起動する Dev Container に DHI のイメージ使おうとしたら全然認証できなくて詰んだ</description>
-      <pubDate>Sat, 28 Nov 2026 10:02:36 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/holymoat/status/2126617748780527712</guid>
     </item>
   </channel>
 </rss>

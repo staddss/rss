@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>FSx for ONTAP の S3 Access Points に、AWS CLI・s5cmd・ rclone ・Mountpoint をつないで、何が通り、何が失敗するかを検証して3本に分けてまとめました。 NFS で使っているファイルを、S3 API のツールからも「コピーなし」で扱えます。ただしツールごとに、そのままではエラーになる場面があります。</title>
+      <link>https://x.com/antiberial/status/2136820900507095241</link>
+      <description>Yoshiki Fujiwara(藤原 善基)@AWS Community Builder: FSx for ONTAP の S3 Access Points に、AWS CLI・s5cmd・ rclone ・Mountpoint をつないで、何が通り、何が失敗するかを検証して3本に分けてまとめました。 NFS で使っているファイルを、S3 API のツールからも「コピーなし」で扱えます。ただしツールごとに、そのままではエラーになる場面があります。</description>
+      <pubDate>Sat, 26 Dec 2026 13:46:17 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/antiberial/status/2136820900507095241</guid>
+    </item>
+    <item>
       <title>Rclone Cryptというものを知った</title>
       <link>https://x.com/_jeykey_/status/2136473490673004923</link>
       <description>ジェイけえ: Rclone Cryptというものを知った</description>
@@ -269,13 +276,6 @@
       <description>TATSUMI, Takeo 辰己 丈夫: ★古いiMacをサーバとして使う手順 上記で設定した iMac は、サーバとしても使うことができる。僕の場合は、docker, apache2, letsencrypt, postfix, moodle, rclone などを入れた。メインで使うmoodleは VPS 上にあるので、それのクローンを作り、バージョンアップの試験機にすることができる。</description>
       <pubDate>Wed, 02 Dec 2026 00:07:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ttmtko/status/2127917420321087755</guid>
-    </item>
-    <item>
-      <title>あと、画像系とかは大手は基本検閲されてるしスイスとかのヨーロッパのアレで検閲してないとこならいいけど基本は暗号化しておいとかないとね🐷 ワイはクラウドには全部cryptomatorとか Rclone で暗号化して放り込んでるわ🐷 このへんやろうとすると割とAPI経由とかでやらないといけなかったり文字数</title>
-      <link>https://x.com/ragu_gura_/status/2127709351788061015</link>
-      <description>ragu: あと、画像系とかは大手は基本検閲されてるしスイスとかのヨーロッパのアレで検閲してないとこならいいけど基本は暗号化しておいとかないとね🐷 ワイはクラウドには全部cryptomatorとか Rclone で暗号化して放り込んでるわ🐷 このへんやろうとすると割とAPI経由とかでやらないといけなかったり文字数</description>
-      <pubDate>Tue, 01 Dec 2026 10:20:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ragu_gura_/status/2127709351788061015</guid>
     </item>
   </channel>
 </rss>

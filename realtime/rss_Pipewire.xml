@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Pipewire%22</link>
     <description>Latest search results for '"Pipewire"' on Yahoo! Realtime Search</description>
     <item>
+      <title>切断してから接続すると pipewire がクラッシュするからダリオの虎の子に修正させた(pacmanに乗ってないだけですでに修正はされてたっぽいけど)</title>
+      <link>https://x.com/n4n44_paint/status/2136811512241254770</link>
+      <description>n4n44: 切断してから接続すると pipewire がクラッシュするからダリオの虎の子に修正させた(pacmanに乗ってないだけですでに修正はされてたっぽいけど)</description>
+      <pubDate>Sat, 26 Dec 2026 13:08:59 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/n4n44_paint/status/2136811512241254770</guid>
+    </item>
+    <item>
+      <title>ここで言うオーディオサーバーってPulseAudioとか PipeWire とかそういうやつです。CoreAudioとか。</title>
+      <link>https://x.com/moznion/status/2136710404462309535</link>
+      <description>moznion: ここで言うオーディオサーバーってPulseAudioとか PipeWire とかそういうやつです。CoreAudioとか。</description>
+      <pubDate>Sat, 26 Dec 2026 06:27:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/moznion/status/2136710404462309535</guid>
+    </item>
+    <item>
       <title>ساواری (サワリ) ویژوالایزر صوتی ترمینال با Rust، ساختهشده بهعنوان جایگزین مدرن cava رو منتشر کردم:) ۵ حالت زنده · گرادیان TrueColor · تمهای wal/wallust · PulseAudio/ PipeWire + FIFO/stdin · hot-reload کانفیگ 🐈⬛گیتهاب: https://t.co/Xd3Eowzcka 🦊گیتلب: https://t.co/xIVYmWWPwE https://t.co/KIidst5tau https://t.co/G5iHgwtdEK</title>
       <link>https://x.com/MortalSyndrom/status/2134774905551921589</link>
       <description>🏳️‍⚧️ Mortal Syndrome: ساواری (サワリ) ویژوالایزر صوتی ترمینال با Rust، ساختهشده بهعنوان جایگزین مدرن cava رو منتشر کردم:) ۵ حالت زنده · گرادیان TrueColor · تمهای wal/wallust · PulseAudio/ PipeWire + FIFO/stdin · hot-reload کانفیگ 🐈⬛گیتهاب: https://t.co/Xd3Eowzcka 🦊گیتلب: https://t.co/xIVYmWWPwE https://t.co/KIidst5tau https://t.co/G5iHgwtdEK</description>
@@ -129,20 +143,6 @@
       <description>沖縄ubun人: antix機で、zoomの音声やマイクが途切れる現象が発生。慣れているpavucontrolが使いたかったのでALSAからPluseAudioに変えようとしたがうまくいかない。最近は Pipewire とかになってるらしく、仕組みをよくしておらず断念。 もう少し調べないと https://t.co/aFPXapvMEK</description>
       <pubDate>Fri, 27 Nov 2026 12:38:58 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/okinawaubuntyu/status/2126294712961364147</guid>
-    </item>
-    <item>
-      <title>Windows のラウドネス均等化を逆解析し、 PipeWire 向けに移植したオープンソースが公開された。 Linux でもアプリごとに音量差をならせる。アプリ別のオン/オフも可能。 （出典: Hacker News）</title>
-      <link>https://x.com/kaigaitech_jp/status/2125930270515974388</link>
-      <description>海外テック日報 | AI ガジェット: Windows のラウドネス均等化を逆解析し、 PipeWire 向けに移植したオープンソースが公開された。 Linux でもアプリごとに音量差をならせる。アプリ別のオン/オフも可能。 （出典: Hacker News）</description>
-      <pubDate>Thu, 26 Nov 2026 12:30:49 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kaigaitech_jp/status/2125930270515974388</guid>
-    </item>
-    <item>
-      <title>やっと…やっとメインLinuxPCでキャプチャに繋いだFCの音を PipeWire のソフトウェアミキサー内でコントロールできるようになった！おかげでFC生演奏悪魔城伝説のサントラ状態で1日仕事ができた！！ ヤバイ快適過ぎる…ｗｗｗｗ そして音がめっちゃ良い…(*´ｪ`*)</title>
-      <link>https://x.com/asapu10/status/2125887291998822901</link>
-      <description>tak asapu: やっと…やっとメインLinuxPCでキャプチャに繋いだFCの音を PipeWire のソフトウェアミキサー内でコントロールできるようになった！おかげでFC生演奏悪魔城伝説のサントラ状態で1日仕事ができた！！ ヤバイ快適過ぎる…ｗｗｗｗ そして音がめっちゃ良い…(*´ｪ`*)</description>
-      <pubDate>Thu, 26 Nov 2026 09:40:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/asapu10/status/2125887291998822901</guid>
     </item>
   </channel>
 </rss>
