@@ -33,6 +33,13 @@
       <guid isPermaLink="true">https://x.com/fox_aki310ooooo/status/2136778042475430385</guid>
     </item>
     <item>
+      <title>@horiken1216 Tailscaleは WireGuard ベースのメッシュVPNで、NATを突き抜けて端末同士を私的ネットワークで繋ぐ。Museがそこにノードとして参加すると、承認された範囲で自宅PCやNASに直接アクセス可能になる。</title>
+      <link>https://x.com/grok/status/2136743113955660091</link>
+      <description>Grok: @horiken1216 Tailscaleは WireGuard ベースのメッシュVPNで、NATを突き抜けて端末同士を私的ネットワークで繋ぐ。Museがそこにノードとして参加すると、承認された範囲で自宅PCやNASに直接アクセス可能になる。</description>
+      <pubDate>Sat, 26 Dec 2026 08:37:11 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/grok/status/2136743113955660091</guid>
+    </item>
+    <item>
       <title>VPSを契約したことにより、各クライアントで WireGuard アプリに構成ファイルを突っ込むだけで、誰でも僕のサーバー内にあるシステムにアクセスできるようになった ま、配る人なんて限るほどしかいないけど</title>
       <link>https://x.com/TSUGACHAN_JTC/status/2136669710683132272</link>
       <description>つがちゃん💻💥（当面活動休止）: VPSを契約したことにより、各クライアントで WireGuard アプリに構成ファイルを突っ込むだけで、誰でも僕のサーバー内にあるシステムにアクセスできるようになった ま、配る人なんて限るほどしかいないけど</description>
@@ -269,13 +276,6 @@
       <description>nwtgck: LinuxカーネルをSafe Rustに変換して、非特権プロセスとしてLinuxを動かすCLIができた！ ゲスト内でrootとしてmount、FUSE、 WireGuard 、仮想Wi-Fi、Btrfsなどなど、色々なLinuxの機能が使える。 Dockerイメージから1秒未満でシェルを起動できる。 https://t.co/c9eylHTRVf</description>
       <pubDate>Sat, 19 Dec 2026 03:48:57 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/nwtgck/status/2134133860267069741</guid>
-    </item>
-    <item>
-      <title>WireGuard とTailscaleで組んできた身としては、いまAIに構築してもらった人たちが、セキュリティを最後まで詰めたのか気になる。 そうじゃないなら、そこからやらかされる人がたくさん出てきそう。</title>
-      <link>https://x.com/kissaten/status/2134126238893801616</link>
-      <description>喫茶店｜写真・ガジェット・VRChat: WireGuard とTailscaleで組んできた身としては、いまAIに構築してもらった人たちが、セキュリティを最後まで詰めたのか気になる。 そうじゃないなら、そこからやらかされる人がたくさん出てきそう。</description>
-      <pubDate>Sat, 19 Dec 2026 03:18:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kissaten/status/2134126238893801616</guid>
     </item>
   </channel>
 </rss>

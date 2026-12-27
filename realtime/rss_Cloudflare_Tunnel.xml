@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/sukanuke/status/2136686219765682294</guid>
     </item>
     <item>
+      <title>デスクトップ版n8nで、LINEの投稿をwebhookノードで受け取る場合、自己署名の証明書では弾かれてしまう。その場合、 Cloudflare Tunnel を利用して外から入れる「https付きの入口」を作れば解決する。</title>
+      <link>https://x.com/aiatsushix/status/2136680397358662035</link>
+      <description>Atsushi.S | AITECH受講生: デスクトップ版n8nで、LINEの投稿をwebhookノードで受け取る場合、自己署名の証明書では弾かれてしまう。その場合、 Cloudflare Tunnel を利用して外から入れる「https付きの入口」を作れば解決する。</description>
+      <pubDate>Sat, 26 Dec 2026 04:27:58 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/aiatsushix/status/2136680397358662035</guid>
+    </item>
+    <item>
       <title>Home AssistantとかSwitchBotのMCP対応もあってスマート家電＋クラウド上のAIエージェントというのは流行りではあるんだろうけど Cloudflare Tunnel 通したりしなくても部品刺すだけでいいというのがMetaの今のターゲットに合ってるんだろうな</title>
       <link>https://x.com/terazzo/status/2136454310225670645</link>
       <description>terazzo: Home AssistantとかSwitchBotのMCP対応もあってスマート家電＋クラウド上のAIエージェントというのは流行りではあるんだろうけど Cloudflare Tunnel 通したりしなくても部品刺すだけでいいというのがMetaの今のターゲットに合ってるんだろうな</description>

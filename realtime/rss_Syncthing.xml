@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Syncthing は設定しようとすると大わらわですわ。 どっちがどっちであれがこうでそれがどうで</title>
+      <link>https://x.com/mtkw_t/status/2137103698270863507</link>
+      <description>mtkw: Syncthing は設定しようとすると大わらわですわ。 どっちがどっちであれがこうでそれがどうで</description>
+      <pubDate>Sun, 27 Dec 2026 08:30:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mtkw_t/status/2137103698270863507</guid>
+    </item>
+    <item>
+      <title>Obsidian利用者調査、約9割がローカル保存とオフライン利用を評価 https://t.co/Ed6r3ur0QN PCとモバイル端末を併用する人は85％に上り、ノートを同期していない人は約5％にとどまった。 同期方法を複数選べる設問では約半数が公式のObsidian Syncを選んだ。 Gitや Syncthing 、iCloudを使う人も多い。 https://t.co/LqoeQsw0PE</title>
+      <link>https://x.com/joho_no_todai/status/2137066446786273385</link>
+      <description>情報の灯台: Obsidian利用者調査、約9割がローカル保存とオフライン利用を評価 https://t.co/Ed6r3ur0QN PCとモバイル端末を併用する人は85％に上り、ノートを同期していない人は約5％にとどまった。 同期方法を複数選べる設問では約半数が公式のObsidian Syncを選んだ。 Gitや Syncthing 、iCloudを使う人も多い。 https://t.co/LqoeQsw0PE</description>
+      <pubDate>Sun, 27 Dec 2026 06:02:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/joho_no_todai/status/2137066446786273385</guid>
+    </item>
+    <item>
       <title>@mutsukitan GrapheneOS：KeePassDX Windows / Linux：KeePassXC iPhone：KeePassium データベース：共通のKDBX 同期： Syncthing またはNextcloud でいけませんかね？</title>
       <link>https://x.com/antesair7S/status/2136999658178416893</link>
       <description>ESTA: @mutsukitan GrapheneOS：KeePassDX Windows / Linux：KeePassXC iPhone：KeePassium データベース：共通のKDBX 同期： Syncthing またはNextcloud でいけませんかね？</description>
@@ -262,20 +276,6 @@
       <description>shi.: 自作のipadアプリがかなり混沌としてきたかもしれん もともとApple Pencilを使えるようにやったメモアプリだけど - 書類スキャン機能 - Hermesとのチャット機能 - Syncthing 連携 を実装しちゃった。めっちゃ便利</description>
       <pubDate>Sat, 05 Dec 2026 13:08:56 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/shiiiiii77777/status/2129201356129087517</guid>
-    </item>
-    <item>
-      <title>いつものゲーム開発ネタとはちょっと違うけど、Claude使ってる人向けの話 ラズパイにもClaude Code入れて、パソコンのClaudeと2台体制にしてみた 記憶はObsidianを Syncthing で同期して共有、スマホからどっちにも指示できる 手入れも録画予約も頼めて楽になった #ClaudeCode #ラズパイ #Obsidian https://t.co/mJX2JGsEzh</title>
-      <link>https://x.com/yochiiinx/status/2128497082394886359</link>
-      <description>よっちん: いつものゲーム開発ネタとはちょっと違うけど、Claude使ってる人向けの話 ラズパイにもClaude Code入れて、パソコンのClaudeと2台体制にしてみた 記憶はObsidianを Syncthing で同期して共有、スマホからどっちにも指示できる 手入れも録画予約も頼めて楽になった #ClaudeCode #ラズパイ #Obsidian https://t.co/mJX2JGsEzh</description>
-      <pubDate>Thu, 03 Dec 2026 14:30:24 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yochiiinx/status/2128497082394886359</guid>
-    </item>
-    <item>
-      <title>Macにram128GB積むの現実的じゃないですからね。安いwindowsまたはLinux サーバーを作ってそこで大量のエージェント展開して、macのエージェント群と意思疎通させたほうがいい。GithubとObsidianと Syncthing でデータは共有すれば摩擦はない。</title>
-      <link>https://x.com/shutoito/status/2128327032887279872</link>
-      <description>Gyroid: Macにram128GB積むの現実的じゃないですからね。安いwindowsまたはLinux サーバーを作ってそこで大量のエージェント展開して、macのエージェント群と意思疎通させたほうがいい。GithubとObsidianと Syncthing でデータは共有すれば摩擦はない。</description>
-      <pubDate>Thu, 03 Dec 2026 03:14:41 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shutoito/status/2128327032887279872</guid>
     </item>
   </channel>
 </rss>

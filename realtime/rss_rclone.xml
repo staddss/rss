@@ -5,11 +5,11 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
-      <title>FSx for ONTAP の S3 Access Points に、AWS CLI・s5cmd・ rclone ・Mountpoint をつないで、何が通り、何が失敗するかを検証して3本に分けてまとめました。 NFS で使っているファイルを、S3 API のツールからも「コピーなし」で扱えます。ただしツールごとに、そのままではエラーになる場面があります。</title>
-      <link>https://x.com/antiberial/status/2136820900507095241</link>
-      <description>Yoshiki Fujiwara(藤原 善基)@AWS Community Builder: FSx for ONTAP の S3 Access Points に、AWS CLI・s5cmd・ rclone ・Mountpoint をつないで、何が通り、何が失敗するかを検証して3本に分けてまとめました。 NFS で使っているファイルを、S3 API のツールからも「コピーなし」で扱えます。ただしツールごとに、そのままではエラーになる場面があります。</description>
-      <pubDate>Sat, 26 Dec 2026 13:46:17 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/antiberial/status/2136820900507095241</guid>
+      <title>tmadoなる TUI ファイルマネージャー作ってます。 画像プレビュー、重複排除、sftp/ rclone /OneDriveのサポートが含まれています。 https://t.co/QmD9AXUEom https://t.co/sf19LAlgNL</title>
+      <link>https://x.com/okin_p/status/2136697503408169147</link>
+      <description>おきん@mi.okin-jp.net: tmadoなる TUI ファイルマネージャー作ってます。 画像プレビュー、重複排除、sftp/ rclone /OneDriveのサポートが含まれています。 https://t.co/QmD9AXUEom https://t.co/sf19LAlgNL</description>
+      <pubDate>Sat, 26 Dec 2026 05:35:57 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/okin_p/status/2136697503408169147</guid>
     </item>
     <item>
       <title>Rclone Cryptというものを知った</title>
