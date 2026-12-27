@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://x.com/joho_no_todai/status/2137066446786273385</guid>
     </item>
     <item>
+      <title>syncthing のportsが壊れてるな…</title>
+      <link>https://x.com/kaoriya/status/2137026027675406446</link>
+      <description>MURAOKA Taro: syncthing のportsが壊れてるな…</description>
+      <pubDate>Sun, 27 Dec 2026 03:21:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kaoriya/status/2137026027675406446</guid>
+    </item>
+    <item>
       <title>@mutsukitan GrapheneOS：KeePassDX Windows / Linux：KeePassXC iPhone：KeePassium データベース：共通のKDBX 同期： Syncthing またはNextcloud でいけませんかね？</title>
       <link>https://x.com/antesair7S/status/2136999658178416893</link>
       <description>ESTA: @mutsukitan GrapheneOS：KeePassDX Windows / Linux：KeePassXC iPhone：KeePassium データベース：共通のKDBX 同期： Syncthing またはNextcloud でいけませんかね？</description>
@@ -269,13 +276,6 @@
       <description>mmy: OpenBSD 8.0 は素の状態だと syncthing が too many open files のエラーを吐いて、OS 自体にもダメージが出てしまった。設定にあたり以下のサイトが参考になった &gt; Syncthing server setup on OpenBSD https://t.co/7m2NTTjQ76</description>
       <pubDate>Sat, 05 Dec 2026 17:14:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/mmy_/status/2129263035705651534</guid>
-    </item>
-    <item>
-      <title>自作のipadアプリがかなり混沌としてきたかもしれん もともとApple Pencilを使えるようにやったメモアプリだけど - 書類スキャン機能 - Hermesとのチャット機能 - Syncthing 連携 を実装しちゃった。めっちゃ便利</title>
-      <link>https://x.com/shiiiiii77777/status/2129201356129087517</link>
-      <description>shi.: 自作のipadアプリがかなり混沌としてきたかもしれん もともとApple Pencilを使えるようにやったメモアプリだけど - 書類スキャン機能 - Hermesとのチャット機能 - Syncthing 連携 を実装しちゃった。めっちゃ便利</description>
-      <pubDate>Sat, 05 Dec 2026 13:08:56 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shiiiiii77777/status/2129201356129087517</guid>
     </item>
   </channel>
 </rss>

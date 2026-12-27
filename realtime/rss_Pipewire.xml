@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/n4n44_paint/status/2136811512241254770</guid>
     </item>
     <item>
+      <title>あーLinuxでLE Audio使うなら Pipewire ですよね(大体標準はJackだったりPulseAudio)</title>
+      <link>https://x.com/_at_hash_per_/status/2136807701015625831</link>
+      <description>危機的利き手: あーLinuxでLE Audio使うなら Pipewire ですよね(大体標準はJackだったりPulseAudio)</description>
+      <pubDate>Sat, 26 Dec 2026 12:53:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_at_hash_per_/status/2136807701015625831</guid>
+    </item>
+    <item>
       <title>ここで言うオーディオサーバーってPulseAudioとか PipeWire とかそういうやつです。CoreAudioとか。</title>
       <link>https://x.com/moznion/status/2136710404462309535</link>
       <description>moznion: ここで言うオーディオサーバーってPulseAudioとか PipeWire とかそういうやつです。CoreAudioとか。</description>
@@ -136,13 +143,6 @@
       <description>常識想いビット@限界SE: そして、以下のコマンド実行後に、Bluetoothを再ペアリングすればOK systemctl --user restart wireplumber pipewire pipewire -pulse bluetooth</description>
       <pubDate>Sat, 28 Nov 2026 09:34:51 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/omoi_bit/status/2126610764278772132</guid>
-    </item>
-    <item>
-      <title>antix機で、zoomの音声やマイクが途切れる現象が発生。慣れているpavucontrolが使いたかったのでALSAからPluseAudioに変えようとしたがうまくいかない。最近は Pipewire とかになってるらしく、仕組みをよくしておらず断念。 もう少し調べないと https://t.co/aFPXapvMEK</title>
-      <link>https://x.com/okinawaubuntyu/status/2126294712961364147</link>
-      <description>沖縄ubun人: antix機で、zoomの音声やマイクが途切れる現象が発生。慣れているpavucontrolが使いたかったのでALSAからPluseAudioに変えようとしたがうまくいかない。最近は Pipewire とかになってるらしく、仕組みをよくしておらず断念。 もう少し調べないと https://t.co/aFPXapvMEK</description>
-      <pubDate>Fri, 27 Nov 2026 12:38:58 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/okinawaubuntyu/status/2126294712961364147</guid>
     </item>
   </channel>
 </rss>
