@@ -5,6 +5,41 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>新居にも WireGuard 置けば拠点間VPNできるな</title>
+      <link>https://x.com/kume_negitoro/status/2137623141631639665</link>
+      <description>雪ねぎまぐろ: 新居にも WireGuard 置けば拠点間VPNできるな</description>
+      <pubDate>Mon, 28 Dec 2026 18:54:06 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kume_negitoro/status/2137623141631639665</guid>
+    </item>
+    <item>
+      <title>Air5を WireGuard 母艦にしてみたけど具合良さそうね</title>
+      <link>https://x.com/kume_negitoro/status/2137622465862054155</link>
+      <description>雪ねぎまぐろ: Air5を WireGuard 母艦にしてみたけど具合良さそうね</description>
+      <pubDate>Mon, 28 Dec 2026 18:51:25 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kume_negitoro/status/2137622465862054155</guid>
+    </item>
+    <item>
+      <title>ローカルLLMも使ってるけどClaude含めクラウドLLMの利用料金が安すぎる wireguard 使ってVPSをVPNサーバ代わりに設定するの面倒くさいなとおもってたんだけど、claudeでほぼ作業完結してくれるんで30分もかからなかった。</title>
+      <link>https://x.com/Supernoob_Z/status/2137554576786288896</link>
+      <description>Zatuyou_A: ローカルLLMも使ってるけどClaude含めクラウドLLMの利用料金が安すぎる wireguard 使ってVPSをVPNサーバ代わりに設定するの面倒くさいなとおもってたんだけど、claudeでほぼ作業完結してくれるんで30分もかからなかった。</description>
+      <pubDate>Mon, 28 Dec 2026 14:21:39 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Supernoob_Z/status/2137554576786288896</guid>
+    </item>
+    <item>
+      <title>もう家のネットワークがぐちゃぐちゃでこんがらがった Wireguard が基本的に諸悪の根源</title>
+      <link>https://x.com/b4mboot/status/2137489564591927454</link>
+      <description>bamboo: もう家のネットワークがぐちゃぐちゃでこんがらがった Wireguard が基本的に諸悪の根源</description>
+      <pubDate>Mon, 28 Dec 2026 10:03:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/b4mboot/status/2137489564591927454</guid>
+    </item>
+    <item>
+      <title>CF Zero Trust便利だニャン♥してたけど無駄に折り返し通信したい（どこで使うんだ？）から WireGuard でもこさえるか</title>
+      <link>https://x.com/siba018/status/2137433247856648210</link>
+      <description>siba: CF Zero Trust便利だニャン♥してたけど無駄に折り返し通信したい（どこで使うんだ？）から WireGuard でもこさえるか</description>
+      <pubDate>Mon, 28 Dec 2026 06:19:32 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/siba018/status/2137433247856648210</guid>
+    </item>
+    <item>
       <title>wireguard で接続しようと思ったけどめんどくさかったんでとりあえずIPv6で接続した IPv6最高</title>
       <link>https://x.com/b3lyp_6/status/2137406614542192702</link>
       <description>新人Vtuber B3LYP: wireguard で接続しようと思ったけどめんどくさかったんでとりあえずIPv6で接続した IPv6最高</description>
@@ -38,13 +73,6 @@
       <description>うこう: noteに記事を公開しました。 『 WireGuard Easy と WireGuard の仕組み』 「サーバーレス」な VPN の正体と、実際の運用構成を整理しました。 https://t.co/ZMewohOeS5</description>
       <pubDate>Sun, 27 Dec 2026 07:08:26 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/nono_uko/status/2137083164292206743</guid>
-    </item>
-    <item>
-      <title>EasyTier：Rust + Tokio 寫的開源去中心化 Mesh VPN（15,989★／1,684 Fork，LGPL-3.0）。節點平等互聯、不需中心伺服器，想自架組網又不想被第三方控制平面的可以收： 1️⃣ 加密與協議：AES-GCM 或 WireGuard 加密防中間人；全鏈路零拷貝，支援 TCP／UDP／WSS／WG 2️⃣ NAT 穿透：支援 UDP＋IPv6 https://t.co/dCmKnTrbYS</title>
-      <link>https://x.com/xxxdemo9/status/2136918599637889327</link>
-      <description>Fellix 玩转AI: EasyTier：Rust + Tokio 寫的開源去中心化 Mesh VPN（15,989★／1,684 Fork，LGPL-3.0）。節點平等互聯、不需中心伺服器，想自架組網又不想被第三方控制平面的可以收： 1️⃣ 加密與協議：AES-GCM 或 WireGuard 加密防中間人；全鏈路零拷貝，支援 TCP／UDP／WSS／WG 2️⃣ NAT 穿透：支援 UDP＋IPv6 https://t.co/dCmKnTrbYS</description>
-      <pubDate>Sat, 26 Dec 2026 20:14:30 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/xxxdemo9/status/2136918599637889327</guid>
     </item>
     <item>
       <title>WireGuard でAsterisk経由で通話できる仕様よ</title>
@@ -248,34 +276,6 @@
       <description>そぷらのさん＠公開用 / RN:そぷらの: @stcatcom 今だったら Ryzen 5 とか Intel の第6-8世代 の CPU に DDR 4 で動作するちょっと性能良い PC 2台をルーターにして WireGuard の上で伝送してみるのも楽しそうかもしれないですねー と Interop とか JANOG とかでネタにして発表してもと思ったのは(ｵﾏｴﾀﾞｹﾀﾞﾖ</description>
       <pubDate>Mon, 21 Dec 2026 11:27:35 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ura_onarpos1125/status/2134974056478974362</guid>
-    </item>
-    <item>
-      <title>wireguard で go 本体にパッチ当ててる件を思い出した #aicoding</title>
-      <link>https://x.com/mtsmfm/status/2134962433898991814</link>
-      <description>まっちまー / Fumiaki MATSUSHIMA: wireguard で go 本体にパッチ当ててる件を思い出した #aicoding</description>
-      <pubDate>Mon, 21 Dec 2026 10:41:24 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/mtsmfm/status/2134962433898991814</guid>
-    </item>
-    <item>
-      <title>「 WireGuard 」は、設定する項目が少なく、プログラムも小さいVPNの方式。Linuxの中核部分（カーネル）に入っています。お互いの公開鍵を登録してつなぐ相手を決め、秘密鍵は自分の機械だけで使います。設定ファイルは通常/etc/ wireguard /に置き、wg-quickで接続し、wgで状態を見ます。 #LinuC #Linux https://t.co/so7oGRm24n</title>
-      <link>https://x.com/ikijimacom/status/2134831372242239873</link>
-      <description>Masaya Ashitani: 「 WireGuard 」は、設定する項目が少なく、プログラムも小さいVPNの方式。Linuxの中核部分（カーネル）に入っています。お互いの公開鍵を登録してつなぐ相手を決め、秘密鍵は自分の機械だけで使います。設定ファイルは通常/etc/ wireguard /に置き、wg-quickで接続し、wgで状態を見ます。 #LinuC #Linux https://t.co/so7oGRm24n</description>
-      <pubDate>Mon, 21 Dec 2026 02:00:37 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ikijimacom/status/2134831372242239873</guid>
-    </item>
-    <item>
-      <title>@igameta_vr うちは Wireguard だけ開けてWoL用のWebページ建ててる</title>
-      <link>https://x.com/Tayutafu_VRC/status/2134654160482320538</link>
-      <description>Tayu: @igameta_vr うちは Wireguard だけ開けてWoL用のWebページ建ててる</description>
-      <pubDate>Sun, 20 Dec 2026 14:16:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Tayutafu_VRC/status/2134654160482320538</guid>
-    </item>
-    <item>
-      <title>https://t.co/7Gmhp5Yh3n 一年の半分以上出張でフェイトラまでしてる僕の知見あげる❤ ・WoLのNAT超えがめんどいのでalexaおすすめ ・書いてないけどQuest3の Wireguard いれてフェイトラしてる ・Virtualhereでフルトラもいけそう https://t.co/gIJeNmQlgD</title>
-      <link>https://x.com/NEDO_JP/status/2134580126126121218</link>
-      <description>NEDO: https://t.co/7Gmhp5Yh3n 一年の半分以上出張でフェイトラまでしてる僕の知見あげる❤ ・WoLのNAT超えがめんどいのでalexaおすすめ ・書いてないけどQuest3の Wireguard いれてフェイトラしてる ・Virtualhereでフルトラもいけそう https://t.co/gIJeNmQlgD</description>
-      <pubDate>Sun, 20 Dec 2026 09:22:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NEDO_JP/status/2134580126126121218</guid>
     </item>
   </channel>
 </rss>

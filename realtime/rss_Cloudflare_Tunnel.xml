@@ -5,6 +5,41 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>GCEにHermes Agentをデプロイして、MacのHermes Desktopから Cloudflare Tunnel 経由で接続！ さらにT3 ConnectのMCPをつないだら、今度はGCE上のHermesからMacのT3 Codeに作業を頼めるようになった。嬉しい。</title>
+      <link>https://x.com/dev_whisper/status/2137598800550338998</link>
+      <description>松岡 | ソフトウェア開発: GCEにHermes Agentをデプロイして、MacのHermes Desktopから Cloudflare Tunnel 経由で接続！ さらにT3 ConnectのMCPをつないだら、今度はGCE上のHermesからMacのT3 Codeに作業を頼めるようになった。嬉しい。</description>
+      <pubDate>Mon, 28 Dec 2026 17:17:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/dev_whisper/status/2137598800550338998</guid>
+    </item>
+    <item>
+      <title>・WAFを迂回できる経路があったこと ・サーバー側の判断基準が甘かったこと の２つが問題。 → Cloudflareで公開するアプリ・システムには、 Cloudflare Tunnel を用いるべき、が教訓ですね。（社内ネットワーク内だけで動くシステム等は不要） https://t.co/Q8FzZGwvis</title>
+      <link>https://x.com/JamesSakam43572/status/2137570439497146379</link>
+      <description>James Sakamoto | AI Agent開発: ・WAFを迂回できる経路があったこと ・サーバー側の判断基準が甘かったこと の２つが問題。 → Cloudflareで公開するアプリ・システムには、 Cloudflare Tunnel を用いるべき、が教訓ですね。（社内ネットワーク内だけで動くシステム等は不要） https://t.co/Q8FzZGwvis</description>
+      <pubDate>Mon, 28 Dec 2026 15:24:41 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/JamesSakam43572/status/2137570439497146379</guid>
+    </item>
+    <item>
+      <title>・WAFを迂回できる経路があったこと ・サーバー側の判断基準が甘かったこと の２つが問題。 → Cloudflareで公開するアプリ・システムには、 Cloudflare Tunnel を用いること、が教訓ですね。（社内ネットワーク内だけで動くシステム等は不要） https://t.co/Q8FzZGwvis</title>
+      <link>https://x.com/JamesSakam43572/status/2137570325214986579</link>
+      <description>James Sakamoto | AI Agent開発: ・WAFを迂回できる経路があったこと ・サーバー側の判断基準が甘かったこと の２つが問題。 → Cloudflareで公開するアプリ・システムには、 Cloudflare Tunnel を用いること、が教訓ですね。（社内ネットワーク内だけで動くシステム等は不要） https://t.co/Q8FzZGwvis</description>
+      <pubDate>Mon, 28 Dec 2026 15:24:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/JamesSakam43572/status/2137570325214986579</guid>
+    </item>
+    <item>
+      <title>cloudflare tunnel でマイクラのws通せない問題の原因をしらべた 根本的な原因はマイクラ側が仕様に違反した実装をしてるせいでした；； https://t.co/VjQId5n9IL</title>
+      <link>https://x.com/Reto9900TN/status/2137532892465320396</link>
+      <description>RetoRuto9900K: cloudflare tunnel でマイクラのws通せない問題の原因をしらべた 根本的な原因はマイクラ側が仕様に違反した実装をしてるせいでした；； https://t.co/VjQId5n9IL</description>
+      <pubDate>Mon, 28 Dec 2026 12:55:29 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Reto9900TN/status/2137532892465320396</guid>
+    </item>
+    <item>
+      <title>63記事目 Cloudflare Tunnel でRDP接続をする方法、すぐ忘れる https://t.co/YdnPHhqotA #力強くアウトプットする日</title>
+      <link>https://x.com/fku_mnk/status/2137465129482813730</link>
+      <description>fkuMnk2 突如現わる―――――――――――――――――――――――――――――――――――🧄: 63記事目 Cloudflare Tunnel でRDP接続をする方法、すぐ忘れる https://t.co/YdnPHhqotA #力強くアウトプットする日</description>
+      <pubDate>Mon, 28 Dec 2026 08:26:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/fku_mnk/status/2137465129482813730</guid>
+    </item>
+    <item>
       <title>本日のタスク - Museからanima-cpuテスト（VM乗っ取れるとシャレにならんので使わない） - TTS高速化 - 会話エンジンの拡張 - Cloudflare Tunnel ＋Accessによる自宅PCのコマンドやAPI、m2mなどMuseから呼ぶ実験 - AWSの監査ログ審査と挙動不審検知のテスト -</title>
       <link>https://x.com/__snow_rabbit__/status/2137419949723549748</link>
       <description>ゆきうさぎ＠フリーのシステム屋: 本日のタスク - Museからanima-cpuテスト（VM乗っ取れるとシャレにならんので使わない） - TTS高速化 - 会話エンジンの拡張 - Cloudflare Tunnel ＋Accessによる自宅PCのコマンドやAPI、m2mなどMuseから呼ぶ実験 - AWSの監査ログ審査と挙動不審検知のテスト -</description>
@@ -241,41 +276,6 @@
       <description>ズボブベ＠Zubobube: Fluxerのセルフホスティングをお試しに自分用で建ててみた(個人ドメイン持て余してたし…) 経路が Cloudflare Tunnel で集約されるから容量が心配だけどまあ色々するならこれは中々便利かも https://t.co/XMCZyyBiCG</description>
       <pubDate>Thu, 17 Dec 2026 11:40:14 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ZUBO_BUBE/status/2133527688715591853</guid>
-    </item>
-    <item>
-      <title>Fluxerのボイチャはサーバー直接続だから Cloudflare Tunnel 使えないらしい 今の自宅はポート開放出来ないからボイチャ部分だけ実家鯖に飛ばすのが丸いんかなぁ</title>
-      <link>https://x.com/PentiumG6400/status/2133377695430185196</link>
-      <description>Lomlia: Fluxerのボイチャはサーバー直接続だから Cloudflare Tunnel 使えないらしい 今の自宅はポート開放出来ないからボイチャ部分だけ実家鯖に飛ばすのが丸いんかなぁ</description>
-      <pubDate>Thu, 17 Dec 2026 01:44:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/PentiumG6400/status/2133377695430185196</guid>
-    </item>
-    <item>
-      <title>VPNアプリを入れずに独自ドメインで繋ぎたいときは、NousResearch開発メンバー（@mark_s）の英語デモ動画の手順を日本語4ステップにまとめた図を見て。 Cloudflare Tunnel の接続とAES-256-GCM暗号化通知の設定までこれだけで全体像がつかめる https://t.co/PTQJQeUi0G https://t.co/8nrKcoc742</title>
-      <link>https://x.com/sora_biz/status/2133346970613993621</link>
-      <description>そら: VPNアプリを入れずに独自ドメインで繋ぎたいときは、NousResearch開発メンバー（@mark_s）の英語デモ動画の手順を日本語4ステップにまとめた図を見て。 Cloudflare Tunnel の接続とAES-256-GCM暗号化通知の設定までこれだけで全体像がつかめる https://t.co/PTQJQeUi0G https://t.co/8nrKcoc742</description>
-      <pubDate>Wed, 16 Dec 2026 23:42:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sora_biz/status/2133346970613993621</guid>
-    </item>
-    <item>
-      <title>ついにHermes Agentが、iPhone、iPad、Android向けの公式アプリを出したー！ 自分のPCにつなぐときは常時起動とトンネルが必要⚠️ 家のPCで動かす場合、スマホからつなぐ条件がある ・PC側のHermesを常に動かしておく ・Tailscale Serveか Cloudflare Tunnel 経由で接続する https://t.co/OyjhSTPyup</title>
-      <link>https://x.com/natsume_aurlia/status/2133278316018987092</link>
-      <description>棗（なつめ）@フリーランス: ついにHermes Agentが、iPhone、iPad、Android向けの公式アプリを出したー！ 自分のPCにつなぐときは常時起動とトンネルが必要⚠️ 家のPCで動かす場合、スマホからつなぐ条件がある ・PC側のHermesを常に動かしておく ・Tailscale Serveか Cloudflare Tunnel 経由で接続する https://t.co/OyjhSTPyup</description>
-      <pubDate>Wed, 16 Dec 2026 19:09:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/natsume_aurlia/status/2133278316018987092</guid>
-    </item>
-    <item>
-      <title>📝 ブログを更新しました「 Cloudflare Tunnel でPHPのUVが1になる原因と対策｜実IP取得の注意点」 Cloudflare Tunnel 導入後、自作のPHPアクセス解析でユニーク訪問者（UV）が1人になり回遊数… #Cloudflare #CloudflareTunnel https://t.co/SF8Eo8ay4x</title>
-      <link>https://x.com/nuns_hanne/status/2133099727205855254</link>
-      <description>✞ アンネ: 📝 ブログを更新しました「 Cloudflare Tunnel でPHPのUVが1になる原因と対策｜実IP取得の注意点」 Cloudflare Tunnel 導入後、自作のPHPアクセス解析でユニーク訪問者（UV）が1人になり回遊数… #Cloudflare #CloudflareTunnel https://t.co/SF8Eo8ay4x</description>
-      <pubDate>Wed, 16 Dec 2026 07:19:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/nuns_hanne/status/2133099727205855254</guid>
-    </item>
-    <item>
-      <title>@duxca &gt; 謎の技術 引用あざますw cloudflare tunnel はtsと違って公開ホスト宛にインターネット越し(正確にはAS13335内)ですよね？TailscaleみたくMeshできないか画策しているところでして。(tun権限がないですね)</title>
-      <link>https://x.com/shibanyan_1/status/2133069660094623896</link>
-      <description>しばにゃん: @duxca &gt; 謎の技術 引用あざますw cloudflare tunnel はtsと違って公開ホスト宛にインターネット越し(正確にはAS13335内)ですよね？TailscaleみたくMeshできないか画策しているところでして。(tun権限がないですね)</description>
-      <pubDate>Wed, 16 Dec 2026 05:20:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shibanyan_1/status/2133069660094623896</guid>
     </item>
   </channel>
 </rss>
