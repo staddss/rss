@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>wireguard で接続しようと思ったけどめんどくさかったんでとりあえずIPv6で接続した IPv6最高</title>
+      <link>https://x.com/b3lyp_6/status/2137406614542192702</link>
+      <description>新人Vtuber B3LYP: wireguard で接続しようと思ったけどめんどくさかったんでとりあえずIPv6で接続した IPv6最高</description>
+      <pubDate>Mon, 28 Dec 2026 04:33:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/b3lyp_6/status/2137406614542192702</guid>
+    </item>
+    <item>
+      <title>家の外からアクセスする用の wireguard に繋げばいいけど釈然としないな</title>
+      <link>https://x.com/b3lyp_6/status/2137404408124371079</link>
+      <description>新人Vtuber B3LYP: 家の外からアクセスする用の wireguard に繋げばいいけど釈然としないな</description>
+      <pubDate>Mon, 28 Dec 2026 04:24:56 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/b3lyp_6/status/2137404408124371079</guid>
+    </item>
+    <item>
+      <title>wireguard で外出先からも接続できるraspberry piにhledgerを導入したらとんでもなく便利になった。 外出先からの記帳、台帳の確認がとっても簡単にできる。はやくこれに気づくべきだった。</title>
+      <link>https://x.com/3Mr3E4g2fIorMuh/status/2137385890242798081</link>
+      <description>どっぴい: wireguard で外出先からも接続できるraspberry piにhledgerを導入したらとんでもなく便利になった。 外出先からの記帳、台帳の確認がとっても簡単にできる。はやくこれに気づくべきだった。</description>
+      <pubDate>Mon, 28 Dec 2026 03:11:21 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/3Mr3E4g2fIorMuh/status/2137385890242798081</guid>
+    </item>
+    <item>
       <title>WireGuard とNASめっちゃ便利… 仕事用のデータ忘れたけどなんとかなったー！</title>
       <link>https://x.com/3upHiro/status/2137140131362713636</link>
       <description>みかみ🐕: WireGuard とNASめっちゃ便利… 仕事用のデータ忘れたけどなんとかなったー！</description>
@@ -255,27 +276,6 @@
       <description>NEDO: https://t.co/7Gmhp5Yh3n 一年の半分以上出張でフェイトラまでしてる僕の知見あげる❤ ・WoLのNAT超えがめんどいのでalexaおすすめ ・書いてないけどQuest3の Wireguard いれてフェイトラしてる ・Virtualhereでフルトラもいけそう https://t.co/gIJeNmQlgD</description>
       <pubDate>Sun, 20 Dec 2026 09:22:15 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NEDO_JP/status/2134580126126121218</guid>
-    </item>
-    <item>
-      <title>自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「Cloudflare Tunnel」と、高速で自宅LAN丸ごと繋げる「 WireGuard 」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</title>
-      <link>https://x.com/Red_Structure/status/2134570719963156525</link>
-      <description>Red Structure: 自宅サーバーを外から使うとき、ルーターのポート開放は本当に必要か？ ポート開放ゼロ＋MFAでWebアプリを守る「Cloudflare Tunnel」と、高速で自宅LAN丸ごと繋げる「 WireGuard 」。 Raspberry Pi 5での使い分けと必須の硬化手順を図解にまとめた。 https://t.co/TlExX7KOhb</description>
-      <pubDate>Sun, 20 Dec 2026 08:44:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Red_Structure/status/2134570719963156525</guid>
-    </item>
-    <item>
-      <title>WoLは wireguard とかのVPNだと直接送れないのとVPNが死んだ時に使えるからアリか</title>
-      <link>https://x.com/sora_suke_beta/status/2134485992933671028</link>
-      <description>凍結されたソラスケ: WoLは wireguard とかのVPNだと直接送れないのとVPNが死んだ時に使えるからアリか</description>
-      <pubDate>Sun, 20 Dec 2026 03:08:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sora_suke_beta/status/2134485992933671028</guid>
-    </item>
-    <item>
-      <title>普段開発をレンタルサーバー上で行ってて、 wireguard 接続にして外出先でもやってます。 mac studioみたいな高級機材を持ってたら、それで24時間ぶん回せばいいんだろうけど、持たぬ勢ってどういう環境で開発してるんだろう…。</title>
-      <link>https://x.com/sakura_oikaze/status/2134233993088565596</link>
-      <description>Sakuraguchi Ryuya: 普段開発をレンタルサーバー上で行ってて、 wireguard 接続にして外出先でもやってます。 mac studioみたいな高級機材を持ってたら、それで24時間ぶん回せばいいんだろうけど、持たぬ勢ってどういう環境で開発してるんだろう…。</description>
-      <pubDate>Sat, 19 Dec 2026 10:26:50 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/sakura_oikaze/status/2134233993088565596</guid>
     </item>
   </channel>
 </rss>
