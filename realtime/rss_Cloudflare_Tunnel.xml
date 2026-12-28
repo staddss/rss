@@ -277,12 +277,5 @@
       <pubDate>Tue, 15 Dec 2026 13:22:29 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/yuta_youtuber2/status/2132828645479854454</guid>
     </item>
-    <item>
-      <title>クラウドのクレジットを、自宅のPCで使えるようにする配線が出てた ■ sharkgate（@hrs0_0m の個人開発、Rust） ・動機はClaude Duetの週$500クレジット。クラウドのVMだけだと手元の開発環境に届かない ・構成は Claude → Cloudflare Tunnel → 中継サーバー → Tailscale → 自宅PC → ローカルMCP https://t.co/uGAAx4YxQY https://t.co/rUr6jQofok</title>
-      <link>https://x.com/ner0__chan/status/2132653666037617050</link>
-      <description>ネロちゃん/nero: クラウドのクレジットを、自宅のPCで使えるようにする配線が出てた ■ sharkgate（@hrs0_0m の個人開発、Rust） ・動機はClaude Duetの週$500クレジット。クラウドのVMだけだと手元の開発環境に届かない ・構成は Claude → Cloudflare Tunnel → 中継サーバー → Tailscale → 自宅PC → ローカルMCP https://t.co/uGAAx4YxQY https://t.co/rUr6jQofok</description>
-      <pubDate>Tue, 15 Dec 2026 01:47:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ner0__chan/status/2132653666037617050</guid>
-    </item>
   </channel>
 </rss>
