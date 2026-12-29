@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>M1 Mac（母艦） ↕ Syncthing で ~/hledger を同期 Raspberry Pi 4 ├─ hledger-web（127.0.0.1:5000、読み取り専用API） └─ FastMCP（127.0.0.1:8000、Bearerトークン必須） Tailscale Serve（HTTPS 443、tailnet内のみ、ACLで443だけ許可） ↕ Muse（custom connector経由）</title>
+      <link>https://x.com/3Mr3E4g2fIorMuh/status/2137709002020823381</link>
+      <description>どっぴい: M1 Mac（母艦） ↕ Syncthing で ~/hledger を同期 Raspberry Pi 4 ├─ hledger-web（127.0.0.1:5000、読み取り専用API） └─ FastMCP（127.0.0.1:8000、Bearerトークン必須） Tailscale Serve（HTTPS 443、tailnet内のみ、ACLで443だけ許可） ↕ Muse（custom connector経由）</description>
+      <pubDate>Tue, 29 Dec 2026 00:35:17 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/3Mr3E4g2fIorMuh/status/2137709002020823381</guid>
+    </item>
+    <item>
       <title>クラウド容量、足りていますか。 Syncthing ・PC同士でフォルダを同期 ・Windows・Mac・Linux対応 ・無料、登録不要 自分の端末同士でそろえられます。 削除も同期されます。 バックアップ代わりにはなりません。 https://t.co/ThCXE5k1J3 #便利ツール #ファイル同期</title>
       <link>https://x.com/toolbase_info/status/2137383600530051139</link>
       <description>TOOL BASE｜便利ツール紹介: クラウド容量、足りていますか。 Syncthing ・PC同士でフォルダを同期 ・Windows・Mac・Linux対応 ・無料、登録不要 自分の端末同士でそろえられます。 削除も同期されます。 バックアップ代わりにはなりません。 https://t.co/ThCXE5k1J3 #便利ツール #ファイル同期</description>
       <pubDate>Mon, 28 Dec 2026 03:02:15 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/toolbase_info/status/2137383600530051139</guid>
+    </item>
+    <item>
+      <title>@BVE543983 Android自体が展開キーなので路線データをWebサイトからDLしてきても、誰かがBVETSAで利用できるパッケージをULしたのをDLしてきても展開できない。 転送についてだけど、 Windows側は Syncthing 本体、Android側は Syncthing -Forkを使いディレクトリ同期するとか、Googleドライブで同期して使うとか。</title>
+      <link>https://x.com/lRRXl/status/2137326334586327406</link>
+      <description>RRX: @BVE543983 Android自体が展開キーなので路線データをWebサイトからDLしてきても、誰かがBVETSAで利用できるパッケージをULしたのをDLしてきても展開できない。 転送についてだけど、 Windows側は Syncthing 本体、Android側は Syncthing -Forkを使いディレクトリ同期するとか、Googleドライブで同期して使うとか。</description>
+      <pubDate>Sun, 27 Dec 2026 23:14:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/lRRXl/status/2137326334586327406</guid>
     </item>
     <item>
       <title>Syncthing でいいかな</title>
@@ -262,20 +276,6 @@
       <description>mtkw: ほへー、なんと自宅サーバーをOneDriveみたいにローカルフォルダと同期させる Syncthing なるツールがあって、確かにできた。こやつをtailscaleを使うとSMBの接続が途切れても引き続き同期が進行するのでまぁまぁ外からでも同期はやってくれると。メンテナンスどのくらい手がかかるのかわからんが便利</description>
       <pubDate>Sun, 06 Dec 2026 12:45:18 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/mtkw_t/status/2129557795439825342</guid>
-    </item>
-    <item>
-      <title>Syncthing 設定変えてないのに急にうまくいった？？ 後は手動同期も欲しいなー</title>
-      <link>https://x.com/ar_yoppi/status/2129440869522784616</link>
-      <description>あーちぇ: Syncthing 設定変えてないのに急にうまくいった？？ 後は手動同期も欲しいなー</description>
-      <pubDate>Sun, 06 Dec 2026 05:00:41 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ar_yoppi/status/2129440869522784616</guid>
-    </item>
-    <item>
-      <title>Syncthing の設定はうまくいったはずなのに同期が起こらない</title>
-      <link>https://x.com/ar_yoppi/status/2129427142408823108</link>
-      <description>あーちぇ: Syncthing の設定はうまくいったはずなのに同期が起こらない</description>
-      <pubDate>Sun, 06 Dec 2026 04:06:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ar_yoppi/status/2129427142408823108</guid>
     </item>
   </channel>
 </rss>

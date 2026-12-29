@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Codespaces%22</link>
     <description>Latest search results for '"Codespaces"' on Yahoo! Realtime Search</description>
     <item>
+      <title>GitHubで面白そうなOSSを見つけても、毎回環境構築の時点で心が折れる。 ちょっと試したいだけなのに、気づいたら1時間もPythonのバージョンと格闘してる。 そんなときはGitHub Codespaces を使って、環境構築ごとMuseに丸投げすればいい。 ・CPU 2コア ・メモリ8GB ・ディスク容量32GB</title>
+      <link>https://x.com/kei_to_tab/status/2137482689154519436</link>
+      <description>けい: GitHubで面白そうなOSSを見つけても、毎回環境構築の時点で心が折れる。 ちょっと試したいだけなのに、気づいたら1時間もPythonのバージョンと格闘してる。 そんなときはGitHub Codespaces を使って、環境構築ごとMuseに丸投げすればいい。 ・CPU 2コア ・メモリ8GB ・ディスク容量32GB</description>
+      <pubDate>Mon, 28 Dec 2026 09:36:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kei_to_tab/status/2137482689154519436</guid>
+    </item>
+    <item>
       <title>OrcaからGitHub Codespaces を立ち上げたり削除できるツールを作りました。使っていただけると嬉しいです ほんとはissueとかprとかからワークスペースを作る段階で環境も展開できるとよかったんだけど、そこまではできませんでした https://t.co/mi56aGQ0K2</title>
       <link>https://x.com/otakakr/status/2136843677503009199</link>
       <description>Akira Otaka: OrcaからGitHub Codespaces を立ち上げたり削除できるツールを作りました。使っていただけると嬉しいです ほんとはissueとかprとかからワークスペースを作る段階で環境も展開できるとよかったんだけど、そこまではできませんでした https://t.co/mi56aGQ0K2</description>
@@ -269,13 +276,6 @@
       <description>EngiNear: 【新着記事】クラウドIDE徹底比較：GitHub Codespaces ・Gitpod・AWS Cloud9 の最適な選び方と導入手順（PoCテンプレ付き） https://t.co/tNO7IXlaeA #エンジニア #ChatGPT #AI</description>
       <pubDate>Tue, 01 Dec 2026 00:06:39 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NearEngi/status/2127554937076711915</guid>
-    </item>
-    <item>
-      <title>【新着記事】結論先出し：どのクラウドIDEを選ぶべきか — GitHub Codespaces / Gitpod / AWS Cloud9 の比較と導入手順 https://t.co/QvOffIojKP #エンジニア #ChatGPT #AI</title>
-      <link>https://x.com/NearEngi/status/2127193721938510204</link>
-      <description>EngiNear: 【新着記事】結論先出し：どのクラウドIDEを選ぶべきか — GitHub Codespaces / Gitpod / AWS Cloud9 の比較と導入手順 https://t.co/QvOffIojKP #エンジニア #ChatGPT #AI</description>
-      <pubDate>Mon, 30 Nov 2026 00:11:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NearEngi/status/2127193721938510204</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@takahoyo wireguard は対量子暗号使えんので、秘匿通信向けではない</title>
+      <link>https://x.com/VPN4/status/2137725367393927467</link>
+      <description>VPN: @takahoyo wireguard は対量子暗号使えんので、秘匿通信向けではない</description>
+      <pubDate>Tue, 29 Dec 2026 01:40:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/VPN4/status/2137725367393927467</guid>
+    </item>
+    <item>
+      <title>小学校1年生のPC学習用に安いchromebookを調達した。AmazonでLenovoの11インチのめもり8GBが5.3万円だったので。 wireguard 入れてdnsサーバはどこにいても自宅のasguard home強制子供用フィルタリング。宅内ではiPhoneと違ってssidごとにオンデマンド切り替えできないので、接続先ddnsをヘアピンnat。</title>
+      <link>https://x.com/VA2018AV/status/2137722050144092203</link>
+      <description>WAW: 小学校1年生のPC学習用に安いchromebookを調達した。AmazonでLenovoの11インチのめもり8GBが5.3万円だったので。 wireguard 入れてdnsサーバはどこにいても自宅のasguard home強制子供用フィルタリング。宅内ではiPhoneと違ってssidごとにオンデマンド切り替えできないので、接続先ddnsをヘアピンnat。</description>
+      <pubDate>Tue, 29 Dec 2026 01:27:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/VA2018AV/status/2137722050144092203</guid>
+    </item>
+    <item>
       <title>新居にも WireGuard 置けば拠点間VPNできるな</title>
       <link>https://x.com/kume_negitoro/status/2137623141631639665</link>
       <description>雪ねぎまぐろ: 新居にも WireGuard 置けば拠点間VPNできるな</description>
@@ -262,20 +276,6 @@
       <description>shumaikun0716: Qiitaに色々備忘録書かないとなぁ…BIRDでのprepend, preferenceでの調整とか。bogon経路の拒否とか。 あとは暗号化方式のパフォーマンスとか汎用性も。色々やったが Wireguard が1番何も考えんでいいから楽ではある。その次はネイティブ接続。TCP-AOとかIPSecでの暗号化も悪くはないがGREはガチでカス。</description>
       <pubDate>Mon, 21 Dec 2026 14:55:20 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/shumaikun0716/status/2135026338088308935</guid>
-    </item>
-    <item>
-      <title>ローカルPC ↓ インターネット（ WireGuard ） FW(OPNSence) ↓ インターネット（IPSec） ルータ(Yamaha) ↓ LAN リモートPC</title>
-      <link>https://x.com/suyaniki/status/2134984436429316211</link>
-      <description>( ˘ω˘)ｽﾔﾆｷ: ローカルPC ↓ インターネット（ WireGuard ） FW(OPNSence) ↓ インターネット（IPSec） ルータ(Yamaha) ↓ LAN リモートPC</description>
-      <pubDate>Mon, 21 Dec 2026 12:08:50 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/suyaniki/status/2134984436429316211</guid>
-    </item>
-    <item>
-      <title>@stcatcom 今だったら Ryzen 5 とか Intel の第6-8世代 の CPU に DDR 4 で動作するちょっと性能良い PC 2台をルーターにして WireGuard の上で伝送してみるのも楽しそうかもしれないですねー と Interop とか JANOG とかでネタにして発表してもと思ったのは(ｵﾏｴﾀﾞｹﾀﾞﾖ</title>
-      <link>https://x.com/ura_onarpos1125/status/2134974056478974362</link>
-      <description>そぷらのさん＠公開用 / RN:そぷらの: @stcatcom 今だったら Ryzen 5 とか Intel の第6-8世代 の CPU に DDR 4 で動作するちょっと性能良い PC 2台をルーターにして WireGuard の上で伝送してみるのも楽しそうかもしれないですねー と Interop とか JANOG とかでネタにして発表してもと思ったのは(ｵﾏｴﾀﾞｹﾀﾞﾖ</description>
-      <pubDate>Mon, 21 Dec 2026 11:27:35 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ura_onarpos1125/status/2134974056478974362</guid>
     </item>
   </channel>
 </rss>
