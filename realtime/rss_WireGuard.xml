@@ -5,6 +5,34 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>うーむ、opnsenseの運用がうまくいかない… wireguard も微妙な動作するし、bgpdはすぐエラー吐くし… やっぱOpenWrtに乗り換えか…？ でも前にベアメタルインスコしたときConnect-Xのドライバがうまく当たんなくて崩壊したんだよなぁ なやみ</title>
+      <link>https://x.com/JJ1NIU/status/2137953397605298620</link>
+      <description>JJ1NIU/1: うーむ、opnsenseの運用がうまくいかない… wireguard も微妙な動作するし、bgpdはすぐエラー吐くし… やっぱOpenWrtに乗り換えか…？ でも前にベアメタルインスコしたときConnect-Xのドライバがうまく当たんなくて崩壊したんだよなぁ なやみ</description>
+      <pubDate>Tue, 29 Dec 2026 16:46:25 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/JJ1NIU/status/2137953397605298620</guid>
+    </item>
+    <item>
+      <title>@sinhs5858 WireGuard は使える？ 日本の家庭用IPにアクセスするために</title>
+      <link>https://x.com/kixyami112/status/2137879212027785670</link>
+      <description>きゃみ: @sinhs5858 WireGuard は使える？ 日本の家庭用IPにアクセスするために</description>
+      <pubDate>Tue, 29 Dec 2026 11:51:38 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kixyami112/status/2137879212027785670</guid>
+    </item>
+    <item>
+      <title>OpenWrt をいじって RDP をルーター間で送信する方法を確立しました、電源が入っていれば遠隔操作で行けますね・・・ 無論剥き出しでは使わず、 WireGuard 経由で使う予定です（画像の編集に使う形）</title>
+      <link>https://x.com/asatuki_world/status/2137866509062136002</link>
+      <description>あさつき: OpenWrt をいじって RDP をルーター間で送信する方法を確立しました、電源が入っていれば遠隔操作で行けますね・・・ 無論剥き出しでは使わず、 WireGuard 経由で使う予定です（画像の編集に使う形）</description>
+      <pubDate>Tue, 29 Dec 2026 11:01:10 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2137866509062136002</guid>
+    </item>
+    <item>
+      <title>自宅に戻ってデータを一時領域に移動中、WinSCP 経由でデータを上げています 外で WireGuard を使ったところ約１[MB/s] 出ていました コミケの中ではコマ落ちしていても遠隔操作（Youtube の閲覧）が出来たため、ファイルの轉送は課題がありますね（これでも速くなった認識）</title>
+      <link>https://x.com/asatuki_world/status/2137850026995114483</link>
+      <description>あさつき: 自宅に戻ってデータを一時領域に移動中、WinSCP 経由でデータを上げています 外で WireGuard を使ったところ約１[MB/s] 出ていました コミケの中ではコマ落ちしていても遠隔操作（Youtube の閲覧）が出来たため、ファイルの轉送は課題がありますね（これでも速くなった認識）</description>
+      <pubDate>Tue, 29 Dec 2026 09:55:40 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2137850026995114483</guid>
+    </item>
+    <item>
       <title>中学校の頃に親に隠れて布団のなかで Wireguard (年齢制限対策)でMacにGhosttyでSSHしてOpencodeでuncensored Deepseek使って脆弱性調査してたなあ〜 https://t.co/Y5x6lWwhAl</title>
       <link>https://x.com/HarukaKayaDev/status/2137827522641580141</link>
       <description>Haruka Kaya: 中学校の頃に親に隠れて布団のなかで Wireguard (年齢制限対策)でMacにGhosttyでSSHしてOpencodeでuncensored Deepseek使って脆弱性調査してたなあ〜 https://t.co/Y5x6lWwhAl</description>
@@ -61,6 +89,13 @@
       <guid isPermaLink="true">https://x.com/Supernoob_Z/status/2137554576786288896</guid>
     </item>
     <item>
+      <title>安全なVPNネットワークを簡単に構築できる「Tailscale」の仕組みとは - GIGAZINE https://t.co/quhRRwud5f 公式ブログの和訳記事ぽい。 Tailscale自体は調整サーバのみ提供、端末同士は WireGuard を使ったP2P通信しているので高速ということで理解した。 https://t.co/OCGxi9GU3T</title>
+      <link>https://x.com/takahoyo/status/2137537266553893175</link>
+      <description>ほよたか: 安全なVPNネットワークを簡単に構築できる「Tailscale」の仕組みとは - GIGAZINE https://t.co/quhRRwud5f 公式ブログの和訳記事ぽい。 Tailscale自体は調整サーバのみ提供、端末同士は WireGuard を使ったP2P通信しているので高速ということで理解した。 https://t.co/OCGxi9GU3T</description>
+      <pubDate>Mon, 28 Dec 2026 13:12:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/takahoyo/status/2137537266553893175</guid>
+    </item>
+    <item>
       <title>もう家のネットワークがぐちゃぐちゃでこんがらがった Wireguard が基本的に諸悪の根源</title>
       <link>https://x.com/b4mboot/status/2137489564591927454</link>
       <description>bamboo: もう家のネットワークがぐちゃぐちゃでこんがらがった Wireguard が基本的に諸悪の根源</description>
@@ -87,13 +122,6 @@
       <description>新人Vtuber B3LYP: 家の外からアクセスする用の wireguard に繋げばいいけど釈然としないな</description>
       <pubDate>Mon, 28 Dec 2026 04:24:56 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/b3lyp_6/status/2137404408124371079</guid>
-    </item>
-    <item>
-      <title>wireguard で外出先からも接続できるraspberry piにhledgerを導入したらとんでもなく便利になった。 外出先からの記帳、台帳の確認がとっても簡単にできる。はやくこれに気づくべきだった。</title>
-      <link>https://x.com/3Mr3E4g2fIorMuh/status/2137385890242798081</link>
-      <description>どっぴい: wireguard で外出先からも接続できるraspberry piにhledgerを導入したらとんでもなく便利になった。 外出先からの記帳、台帳の確認がとっても簡単にできる。はやくこれに気づくべきだった。</description>
-      <pubDate>Mon, 28 Dec 2026 03:11:21 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/3Mr3E4g2fIorMuh/status/2137385890242798081</guid>
     </item>
     <item>
       <title>WireGuard とNASめっちゃ便利… 仕事用のデータ忘れたけどなんとかなったー！</title>
@@ -248,34 +276,6 @@
       <description>キルスッチGeminiと暮らすメモ: スマホから電源オフの自宅PCを起こしてAntigravityを使うまでを書きました。 Wake on LAN、 WireGuard 、Chromeリモートデスクトップを組み合わせて、v6プラスのポート制限でも詰まった話です。 出先から自宅PC、どう使ってますか？ https://t.co/Ws05yaUm6m</description>
       <pubDate>Wed, 23 Dec 2026 09:24:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kirusuttann/status/2135667738454499387</guid>
-    </item>
-    <item>
-      <title>いい加減 wireGuard に引っ越しした</title>
-      <link>https://x.com/seki0913/status/2135663224414769273</link>
-      <description>せっきー！: いい加減 wireGuard に引っ越しした</description>
-      <pubDate>Wed, 23 Dec 2026 09:06:06 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/seki0913/status/2135663224414769273</guid>
-    </item>
-    <item>
-      <title>🎅N.F.Laboratories Advent Calendar 2026🎄 12月23日の記事を公開しました！ 「 WireGuard を使ったMulti-hop VPNの検証」 https://t.co/VPEj544FwI #AdventCalendar</title>
-      <link>https://x.com/NFLaboratories/status/2135573610685505910</link>
-      <description>エヌ・エフ・ラボラトリーズ: 🎅N.F.Laboratories Advent Calendar 2026🎄 12月23日の記事を公開しました！ 「 WireGuard を使ったMulti-hop VPNの検証」 https://t.co/VPEj544FwI #AdventCalendar</description>
-      <pubDate>Wed, 23 Dec 2026 03:10:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NFLaboratories/status/2135573610685505910</guid>
-    </item>
-    <item>
-      <title>ChromeOSのベータチャンネルにM160が降ってきた。 Chromeのメニュー刷新、検索窓と項目追加。下の方どれが何か分からん。 デフォルト検索エンジンの選択肢が爆増した。 タブ右クリックにタブにフォーカスが追加。 croshから wireguard コマンドが消えたけど画面側で設定できるからお役御免なだけかな。 https://t.co/3Zwy5YiyTU</title>
-      <link>https://x.com/staddss/status/2135321792059453872</link>
-      <description>ハタナカ: ChromeOSのベータチャンネルにM160が降ってきた。 Chromeのメニュー刷新、検索窓と項目追加。下の方どれが何か分からん。 デフォルト検索エンジンの選択肢が爆増した。 タブ右クリックにタブにフォーカスが追加。 croshから wireguard コマンドが消えたけど画面側で設定できるからお役御免なだけかな。 https://t.co/3Zwy5YiyTU</description>
-      <pubDate>Tue, 22 Dec 2026 10:29:22 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/staddss/status/2135321792059453872</guid>
-    </item>
-    <item>
-      <title>@Nori0819 そこは確かに好みが分かれるところですね。 1280はRFC 8200のIPv6最小MTUに合わせた安全側のデフォルトで、 WireGuard ヘッダー込みでも1360Bに収まり経路を選ばず通す設計です。 OS側やTS_DEBUG_MTUで変更はできますが、通常設定項目にない点は割り切りですね。</title>
-      <link>https://x.com/takehora/status/2135266557391749444</link>
-      <description>Yoichiro Takehora (竹洞 陽一郎) | 株式会社Spelldata: @Nori0819 そこは確かに好みが分かれるところですね。 1280はRFC 8200のIPv6最小MTUに合わせた安全側のデフォルトで、 WireGuard ヘッダー込みでも1360Bに収まり経路を選ばず通す設計です。 OS側やTS_DEBUG_MTUで変更はできますが、通常設定項目にない点は割り切りですね。</description>
-      <pubDate>Tue, 22 Dec 2026 06:49:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/takehora/status/2135266557391749444</guid>
     </item>
   </channel>
 </rss>
