@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>3/5 對外連線 / Public endpoint VM 沒開放 80/443，我們用自己的網域加 Cloudflare Tunnel 解決。 No inbound 80/443 on the VM, so we used our own domain with a Cloudflare Tunnel .</title>
+      <link>https://x.com/tratw88/status/2137758854104424700</link>
+      <description>TtRA: 3/5 對外連線 / Public endpoint VM 沒開放 80/443，我們用自己的網域加 Cloudflare Tunnel 解決。 No inbound 80/443 on the VM, so we used our own domain with a Cloudflare Tunnel .</description>
+      <pubDate>Tue, 29 Dec 2026 03:53:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tratw88/status/2137758854104424700</guid>
+    </item>
+    <item>
+      <title>【ヤバスギWebhookの取り扱い方メモ】 まずWebhookに対応するには公開されたURLを持つサーバーが必要 ご家庭のPCをそんな状態にしたらヤバすぎる そこでサーバーを借りるというやり方の他、 Cloudflare Tunnel を導入するという方法がある</title>
+      <link>https://x.com/Studio_BUKIYA/status/2137655876781793530</link>
+      <description>株式会社スタジオ武器屋: 【ヤバスギWebhookの取り扱い方メモ】 まずWebhookに対応するには公開されたURLを持つサーバーが必要 ご家庭のPCをそんな状態にしたらヤバすぎる そこでサーバーを借りるというやり方の他、 Cloudflare Tunnel を導入するという方法がある</description>
+      <pubDate>Mon, 28 Dec 2026 21:04:11 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Studio_BUKIYA/status/2137655876781793530</guid>
+    </item>
+    <item>
       <title>GCEにHermes Agentをデプロイして、MacのHermes Desktopから Cloudflare Tunnel 経由で接続！ さらにT3 ConnectのMCPをつないだら、今度はGCE上のHermesからMacのT3 Codeに作業を頼めるようになった。嬉しい。</title>
       <link>https://x.com/dev_whisper/status/2137598800550338998</link>
       <description>松岡 | ソフトウェア開発: GCEにHermes Agentをデプロイして、MacのHermes Desktopから Cloudflare Tunnel 経由で接続！ さらにT3 ConnectのMCPをつないだら、今度はGCE上のHermesからMacのT3 Codeに作業を頼めるようになった。嬉しい。</description>
@@ -262,20 +276,6 @@
       <description>おかけん太郎右衛門督: 自宅サーバー稼働させ始めて開発もできるようになった ただ自宅ネットワークがくそなので、ちょっとした切断とかでsshが切れちゃう 今は cloudflare tunnel だけだけど、meshも使うようにするとか考えないとしばらくは快適開発ライフにならなさそう。 あとmoshとかね……</description>
       <pubDate>Thu, 17 Dec 2026 16:25:47 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/okaken_taro/status/2133599548300009644</guid>
-    </item>
-    <item>
-      <title>Hermes mobileがリリースされたので無料VPS上でセルフホスティングして。 Cloudflare Tunnel 経由で接続しました。 https://t.co/EC7yDpBO0O</title>
-      <link>https://x.com/core_ra123/status/2133528965541409187</link>
-      <description>こあーら: Hermes mobileがリリースされたので無料VPS上でセルフホスティングして。 Cloudflare Tunnel 経由で接続しました。 https://t.co/EC7yDpBO0O</description>
-      <pubDate>Thu, 17 Dec 2026 11:45:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/core_ra123/status/2133528965541409187</guid>
-    </item>
-    <item>
-      <title>Fluxerのセルフホスティングをお試しに自分用で建ててみた(個人ドメイン持て余してたし…) 経路が Cloudflare Tunnel で集約されるから容量が心配だけどまあ色々するならこれは中々便利かも https://t.co/XMCZyyBiCG</title>
-      <link>https://x.com/ZUBO_BUBE/status/2133527688715591853</link>
-      <description>ズボブベ＠Zubobube: Fluxerのセルフホスティングをお試しに自分用で建ててみた(個人ドメイン持て余してたし…) 経路が Cloudflare Tunnel で集約されるから容量が心配だけどまあ色々するならこれは中々便利かも https://t.co/XMCZyyBiCG</description>
-      <pubDate>Thu, 17 Dec 2026 11:40:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ZUBO_BUBE/status/2133527688715591853</guid>
     </item>
   </channel>
 </rss>

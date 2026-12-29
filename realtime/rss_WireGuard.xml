@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>中学校の頃に親に隠れて布団のなかで Wireguard (年齢制限対策)でMacにGhosttyでSSHしてOpencodeでuncensored Deepseek使って脆弱性調査してたなあ〜 https://t.co/Y5x6lWwhAl</title>
+      <link>https://x.com/HarukaKayaDev/status/2137827522641580141</link>
+      <description>Haruka Kaya: 中学校の頃に親に隠れて布団のなかで Wireguard (年齢制限対策)でMacにGhosttyでSSHしてOpencodeでuncensored Deepseek使って脆弱性調査してたなあ〜 https://t.co/Y5x6lWwhAl</description>
+      <pubDate>Tue, 29 Dec 2026 08:26:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/HarukaKayaDev/status/2137827522641580141</guid>
+    </item>
+    <item>
+      <title>更新されたよ、見に来てね!→ WireGuard が v2 の調査に着手し当座は事前共有鍵、Athena に DuckDB エンジンが Preview で登場、Mastodon 5.0 は Ruby 4.0 と Node 24 以上が必要に、x86 の syscall dispatch を固める6パッチ、Zig の浮動小数点の変換を書き直し（2026/12/04 Linux・OSSトレンド）</title>
+      <link>https://x.com/DensukeO/status/2137777212090921417</link>
+      <description>dopen🇺🇦: 更新されたよ、見に来てね!→ WireGuard が v2 の調査に着手し当座は事前共有鍵、Athena に DuckDB エンジンが Preview で登場、Mastodon 5.0 は Ruby 4.0 と Node 24 以上が必要に、x86 の syscall dispatch を固める6パッチ、Zig の浮動小数点の変換を書き直し（2026/12/04 Linux・OSSトレンド）</description>
+      <pubDate>Tue, 29 Dec 2026 05:06:19 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/DensukeO/status/2137777212090921417</guid>
+    </item>
+    <item>
+      <title>@X_canna_X https://t.co/qUnbwgZqrq 外部ポートに穴あけないのが出来るtailscaleか wireguard ならまぁ…という所でごんす</title>
+      <link>https://x.com/t_yasya_vrc/status/2137765615691796519</link>
+      <description>vrc yasya: @X_canna_X https://t.co/qUnbwgZqrq 外部ポートに穴あけないのが出来るtailscaleか wireguard ならまぁ…という所でごんす</description>
+      <pubDate>Tue, 29 Dec 2026 04:20:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/t_yasya_vrc/status/2137765615691796519</guid>
+    </item>
+    <item>
       <title>@takahoyo wireguard は対量子暗号使えんので、秘匿通信向けではない</title>
       <link>https://x.com/VPN4/status/2137725367393927467</link>
       <description>VPN: @takahoyo wireguard は対量子暗号使えんので、秘匿通信向けではない</description>
@@ -255,27 +276,6 @@
       <description>Yoichiro Takehora (竹洞 陽一郎) | 株式会社Spelldata: @Nori0819 そこは確かに好みが分かれるところですね。 1280はRFC 8200のIPv6最小MTUに合わせた安全側のデフォルトで、 WireGuard ヘッダー込みでも1360Bに収まり経路を選ばず通す設計です。 OS側やTS_DEBUG_MTUで変更はできますが、通常設定項目にない点は割り切りですね。</description>
       <pubDate>Tue, 22 Dec 2026 06:49:53 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/takehora/status/2135266557391749444</guid>
-    </item>
-    <item>
-      <title>@megane736449 WireGuard の鍵の取り扱いは結構シビアですよね…。私も自宅環境でトンネルを張る際に疎通が取れないことが何度もあったので、VPN関連はかなり慎重に触るようになりました。</title>
-      <link>https://x.com/MiyataT0987/status/2135152052254978263</link>
-      <description>Miyata-105: @megane736449 WireGuard の鍵の取り扱いは結構シビアですよね…。私も自宅環境でトンネルを張る際に疎通が取れないことが何度もあったので、VPN関連はかなり慎重に触るようになりました。</description>
-      <pubDate>Mon, 21 Dec 2026 23:14:53 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/MiyataT0987/status/2135152052254978263</guid>
-    </item>
-    <item>
-      <title>導入はできたが wireguard が入らない ABI hashが一致しないらしい</title>
-      <link>https://x.com/kume_negitoro/status/2135038992718671957</link>
-      <description>ねぎまぐろ 税込110円: 導入はできたが wireguard が入らない ABI hashが一致しないらしい</description>
-      <pubDate>Mon, 21 Dec 2026 15:45:37 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kume_negitoro/status/2135038992718671957</guid>
-    </item>
-    <item>
-      <title>Qiitaに色々備忘録書かないとなぁ…BIRDでのprepend, preferenceでの調整とか。bogon経路の拒否とか。 あとは暗号化方式のパフォーマンスとか汎用性も。色々やったが Wireguard が1番何も考えんでいいから楽ではある。その次はネイティブ接続。TCP-AOとかIPSecでの暗号化も悪くはないがGREはガチでカス。</title>
-      <link>https://x.com/shumaikun0716/status/2135026338088308935</link>
-      <description>shumaikun0716: Qiitaに色々備忘録書かないとなぁ…BIRDでのprepend, preferenceでの調整とか。bogon経路の拒否とか。 あとは暗号化方式のパフォーマンスとか汎用性も。色々やったが Wireguard が1番何も考えんでいいから楽ではある。その次はネイティブ接続。TCP-AOとかIPSecでの暗号化も悪くはないがGREはガチでカス。</description>
-      <pubDate>Mon, 21 Dec 2026 14:55:20 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/shumaikun0716/status/2135026338088308935</guid>
     </item>
   </channel>
 </rss>

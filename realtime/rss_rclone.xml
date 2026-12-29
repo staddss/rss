@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>GoogleのAIツール追加条項に向け、Drive連携を見直し中。 rclone 経由の箇所を、1月上旬に公式経由へ移行する予定。 無料枠でも1日5,000 reqなら個人運用には十分そう。</title>
+      <link>https://x.com/kanso_tools/status/2137783672350683373</link>
+      <description>Kanso: GoogleのAIツール追加条項に向け、Drive連携を見直し中。 rclone 経由の箇所を、1月上旬に公式経由へ移行する予定。 無料枠でも1日5,000 reqなら個人運用には十分そう。</description>
+      <pubDate>Tue, 29 Dec 2026 05:32:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kanso_tools/status/2137783672350683373</guid>
+    </item>
+    <item>
+      <title>さくらサーバーのCronで rclone を使うと、即シャットダウンされるのね Killed [backup] failed: db</title>
+      <link>https://x.com/RocketMartue/status/2137565358555116000</link>
+      <description>まーちゅう: さくらサーバーのCronで rclone を使うと、即シャットダウンされるのね Killed [backup] failed: db</description>
+      <pubDate>Mon, 28 Dec 2026 15:04:30 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/RocketMartue/status/2137565358555116000</guid>
+    </item>
+    <item>
       <title>FSx for ONTAP の S3 Access Points に、AWS CLI・s5cmd・ rclone ・Mountpoint をつないで、何が通り、何が失敗するかを検証して3本に分けてまとめました。 NFS で使っているファイルを、S3 API のツールからも「コピーなし」で扱えます。ただしツールごとに、そのままではエラーになる場面があります。</title>
       <link>https://x.com/antiberial/status/2136820900507095241</link>
       <description>Yoshiki Fujiwara(藤原 善基)@AWS Community Builder: FSx for ONTAP の S3 Access Points に、AWS CLI・s5cmd・ rclone ・Mountpoint をつないで、何が通り、何が失敗するかを検証して3本に分けてまとめました。 NFS で使っているファイルを、S3 API のツールからも「コピーなし」で扱えます。ただしツールごとに、そのままではエラーになる場面があります。</description>
@@ -262,20 +276,6 @@
       <description>ぷーさん＿元エンジ: Gemini Neon君に「今の環境に適したバックアップ運用を検討して」とAntigravity経由で依頼したら バックエンドで暗号化済み Rclone を流用できそうな感じの手順と使用パッケージが提案されてきたので 検証してみようか🤔</description>
       <pubDate>Fri, 04 Dec 2026 12:34:15 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/plutoj1975/status/2128830238285262995</guid>
-    </item>
-    <item>
-      <title>Google AI proと契約して5TBのGoogleDriveを手に入れたので、DropBox2TBを解約しようと思うのですが、容量が1.5TBあって引っ越しも辛かったんですが、Antigravityが rclone を使えばクラウド間でコピーできるよって教えてくれて、3日かけて勝手に移動してるみたいです。非常に愉快です。</title>
-      <link>https://x.com/onihachi/status/2128306530907013202</link>
-      <description>Michiyoshi Shirota: Google AI proと契約して5TBのGoogleDriveを手に入れたので、DropBox2TBを解約しようと思うのですが、容量が1.5TBあって引っ越しも辛かったんですが、Antigravityが rclone を使えばクラウド間でコピーできるよって教えてくれて、3日かけて勝手に移動してるみたいです。非常に愉快です。</description>
-      <pubDate>Thu, 03 Dec 2026 01:53:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/onihachi/status/2128306530907013202</guid>
-    </item>
-    <item>
-      <title>pixivのデータを rclone で暗号化してgdriveに保管 それを復号して閲覧できるviewerを自作したので無敵 AIとプログラムちょっとわかる俺に感謝</title>
-      <link>https://x.com/nasubi_hakidame/status/2128126296333136324</link>
-      <description>なすび@嘔吐垢: pixivのデータを rclone で暗号化してgdriveに保管 それを復号して閲覧できるviewerを自作したので無敵 AIとプログラムちょっとわかる俺に感謝</description>
-      <pubDate>Wed, 02 Dec 2026 13:57:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/nasubi_hakidame/status/2128126296333136324</guid>
     </item>
   </channel>
 </rss>
