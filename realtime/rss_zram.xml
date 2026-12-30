@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>wineはやめて、protonに。それで zram (8GB)導入とスワップ(64GB)配置。mediumでFPSが20くらい出るようになったねー。ここらへんLinux資産さまさまだねー。インフラ屋だと、こういう工夫が効くのも見立てどおり。もうちょっとシステムカスタムしてみるかなー。</title>
+      <link>https://x.com/p16733736/status/2137775155120312665</link>
+      <description>p: wineはやめて、protonに。それで zram (8GB)導入とスワップ(64GB)配置。mediumでFPSが20くらい出るようになったねー。ここらへんLinux資産さまさまだねー。インフラ屋だと、こういう工夫が効くのも見立てどおり。もうちょっとシステムカスタムしてみるかなー。</description>
+      <pubDate>Tue, 29 Dec 2026 04:58:09 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/p16733736/status/2137775155120312665</guid>
+    </item>
+    <item>
       <title>Fedoraの zram 設定を最適化する方法、メモリが8GBを超えるPCで上限を見直す https://t.co/2FSJS2F90f Fedoraではメモリを32GBに増やしても zram の上限は標準で8GiB zram はすぐに使わないデータを圧縮してメモリ内に退避する。 8GiBは圧縮する前のデータ量を指す。 https://t.co/pAmEg7wBdr</title>
       <link>https://x.com/joho_no_todai/status/2137743462522855840</link>
       <description>情報の灯台: Fedoraの zram 設定を最適化する方法、メモリが8GBを超えるPCで上限を見直す https://t.co/2FSJS2F90f Fedoraではメモリを32GBに増やしても zram の上限は標準で8GiB zram はすぐに使わないデータを圧縮してメモリ内に退避する。 8GiBは圧縮する前のデータ量を指す。 https://t.co/pAmEg7wBdr</description>
@@ -269,13 +276,6 @@
       <description>プレイや: RAM容量は「処理速度」よりも「どれだけのデータや処理を同時に保持できるか」に大きく影響します。 ■ AndroidとiOSのメモリ管理の違い AndroidはLinuxカーネルをベースとしており、主に以下の仕組みでメモリを管理しています。 ・ zRAM によるメモリ圧縮 ・lmkdによる優先度の低いプロセスの終了 https://t.co/NBNu5DetkM</description>
       <pubDate>Wed, 02 Dec 2026 09:52:33 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/pureiya570588/status/2128064770544926818</guid>
-    </item>
-    <item>
-      <title>メモリ圧縮系技術はメモリー搭載量が少ないPCやデバイスでは恩恵が大きい技術ですね。 LinuxやAndroidでは「 zram /zswap」と呼ばれる同様の技術が存在していて、スマホの中では既に活躍してたりします。 Webブラウザのメモリ側キャッシュとかに効果が高いですね。 https://t.co/dWW4benc6L</title>
-      <link>https://x.com/plutoj1975/status/2127274661444751788</link>
-      <description>ぷーさん＿元エンジ: メモリ圧縮系技術はメモリー搭載量が少ないPCやデバイスでは恩恵が大きい技術ですね。 LinuxやAndroidでは「 zram /zswap」と呼ばれる同様の技術が存在していて、スマホの中では既に活躍してたりします。 Webブラウザのメモリ側キャッシュとかに効果が高いですね。 https://t.co/dWW4benc6L</description>
-      <pubDate>Mon, 30 Nov 2026 05:32:56 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/plutoj1975/status/2127274661444751788</guid>
     </item>
   </channel>
 </rss>

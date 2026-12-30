@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>クラウドのファイル、ブラウザで開くのが地味に面倒で🌱 OneDrive・SharePoint・TeamsをWindowsのドライブにする無料OSS、 rclone ×WinFspが面白い☺️ SharePointリストを触ってきた身として、普段の操作に寄せられるのは真似したい👀 https://t.co/RUvD90X2AM</title>
+      <link>https://x.com/techlifepug/status/2138033731143364681</link>
+      <description>Kazu.｜文系エンジニア💻: クラウドのファイル、ブラウザで開くのが地味に面倒で🌱 OneDrive・SharePoint・TeamsをWindowsのドライブにする無料OSS、 rclone ×WinFspが面白い☺️ SharePointリストを触ってきた身として、普段の操作に寄せられるのは真似したい👀 https://t.co/RUvD90X2AM</description>
+      <pubDate>Tue, 29 Dec 2026 22:05:38 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/techlifepug/status/2138033731143364681</guid>
+    </item>
+    <item>
       <title>rclone copyの宛先に '~/data/...' と書いたら、ホームではなく文字どおり「~」という名前のフォルダにコピーされていました。 シングルクォートの中では ~ は展開されません。 #Linux</title>
       <link>https://x.com/laboradian/status/2137827514190024930</link>
       <description>タカセ@laboradian (IT/Linux/Web): rclone copyの宛先に '~/data/...' と書いたら、ホームではなく文字どおり「~」という名前のフォルダにコピーされていました。 シングルクォートの中では ~ は展開されません。 #Linux</description>
@@ -269,13 +276,6 @@
       <description>ほげ: 無駄にデータストレージ戦略への意識が高いので、NANDバックアップはBLAKE3とxxHash (XXH128)でハッシュしてRAID1のbtrfsのHDDプールとクラウドストレージの rclone cryptとにコピーを置き保管している…… が、幸いというかやってて助かったという事故が起きた事はない デジタル健康オタクって感じ</description>
       <pubDate>Sat, 05 Dec 2026 22:07:12 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/hogehoge61/status/2129336815832486143</guid>
-    </item>
-    <item>
-      <title>muse は先回りするな 便利 自宅NAS代わりの Raspberry Pi4 のメンテが終わって Dropbox へ rclone でディザスターバックアップも接地完了。 終わったらNASの整理しよう</title>
-      <link>https://x.com/Tackn/status/2129046603294269688</link>
-      <description>Tackn: muse は先回りするな 便利 自宅NAS代わりの Raspberry Pi4 のメンテが終わって Dropbox へ rclone でディザスターバックアップも接地完了。 終わったらNASの整理しよう</description>
-      <pubDate>Sat, 05 Dec 2026 02:54:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Tackn/status/2129046603294269688</guid>
     </item>
   </channel>
 </rss>
