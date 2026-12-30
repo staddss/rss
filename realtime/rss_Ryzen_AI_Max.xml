@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Ryzen%20AI%20Max%22</link>
     <description>Latest search results for '"Ryzen AI Max"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@k2y1972 ラズパイ2台に Ryzen AI Max って構成、だいぶ本気ですね。連携はMQTTとかで繋ぐ感じですか？</title>
+      <link>https://x.com/hongrun01/status/2138043260895691081</link>
+      <description>Rowan Wang: @k2y1972 ラズパイ2台に Ryzen AI Max って構成、だいぶ本気ですね。連携はMQTTとかで繋ぐ感じですか？</description>
+      <pubDate>Tue, 29 Dec 2026 22:43:30 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/hongrun01/status/2138043260895691081</guid>
+    </item>
+    <item>
       <title>というわけでMinisforum MS-S1 MAX( Ryzen AI Max + 395 / Radeon 8060S)のWindowsネイティブ環境上にて、libosmosをビルドしてとりあえず動かした。gufoで常用してるqwen3.8FNまで試した。</title>
       <link>https://x.com/102782/status/2138013760422076920</link>
       <description>前向きに卑劣: というわけでMinisforum MS-S1 MAX( Ryzen AI Max + 395 / Radeon 8060S)のWindowsネイティブ環境上にて、libosmosをビルドしてとりあえず動かした。gufoで常用してるqwen3.8FNまで試した。</description>
@@ -269,13 +276,6 @@
       <description>🎀むごんくん🎀: Ryzen AI MAX +395 128GBメモリ RTX3090 (via OCulink) 贅沢過ぎて死ぬ https://t.co/mNtBGTduIE</description>
       <pubDate>Thu, 24 Dec 2026 10:58:17 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/mugonkun/status/2136053847164592156</guid>
-    </item>
-    <item>
-      <title>構成は、 Ryzen AI Max + 395搭載機とQwen3.8-Flash-Nextです。これを自作のツールにつなぎ、Word・Excel・PDFなどを扱わせています。業務用サーバーではなく、机に置ける大きさのPCで動く構成です。(2/5)</title>
-      <link>https://x.com/challengepatent/status/2136050784995516611</link>
-      <description>ローカルLLM＆VBAマクロ使いのおっさん所長@弁理士: 構成は、 Ryzen AI Max + 395搭載機とQwen3.8-Flash-Nextです。これを自作のツールにつなぎ、Word・Excel・PDFなどを扱わせています。業務用サーバーではなく、机に置ける大きさのPCで動く構成です。(2/5)</description>
-      <pubDate>Thu, 24 Dec 2026 10:46:07 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/challengepatent/status/2136050784995516611</guid>
     </item>
   </channel>
 </rss>

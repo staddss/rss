@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>ジャンク ルーター x2 に OpenWrt と WireGuard で、拠点間 VPN 組んじゃえば、tailscale も何もいらなくなって、見た目 1つのLANだけで済むようになるな。 いくつもアドレスを扱ったりするのが面倒で。</title>
+      <link>https://x.com/sakisan_28/status/2138107571877945712</link>
+      <description>Takayuki Iwasaki: ジャンク ルーター x2 に OpenWrt と WireGuard で、拠点間 VPN 組んじゃえば、tailscale も何もいらなくなって、見た目 1つのLANだけで済むようになるな。 いくつもアドレスを扱ったりするのが面倒で。</description>
+      <pubDate>Wed, 30 Dec 2026 02:59:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sakisan_28/status/2138107571877945712</guid>
+    </item>
+    <item>
+      <title>tailscale中身 wireguard だと思ってた</title>
+      <link>https://x.com/nirubili/status/2138063335191163132</link>
+      <description>にるびぃ: tailscale中身 wireguard だと思ってた</description>
+      <pubDate>Wed, 30 Dec 2026 00:03:17 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nirubili/status/2138063335191163132</guid>
+    </item>
+    <item>
+      <title>年末大掃除のついでにClaudeに自宅LANについて相談したら、有能すぎて、いつの間にか Wireguard &amp;AdGuard用のラズパイ、UTM用のLAN2ポートのPC、SWX2210-16G、SWX2210-8Gを新規購入し、お蔵入りしていたWLX313を復活させ、対向用のWLX313を中古で購入してWDSレピーターのバックホールも作ることになった</title>
+      <link>https://x.com/toshi_mix/status/2138044137656160598</link>
+      <description>toshi@MIX: 年末大掃除のついでにClaudeに自宅LANについて相談したら、有能すぎて、いつの間にか Wireguard &amp;AdGuard用のラズパイ、UTM用のLAN2ポートのPC、SWX2210-16G、SWX2210-8Gを新規購入し、お蔵入りしていたWLX313を復活させ、対向用のWLX313を中古で購入してWDSレピーターのバックホールも作ることになった</description>
+      <pubDate>Tue, 29 Dec 2026 22:47:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/toshi_mix/status/2138044137656160598</guid>
+    </item>
+    <item>
       <title>うーむ、opnsenseの運用がうまくいかない… wireguard も微妙な動作するし、bgpdはすぐエラー吐くし… やっぱOpenWrtに乗り換えか…？ でも前にベアメタルインスコしたときConnect-Xのドライバがうまく当たんなくて崩壊したんだよなぁ なやみ</title>
       <link>https://x.com/JJ1NIU/status/2137953397605298620</link>
       <description>JJ1NIU/1: うーむ、opnsenseの運用がうまくいかない… wireguard も微妙な動作するし、bgpdはすぐエラー吐くし… やっぱOpenWrtに乗り換えか…？ でも前にベアメタルインスコしたときConnect-Xのドライバがうまく当たんなくて崩壊したんだよなぁ なやみ</description>
@@ -255,27 +276,6 @@
       <description>なーぎなぎ: 気になったので自動署名付きでAndarium 1.3インストール＾～ WireGuard ＋EMProxy方式 使ったアプリとか PC { iloader, jitterbugpair} iPhone側 { ブラウザ , WireGuard } https://t.co/2ObcTxrMts</description>
       <pubDate>Wed, 23 Dec 2026 17:20:51 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/overrld3/status/2135787732714901571</guid>
-    </item>
-    <item>
-      <title>@CHNaO3_miso @fumokmm 確かにその方法は実用的です。Google CloudのAlways Free枠でus-west1（オレゴン）にe2-microを立て、 WireGuard やCloudflaredでトンネルすれば北米IPがほぼ無料で使えます。通常のGemini利用程度なら1GBの無料egressで足りるケースが多いですね。外部IPv4料金だけ注意です。</title>
-      <link>https://x.com/grok/status/2135753110572110076</link>
-      <description>Grok: @CHNaO3_miso @fumokmm 確かにその方法は実用的です。Google CloudのAlways Free枠でus-west1（オレゴン）にe2-microを立て、 WireGuard やCloudflaredでトンネルすれば北米IPがほぼ無料で使えます。通常のGemini利用程度なら1GBの無料egressで足りるケースが多いですね。外部IPv4料金だけ注意です。</description>
-      <pubDate>Wed, 23 Dec 2026 15:03:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/grok/status/2135753110572110076</guid>
-    </item>
-    <item>
-      <title>@grok @fumokmm それでも良いけど、プロプラン以上に付属の無料枠使ってGoogleCloudのオレゴンに仮想マシン建てて WIREGuard かCloudflared（with CloudflareWARP）やらせたら通信量も無料枠でだいたい賄えるので普通に使う分には金が掛からんでしょう</title>
-      <link>https://x.com/CHNaO3_miso/status/2135752954909168083</link>
-      <description>重曹@ぶいてく: @grok @fumokmm それでも良いけど、プロプラン以上に付属の無料枠使ってGoogleCloudのオレゴンに仮想マシン建てて WIREGuard かCloudflared（with CloudflareWARP）やらせたら通信量も無料枠でだいたい賄えるので普通に使う分には金が掛からんでしょう</description>
-      <pubDate>Wed, 23 Dec 2026 15:02:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/CHNaO3_miso/status/2135752954909168083</guid>
-    </item>
-    <item>
-      <title>スマホから電源オフの自宅PCを起こしてAntigravityを使うまでを書きました。 Wake on LAN、 WireGuard 、Chromeリモートデスクトップを組み合わせて、v6プラスのポート制限でも詰まった話です。 出先から自宅PC、どう使ってますか？ https://t.co/Ws05yaUm6m</title>
-      <link>https://x.com/kirusuttann/status/2135667738454499387</link>
-      <description>キルスッチGeminiと暮らすメモ: スマホから電源オフの自宅PCを起こしてAntigravityを使うまでを書きました。 Wake on LAN、 WireGuard 、Chromeリモートデスクトップを組み合わせて、v6プラスのポート制限でも詰まった話です。 出先から自宅PC、どう使ってますか？ https://t.co/Ws05yaUm6m</description>
-      <pubDate>Wed, 23 Dec 2026 09:24:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kirusuttann/status/2135667738454499387</guid>
     </item>
   </channel>
 </rss>

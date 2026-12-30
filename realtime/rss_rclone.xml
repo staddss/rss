@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>rclone copyの宛先に '~/data/...' と書いたら、ホームではなく文字どおり「~」という名前のフォルダにコピーされていました。 シングルクォートの中では ~ は展開されません。 #Linux</title>
+      <link>https://x.com/laboradian/status/2137827514190024930</link>
+      <description>タカセ@laboradian (IT/Linux/Web): rclone copyの宛先に '~/data/...' と書いたら、ホームではなく文字どおり「~」という名前のフォルダにコピーされていました。 シングルクォートの中では ~ は展開されません。 #Linux</description>
+      <pubDate>Tue, 29 Dec 2026 08:26:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/laboradian/status/2137827514190024930</guid>
+    </item>
+    <item>
       <title>GoogleのAIツール追加条項に向け、Drive連携を見直し中。 rclone 経由の箇所を、1月上旬に公式経由へ移行する予定。 無料枠でも1日5,000 reqなら個人運用には十分そう。</title>
       <link>https://x.com/kanso_tools/status/2137783672350683373</link>
       <description>Kanso: GoogleのAIツール追加条項に向け、Drive連携を見直し中。 rclone 経由の箇所を、1月上旬に公式経由へ移行する予定。 無料枠でも1日5,000 reqなら個人運用には十分そう。</description>
@@ -269,13 +276,6 @@
       <description>Tackn: muse は先回りするな 便利 自宅NAS代わりの Raspberry Pi4 のメンテが終わって Dropbox へ rclone でディザスターバックアップも接地完了。 終わったらNASの整理しよう</description>
       <pubDate>Sat, 05 Dec 2026 02:54:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Tackn/status/2129046603294269688</guid>
-    </item>
-    <item>
-      <title>Gemini Neon君に「今の環境に適したバックアップ運用を検討して」とAntigravity経由で依頼したら バックエンドで暗号化済み Rclone を流用できそうな感じの手順と使用パッケージが提案されてきたので 検証してみようか🤔</title>
-      <link>https://x.com/plutoj1975/status/2128830238285262995</link>
-      <description>ぷーさん＿元エンジ: Gemini Neon君に「今の環境に適したバックアップ運用を検討して」とAntigravity経由で依頼したら バックエンドで暗号化済み Rclone を流用できそうな感じの手順と使用パッケージが提案されてきたので 検証してみようか🤔</description>
-      <pubDate>Fri, 04 Dec 2026 12:34:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/plutoj1975/status/2128830238285262995</guid>
     </item>
   </channel>
 </rss>
