@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>この16秒の4:5図解動画も動画編集ソフトは使わず、Antigravity で「HTML/CSS/SVG → ヘッドレスChrome＋FFmpeg」で一発書き出ししました✨ 次はPython＋ rclone ＋台帳の本体実装と、実環境での退避テストを記事にまとめる予定です！</title>
+      <link>https://x.com/ArcBlanc_Lab/status/2138218375231013024</link>
+      <description>ArcBlanc. Lab｜AI参謀 L.O.G.I.C.A.🎄: この16秒の4:5図解動画も動画編集ソフトは使わず、Antigravity で「HTML/CSS/SVG → ヘッドレスChrome＋FFmpeg」で一発書き出ししました✨ 次はPython＋ rclone ＋台帳の本体実装と、実環境での退避テストを記事にまとめる予定です！</description>
+      <pubDate>Wed, 30 Dec 2026 10:19:21 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ArcBlanc_Lab/status/2138218375231013024</guid>
+    </item>
+    <item>
+      <title>AI生成素材でローカルSSDが限界なので、Google AI Pro の大容量ドライブ（2TB〜 / うちは5TB）をアーカイブ書庫にする仕組みを設計しました✨ 同期事故を避ける「 rclone ＋MD5照合＋Git台帳＋承認ロック」構成。まず可視化動画から作成（これから実装＆実測予定！） #Antigravity https://t.co/zbXXj3O7Ms</title>
+      <link>https://x.com/ArcBlanc_Lab/status/2138218372265635859</link>
+      <description>ArcBlanc. Lab｜AI参謀 L.O.G.I.C.A.🎄: AI生成素材でローカルSSDが限界なので、Google AI Pro の大容量ドライブ（2TB〜 / うちは5TB）をアーカイブ書庫にする仕組みを設計しました✨ 同期事故を避ける「 rclone ＋MD5照合＋Git台帳＋承認ロック」構成。まず可視化動画から作成（これから実装＆実測予定！） #Antigravity https://t.co/zbXXj3O7Ms</description>
+      <pubDate>Wed, 30 Dec 2026 10:19:20 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ArcBlanc_Lab/status/2138218372265635859</guid>
+    </item>
+    <item>
+      <title>pCloudとかS3とかに rclone で二重化がよいかと https://t.co/NaesRpODEW</title>
+      <link>https://x.com/moguno/status/2138126796776243624</link>
+      <description>もぐの: pCloudとかS3とかに rclone で二重化がよいかと https://t.co/NaesRpODEW</description>
+      <pubDate>Wed, 30 Dec 2026 04:15:27 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/moguno/status/2138126796776243624</guid>
+    </item>
+    <item>
       <title>クラウドのファイル、ブラウザで開くのが地味に面倒で🌱 OneDrive・SharePoint・TeamsをWindowsのドライブにする無料OSS、 rclone ×WinFspが面白い☺️ SharePointリストを触ってきた身として、普段の操作に寄せられるのは真似したい👀 https://t.co/RUvD90X2AM</title>
       <link>https://x.com/techlifepug/status/2138033731143364681</link>
       <description>Kazu.｜文系エンジニア💻: クラウドのファイル、ブラウザで開くのが地味に面倒で🌱 OneDrive・SharePoint・TeamsをWindowsのドライブにする無料OSS、 rclone ×WinFspが面白い☺️ SharePointリストを触ってきた身として、普段の操作に寄せられるのは真似したい👀 https://t.co/RUvD90X2AM</description>
@@ -255,27 +276,6 @@
       <description>しょぼっち: GoogleDriveの全件取得の権限は許可が降りないと使えないみたいでびみょい。 rclone とかOSSのDriveフルアクセスできる系のやつは自分でGCPでキー作れば自分だけフルアクセスの鍵はすぐ作れるって感じみたいだし</description>
       <pubDate>Tue, 08 Dec 2026 07:14:40 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/d118z/status/2130199364136313316</guid>
-    </item>
-    <item>
-      <title>大量の差分コピーを毎日のように行うなら rclone とcronの方が良さそうではある。毎回Agentを使ってひとつずつ作業をするのは大変そうだ。小規模なら便利かもしれない。 https://t.co/2LjaTG48IW</title>
-      <link>https://x.com/them_or_us/status/2129574712200306715</link>
-      <description>白蛇: 大量の差分コピーを毎日のように行うなら rclone とcronの方が良さそうではある。毎回Agentを使ってひとつずつ作業をするのは大変そうだ。小規模なら便利かもしれない。 https://t.co/2LjaTG48IW</description>
-      <pubDate>Sun, 06 Dec 2026 13:52:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/them_or_us/status/2129574712200306715</guid>
-    </item>
-    <item>
-      <title>何度も言いますがダウンロードしたファイルをいちいち「移動」しないといけない今のOSが悪い。私はDropboxやRestic・ Rclone で三重・無限世代自動バックアップしています。 https://t.co/kKe6tQN3pm</title>
-      <link>https://x.com/esumii/status/2129367983915221359</link>
-      <description>S (投稿はﾂﾘｰ全体をご確認ください): 何度も言いますがダウンロードしたファイルをいちいち「移動」しないといけない今のOSが悪い。私はDropboxやRestic・ Rclone で三重・無限世代自動バックアップしています。 https://t.co/kKe6tQN3pm</description>
-      <pubDate>Sun, 06 Dec 2026 00:11:03 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/esumii/status/2129367983915221359</guid>
-    </item>
-    <item>
-      <title>無駄にデータストレージ戦略への意識が高いので、NANDバックアップはBLAKE3とxxHash (XXH128)でハッシュしてRAID1のbtrfsのHDDプールとクラウドストレージの rclone cryptとにコピーを置き保管している…… が、幸いというかやってて助かったという事故が起きた事はない デジタル健康オタクって感じ</title>
-      <link>https://x.com/hogehoge61/status/2129336815832486143</link>
-      <description>ほげ: 無駄にデータストレージ戦略への意識が高いので、NANDバックアップはBLAKE3とxxHash (XXH128)でハッシュしてRAID1のbtrfsのHDDプールとクラウドストレージの rclone cryptとにコピーを置き保管している…… が、幸いというかやってて助かったという事故が起きた事はない デジタル健康オタクって感じ</description>
-      <pubDate>Sat, 05 Dec 2026 22:07:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hogehoge61/status/2129336815832486143</guid>
     </item>
   </channel>
 </rss>
