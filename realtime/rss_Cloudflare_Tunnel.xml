@@ -5,11 +5,32 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>&gt; → 対策：オリジンサーバーのファイアウォールでは、Cloudflare の IP 帯だけを許可する。 これだけだとWorkers などから攻撃できるので Cloudflare Tunnel を使いましょうね。 約束ですよ https://t.co/ycVJMju3bK</title>
+      <link>https://x.com/nanasess/status/2138667268804612539</link>
+      <description>🍣大河内健太郎🕊🩸: &gt; → 対策：オリジンサーバーのファイアウォールでは、Cloudflare の IP 帯だけを許可する。 これだけだとWorkers などから攻撃できるので Cloudflare Tunnel を使いましょうね。 約束ですよ https://t.co/ycVJMju3bK</description>
+      <pubDate>Thu, 31 Dec 2026 16:03:06 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/nanasess/status/2138667268804612539</guid>
+    </item>
+    <item>
+      <title>年末に良い意見。ビジネスと実態は違うよなって、直近のインシデントを経て思うところで。 Cloudflare Tunnel を越えて侵入されたけど、次のZeroTrustとクライアントFWでちゃんと防げた姿を見たから、流行り廃りだけではないなって改めて体感した。 ちなみに、二要素認証はメール/SMS/物理が勝たん。 https://t.co/5ehXtcGvYi</title>
+      <link>https://x.com/Itsutaku3D/status/2138601190858608875</link>
+      <description>いつもの匠@普通のセキュリティ屋: 年末に良い意見。ビジネスと実態は違うよなって、直近のインシデントを経て思うところで。 Cloudflare Tunnel を越えて侵入されたけど、次のZeroTrustとクライアントFWでちゃんと防げた姿を見たから、流行り廃りだけではないなって改めて体感した。 ちなみに、二要素認証はメール/SMS/物理が勝たん。 https://t.co/5ehXtcGvYi</description>
+      <pubDate>Thu, 31 Dec 2026 11:40:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Itsutaku3D/status/2138601190858608875</guid>
+    </item>
+    <item>
       <title>Rails のランタイムが AWS も高すぎて辟易してたので、もう Proxmox VE の環境で運用すると決めたのだが、果たしてどうだろうか？ Cloudflare Tunnel で K8s の上で運用するつもりなんだが。</title>
       <link>https://x.com/SeahalJa/status/2138513074160357584</link>
       <description>SEAHAL(Ja): Rails のランタイムが AWS も高すぎて辟易してたので、もう Proxmox VE の環境で運用すると決めたのだが、果たしてどうだろうか？ Cloudflare Tunnel で K8s の上で運用するつもりなんだが。</description>
       <pubDate>Thu, 31 Dec 2026 05:50:23 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/SeahalJa/status/2138513074160357584</guid>
+    </item>
+    <item>
+      <title>@JustTakeAL987 本地跑知識庫再開 API 的話，可以用 Cloudflare Tunnel 這種內網穿透接出去，就不用另外租 VPS</title>
+      <link>https://x.com/wosiinmo/status/2138430718166618501</link>
+      <description>Jump｜陳執董｜商業 × AI: @JustTakeAL987 本地跑知識庫再開 API 的話，可以用 Cloudflare Tunnel 這種內網穿透接出去，就不用另外租 VPS</description>
+      <pubDate>Thu, 31 Dec 2026 00:23:07 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/wosiinmo/status/2138430718166618501</guid>
     </item>
     <item>
       <title>@Nubia_ZUltra ドメインあるなら Cloudflare Tunnel が一番楽だと思う、開放いらないし Web鯖はApacheでもnginxでも適当に選んでもろて(</title>
@@ -255,27 +276,6 @@
       <description>ポンタ: 自宅PCのdev環境を Cloudflare Tunnel 経由でスマホから見れるようにして、移動中の電車でもAIに指示出しながら作業してたらうっかり降り過ごしてしまった 便利な反面なんだか疲れるデジタルデトックスと真逆のムーブ</description>
       <pubDate>Fri, 18 Dec 2026 09:09:56 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/nocebojp/status/2133852251114631450</guid>
-    </item>
-    <item>
-      <title>12/18、Cloudflareが Cloudflare Tunnel で、耐量子のML-DSA-44証明書による認証をベータとして公開した。 cloudflared 2026.12.2以降で使え、cloudflaredとCloudflareのネットワークのあいだでトンネルの通信を運ぶTLS接続が対象になっている。</title>
-      <link>https://x.com/multilayer/status/2133793842591879638</link>
-      <description>multilayer: 12/18、Cloudflareが Cloudflare Tunnel で、耐量子のML-DSA-44証明書による認証をベータとして公開した。 cloudflared 2026.12.2以降で使え、cloudflaredとCloudflareのネットワークのあいだでトンネルの通信を運ぶTLS接続が対象になっている。</description>
-      <pubDate>Fri, 18 Dec 2026 05:17:50 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/multilayer/status/2133793842591879638</guid>
-    </item>
-    <item>
-      <title>@dskdsk_ana @kanaxpon @96ssbike - VPS/クラウドなど → Cloudflare Tunnel - 共用サーバー → .htaccess に秘密の文字列 といった感じがよさそうですね</title>
-      <link>https://x.com/nanasess/status/2133737247514227126</link>
-      <description>🍣大河内健太郎🕊🩸: @dskdsk_ana @kanaxpon @96ssbike - VPS/クラウドなど → Cloudflare Tunnel - 共用サーバー → .htaccess に秘密の文字列 といった感じがよさそうですね</description>
-      <pubDate>Fri, 18 Dec 2026 01:32:57 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/nanasess/status/2133737247514227126</guid>
-    </item>
-    <item>
-      <title>@dskdsk_ana @kanaxpon @96ssbike 共有レンタルサーバーで Cloudflare WAF を使用する場合の注意点として、 オリジンのIPを直接指定すれば Cloudflare を迂回できてしまう認識ですがあってますかね？ (VPSやクラウドなら Cloudflare Tunnel を使えば安全)</title>
-      <link>https://x.com/nanasess/status/2133714894541468101</link>
-      <description>🍣大河内健太郎🕊🩸: @dskdsk_ana @kanaxpon @96ssbike 共有レンタルサーバーで Cloudflare WAF を使用する場合の注意点として、 オリジンのIPを直接指定すれば Cloudflare を迂回できてしまう認識ですがあってますかね？ (VPSやクラウドなら Cloudflare Tunnel を使えば安全)</description>
-      <pubDate>Fri, 18 Dec 2026 00:04:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/nanasess/status/2133714894541468101</guid>
     </item>
   </channel>
 </rss>

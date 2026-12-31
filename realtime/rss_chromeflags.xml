@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22chrome%3A//flags%22</link>
     <description>Latest search results for '"chrome://flags"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@Si_lenceizmine Windowsの音量が変わるならブラウザ側の仕様なので、オーディオインターフェースでも起きますよ。 Chromeなら以下をURLのところに入れてでてかる設定をDisableにすると止まります。 chrome :// flags /#enable-webrtc-allow-input-volume-adjustment Web上の入力音量の自動調節をオフにする内容です。</title>
+      <link>https://x.com/kei20_/status/2138269471857152415</link>
+      <description>Kei: @Si_lenceizmine Windowsの音量が変わるならブラウザ側の仕様なので、オーディオインターフェースでも起きますよ。 Chromeなら以下をURLのところに入れてでてかる設定をDisableにすると止まります。 chrome :// flags /#enable-webrtc-allow-input-volume-adjustment Web上の入力音量の自動調節をオフにする内容です。</description>
+      <pubDate>Wed, 30 Dec 2026 13:42:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kei20_/status/2138269471857152415</guid>
+    </item>
+    <item>
       <title>【上級者向け】 GPU使いたいけど、ドライバ更新してもダメな時👇 ①はオンのまま chrome :// flags で「Hardware Secure Decryption」を「Disabled」→再起動 ※サイトによっては画質が720p/1080pまでになるかも Weverseは最高画質で見れたよ（他は未確認）</title>
       <link>https://x.com/xx__Li__xx/status/2138195070906257788</link>
       <description>Li: 【上級者向け】 GPU使いたいけど、ドライバ更新してもダメな時👇 ①はオンのまま chrome :// flags で「Hardware Secure Decryption」を「Disabled」→再起動 ※サイトによっては画質が720p/1080pまでになるかも Weverseは最高画質で見れたよ（他は未確認）</description>
@@ -192,13 +199,6 @@
       <description>Non･de･lion: 今回のGoogle Chromeの更新で 右上の三点リーダー内のメニューが 新UIに刷新されました ◎元に戻す方法 1.アドレスバーに chrome :// flags と入力 2.検索欄でApp Menu Glow Upと入力 3.選択項目をDisabledに変更 4.右下に表示されたボタンで再起動 ※現状はフラグで戻せます ※今後強制になる可能性有り https://t.co/3UEUEsEEDe https://t.co/rYVx8wIwG9</description>
       <pubDate>Fri, 04 Dec 2026 03:36:07 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/non_de_lion/status/2128694815860855264</guid>
-    </item>
-    <item>
-      <title>androidのchromeブラウザが更新でUI変わったけど、下側は非常に不便だったので戻した。 chrome :// flags /からAndroid Bottom BarをDisableにすればOK https://t.co/6nksLgZGyQ</title>
-      <link>https://x.com/__hira/status/2125191878928928806</link>
-      <description>hira: androidのchromeブラウザが更新でUI変わったけど、下側は非常に不便だったので戻した。 chrome :// flags /からAndroid Bottom BarをDisableにすればOK https://t.co/6nksLgZGyQ</description>
-      <pubDate>Tue, 24 Nov 2026 11:36:42 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/__hira/status/2125191878928928806</guid>
     </item>
     <item>
       <title>iOS版Chromeで戻るボタンが上に移動して使いにくいと思ってたやつ、隠し設定で元に戻せた！ アドレスに下記入力して開いた画面で、ChromeNextIaをDisabledに変更してアプリ再起動 chrome :// flags /#chrome-next-ia ちなみにこの設定に勝手になってる人とそうじゃない人といるみたい https://t.co/XKATAfmgZD</title>

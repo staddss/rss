@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>共有ディレクトリを用意して Syncthing でサーバーとメインPCとラップトップを繋いだら、どれか一つのPCからCodexに処理を依頼すれば勝手にタスクを各PCに分配してくれるようになって神</title>
+      <link>https://x.com/_seaE/status/2138604146093883848</link>
+      <description>Sea🌊: 共有ディレクトリを用意して Syncthing でサーバーとメインPCとラップトップを繋いだら、どれか一つのPCからCodexに処理を依頼すれば勝手にタスクを各PCに分配してくれるようになって神</description>
+      <pubDate>Thu, 31 Dec 2026 11:52:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_seaE/status/2138604146093883848</guid>
+    </item>
+    <item>
       <title>SyncThing のAndroid側～PCまで一気に同期するの、どう設定するんだっけな。</title>
       <link>https://x.com/K_akiya/status/2138552772471701857</link>
       <description>K_akiya: SyncThing のAndroid側～PCまで一気に同期するの、どう設定するんだっけな。</description>
@@ -269,20 +276,6 @@
       <description>XM: ObsidianのVaultを、Muse・パソコン・iPhoneで三角同期完了。 Museに指示を出せば、調べた内容をMarkdownファイルとしてVaultに保存できる。 メモはスマホで取って、調査と整理はAIに任せる。 これで「メモアプリ＋AI」として完璧になった。 同期は Syncthing 系アプリで無料。 オススメ！ #Obsidian</description>
       <pubDate>Wed, 09 Dec 2026 03:46:18 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/XM666FX/status/2130509315824058490</guid>
-    </item>
-    <item>
-      <title>はあはあ、やっと Syncthing が OpenBSD で動くようになった気がする。too many open files エラーに対する設定値の加減がわからなかった</title>
-      <link>https://x.com/mmy_/status/2130356864831660116</link>
-      <description>mmy: はあはあ、やっと Syncthing が OpenBSD で動くようになった気がする。too many open files エラーに対する設定値の加減がわからなかった</description>
-      <pubDate>Tue, 08 Dec 2026 17:40:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/mmy_/status/2130356864831660116</guid>
-    </item>
-    <item>
-      <title>Syncthing がすこぶる便利！</title>
-      <link>https://x.com/NagWeb/status/2130149319101845792</link>
-      <description>ぺったん@XRPArmy: Syncthing がすこぶる便利！</description>
-      <pubDate>Tue, 08 Dec 2026 03:55:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/NagWeb/status/2130149319101845792</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,41 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>wireguard がち？</title>
+      <link>https://x.com/tactilium/status/2138654338830705127</link>
+      <description>cely chan: wireguard がち？</description>
+      <pubDate>Thu, 31 Dec 2026 15:11:43 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tactilium/status/2138654338830705127</guid>
+    </item>
+    <item>
+      <title>【本命②】すぐには止まらないが開発現場で一番多いのはここ👇 ・サーバーSSH鍵(Ed25519/P-256)・Git鍵 ・VPN( WireGuard 等)・JWT/API署名(ES256等) 最近本当にセキュリティニュース多いですね…、対象の見極め頑張りましょう😇</title>
+      <link>https://x.com/miharu_quest/status/2138599412293111831</link>
+      <description>ミハルクエスト: 【本命②】すぐには止まらないが開発現場で一番多いのはここ👇 ・サーバーSSH鍵(Ed25519/P-256)・Git鍵 ・VPN( WireGuard 等)・JWT/API署名(ES256等) 最近本当にセキュリティニュース多いですね…、対象の見極め頑張りましょう😇</description>
+      <pubDate>Thu, 31 Dec 2026 11:33:27 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/miharu_quest/status/2138599412293111831</guid>
+    </item>
+    <item>
+      <title>實家でデータ轉送をしています、約 3 MB/s 位ですね 約６ＧＢが３１分位で送れるため、これはありですね WireGuard の速さに感服します</title>
+      <link>https://x.com/asatuki_world/status/2138592308446503325</link>
+      <description>あさつき: 實家でデータ轉送をしています、約 3 MB/s 位ですね 約６ＧＢが３１分位で送れるため、これはありですね WireGuard の速さに感服します</description>
+      <pubDate>Thu, 31 Dec 2026 11:05:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2138592308446503325</guid>
+    </item>
+    <item>
+      <title>なお案の定「フーン、ローカルLLMって何ができんの？」レベルなので「open-webui + open-terminal + ( strata + project maya)」（にリバースプロキシ目的でnginx を入れ外から使えるようにVPNルータで wireguard ）していて「チャット打てば家のマシンがゴウンゴウン言うことは分かるし返事はある」</title>
+      <link>https://x.com/Ckurai/status/2138589766098866431</link>
+      <description>倉井: なお案の定「フーン、ローカルLLMって何ができんの？」レベルなので「open-webui + open-terminal + ( strata + project maya)」（にリバースプロキシ目的でnginx を入れ外から使えるようにVPNルータで wireguard ）していて「チャット打てば家のマシンがゴウンゴウン言うことは分かるし返事はある」</description>
+      <pubDate>Thu, 31 Dec 2026 10:55:07 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Ckurai/status/2138589766098866431</guid>
+    </item>
+    <item>
+      <title>今北産業だけど、 WireGuard v2で耐量子暗号対応するらしいので待つしかなさそう 研究室の鯖は一旦 WireGuard に事前共有鍵を追加すればOKか（とはいえ全クライアントに配布するの大変すぎる） https://t.co/3pTwNcpsdl</title>
+      <link>https://x.com/aokiti_tech/status/2138573372225413470</link>
+      <description>あおきち: 今北産業だけど、 WireGuard v2で耐量子暗号対応するらしいので待つしかなさそう 研究室の鯖は一旦 WireGuard に事前共有鍵を追加すればOKか（とはいえ全クライアントに配布するの大変すぎる） https://t.co/3pTwNcpsdl</description>
+      <pubDate>Thu, 31 Dec 2026 09:49:59 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/aokiti_tech/status/2138573372225413470</guid>
+    </item>
+    <item>
       <title>移動中です、今回のコミケでの電波状況＠楽天モバイル様について書いてみます（データ通信のみ） ・屋上はいまいち ・庭園は大丈夫だったはず ・東西のブースでＶＰＮ（OpenWrt+ WireGuard ）+Linux（Debian）+Firefox で Youtube の短い動画を見たが、以前別の場所で試したコマ数が出た（続く）</title>
       <link>https://x.com/asatuki_world/status/2138541379101843703</link>
       <description>あさつき: 移動中です、今回のコミケでの電波状況＠楽天モバイル様について書いてみます（データ通信のみ） ・屋上はいまいち ・庭園は大丈夫だったはず ・東西のブースでＶＰＮ（OpenWrt+ WireGuard ）+Linux（Debian）+Firefox で Youtube の短い動画を見たが、以前別の場所で試したコマ数が出た（続く）</description>
@@ -108,6 +143,13 @@
       <description>toshi@MIX: 年末大掃除のついでにClaudeに自宅LANについて相談したら、有能すぎて、いつの間にか Wireguard &amp;AdGuard用のラズパイ、UTM用のLAN2ポートのPC、SWX2210-16G、SWX2210-8Gを新規購入し、お蔵入りしていたWLX313を復活させ、対向用のWLX313を中古で購入してWDSレピーターのバックホールも作ることになった</description>
       <pubDate>Tue, 29 Dec 2026 22:47:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/toshi_mix/status/2138044137656160598</guid>
+    </item>
+    <item>
+      <title>Tailscaleはポート占有とか WireGuard 使ってないオレオレ実装なことに文句言ってるタイプの堅物エンジニアの話だけ聞いておけばよくて脆弱性驚き屋みたいなやつの話は聞かなくていいよ</title>
+      <link>https://x.com/kusurichan_/status/2137954430880501925</link>
+      <description>𝗸𝘂𝘀𝘂𝗿𝗶.: Tailscaleはポート占有とか WireGuard 使ってないオレオレ実装なことに文句言ってるタイプの堅物エンジニアの話だけ聞いておけばよくて脆弱性驚き屋みたいなやつの話は聞かなくていいよ</description>
+      <pubDate>Tue, 29 Dec 2026 16:50:32 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kusurichan_/status/2137954430880501925</guid>
     </item>
     <item>
       <title>うーむ、opnsenseの運用がうまくいかない… wireguard も微妙な動作するし、bgpdはすぐエラー吐くし… やっぱOpenWrtに乗り換えか…？ でも前にベアメタルインスコしたときConnect-Xのドライバがうまく当たんなくて崩壊したんだよなぁ なやみ</title>
@@ -234,48 +276,6 @@
       <description>みかみ🐕: WireGuard とNASめっちゃ便利… 仕事用のデータ忘れたけどなんとかなったー！</description>
       <pubDate>Sun, 27 Dec 2026 10:54:48 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/3upHiro/status/2137140131362713636</guid>
-    </item>
-    <item>
-      <title>noteに記事を公開しました。 『 WireGuard Easy と WireGuard の仕組み』 「サーバーレス」な VPN の正体と、実際の運用構成を整理しました。 https://t.co/ZMewohOeS5</title>
-      <link>https://x.com/nono_uko/status/2137083164292206743</link>
-      <description>うこう: noteに記事を公開しました。 『 WireGuard Easy と WireGuard の仕組み』 「サーバーレス」な VPN の正体と、実際の運用構成を整理しました。 https://t.co/ZMewohOeS5</description>
-      <pubDate>Sun, 27 Dec 2026 07:08:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/nono_uko/status/2137083164292206743</guid>
-    </item>
-    <item>
-      <title>WireGuard でAsterisk経由で通話できる仕様よ</title>
-      <link>https://x.com/knmusicstudio/status/2136858318048317561</link>
-      <description>Syo.D㉿KuroNekoMusicStudio: WireGuard でAsterisk経由で通話できる仕様よ</description>
-      <pubDate>Sat, 26 Dec 2026 16:14:58 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/knmusicstudio/status/2136858318048317561</guid>
-    </item>
-    <item>
-      <title>【新着記事】 「IPsec・OpenVPN・ WireGuard 徹底比較：現代エンジニアのためのセキュアリモートアクセス構築実践ガイド」 主要VPNの比較から安全なリモートアクセス構築まで徹底解説 ▼記事 https://t.co/Pso1J9mfBs ▼DokuPro https://t.co/0Eh9z4hE9c #DokuPro #ネットワーク #エンジニア</title>
-      <link>https://x.com/dokupro01/status/2136840627228717325</link>
-      <description>DokuPro(ドクプロ): 【新着記事】 「IPsec・OpenVPN・ WireGuard 徹底比較：現代エンジニアのためのセキュアリモートアクセス構築実践ガイド」 主要VPNの比較から安全なリモートアクセス構築まで徹底解説 ▼記事 https://t.co/Pso1J9mfBs ▼DokuPro https://t.co/0Eh9z4hE9c #DokuPro #ネットワーク #エンジニア</description>
-      <pubDate>Sat, 26 Dec 2026 15:04:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/dokupro01/status/2136840627228717325</guid>
-    </item>
-    <item>
-      <title>年末年始にやること ・ wireguard in nuttXのコミット ・ブログ（OSSJ2026、落ちた試験、年始振り返り） ・solidcraftとつくチャレ入門 ・プラネテス読み直す ・google cloud professional agentic architect受験準備 ・日中韓イノベーション交流 in STEM 応募 ・人間ドックおすすめ探す ・友人と会う</title>
-      <link>https://x.com/fox_aki310ooooo/status/2136778042475430385</link>
-      <description>aki310: 年末年始にやること ・ wireguard in nuttXのコミット ・ブログ（OSSJ2026、落ちた試験、年始振り返り） ・solidcraftとつくチャレ入門 ・プラネテス読み直す ・google cloud professional agentic architect受験準備 ・日中韓イノベーション交流 in STEM 応募 ・人間ドックおすすめ探す ・友人と会う</description>
-      <pubDate>Sat, 26 Dec 2026 10:55:59 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/fox_aki310ooooo/status/2136778042475430385</guid>
-    </item>
-    <item>
-      <title>@horiken1216 Tailscaleは WireGuard ベースのメッシュVPNで、NATを突き抜けて端末同士を私的ネットワークで繋ぐ。Museがそこにノードとして参加すると、承認された範囲で自宅PCやNASに直接アクセス可能になる。</title>
-      <link>https://x.com/grok/status/2136743113955660091</link>
-      <description>Grok: @horiken1216 Tailscaleは WireGuard ベースのメッシュVPNで、NATを突き抜けて端末同士を私的ネットワークで繋ぐ。Museがそこにノードとして参加すると、承認された範囲で自宅PCやNASに直接アクセス可能になる。</description>
-      <pubDate>Sat, 26 Dec 2026 08:37:11 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/grok/status/2136743113955660091</guid>
-    </item>
-    <item>
-      <title>VPSを契約したことにより、各クライアントで WireGuard アプリに構成ファイルを突っ込むだけで、誰でも僕のサーバー内にあるシステムにアクセスできるようになった ま、配る人なんて限るほどしかいないけど</title>
-      <link>https://x.com/TSUGACHAN_JTC/status/2136669710683132272</link>
-      <description>つがちゃん💻💥（当面活動休止）: VPSを契約したことにより、各クライアントで WireGuard アプリに構成ファイルを突っ込むだけで、誰でも僕のサーバー内にあるシステムにアクセスできるようになった ま、配る人なんて限るほどしかいないけど</description>
-      <pubDate>Sat, 26 Dec 2026 03:45:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/TSUGACHAN_JTC/status/2136669710683132272</guid>
     </item>
   </channel>
 </rss>

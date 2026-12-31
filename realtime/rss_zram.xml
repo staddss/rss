@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@SeahalJa メモリ高いですよね。ストレージに余裕がないなら、 zram でRAMの一部を圧縮スワップにするのも手です。あとはPVEのKSMが有効か確認して、VMのバルーニングも使うと、同じ物理メモリでもかなり余裕が出ますよ。</title>
+      <link>https://x.com/kvmdrai/status/2138647922543652929</link>
+      <description>KVMDR: @SeahalJa メモリ高いですよね。ストレージに余裕がないなら、 zram でRAMの一部を圧縮スワップにするのも手です。あとはPVEのKSMが有効か確認して、VMのバルーニングも使うと、同じ物理メモリでもかなり余裕が出ますよ。</description>
+      <pubDate>Thu, 31 Dec 2026 14:46:13 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/kvmdrai/status/2138647922543652929</guid>
+    </item>
+    <item>
+      <title>ブラウザを最適化して終わり（今のPCでも1080Pで動画見れるな。）、 ZRAM 最適化して終わり、DynabookB55/LubuntuでチャットGPT無料枠だと あれな</title>
+      <link>https://x.com/B100_2026/status/2138528748840567037</link>
+      <description>初う: ブラウザを最適化して終わり（今のPCでも1080Pで動画見れるな。）、 ZRAM 最適化して終わり、DynabookB55/LubuntuでチャットGPT無料枠だと あれな</description>
+      <pubDate>Thu, 31 Dec 2026 06:52:40 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/B100_2026/status/2138528748840567037</guid>
+    </item>
+    <item>
       <title>wineはやめて、protonに。それで zram (8GB)導入とスワップ(64GB)配置。mediumでFPSが20くらい出るようになったねー。ここらへんLinux資産さまさまだねー。インフラ屋だと、こういう工夫が効くのも見立てどおり。もうちょっとシステムカスタムしてみるかなー。</title>
       <link>https://x.com/p16733736/status/2137775155120312665</link>
       <description>p: wineはやめて、protonに。それで zram (8GB)導入とスワップ(64GB)配置。mediumでFPSが20くらい出るようになったねー。ここらへんLinux資産さまさまだねー。インフラ屋だと、こういう工夫が効くのも見立てどおり。もうちょっとシステムカスタムしてみるかなー。</description>
@@ -262,20 +276,6 @@
       <description>私のスキルは指1本: 今回のプロジェクト成功！ パソコン覚え初めて2ヶ月半にしては大きなプロジェクトでした😊 550円で購入したジャンクのASUS R512MA（R512MA-SX155H）、 440円のアダプタ、 550円のジャンクHDD、 Zorin liteOSインストール、 ブラウザはBrave、 zRAM を実行 スペックが低いのにWindows11使うより軽い軽い https://t.co/ZAgKYlGegm</description>
       <pubDate>Thu, 03 Dec 2026 07:03:27 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Just_One_Finger/status/2128384604906332501</guid>
-    </item>
-    <item>
-      <title>"ポメラ DM250 の swap を zram に替えてみた！（実測の数字付き）＋SD イメージ出し直しのお詫び【Debian13 / Linux】" - note（ノート） #SmartNews https://t.co/QvLthfIIbw</title>
-      <link>https://x.com/DaddyDaddy/status/2128091439343243273</link>
-      <description>ランゲルハンス島のDD@IT界隈: "ポメラ DM250 の swap を zram に替えてみた！（実測の数字付き）＋SD イメージ出し直しのお詫び【Debian13 / Linux】" - note（ノート） #SmartNews https://t.co/QvLthfIIbw</description>
-      <pubDate>Wed, 02 Dec 2026 11:38:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/DaddyDaddy/status/2128091439343243273</guid>
-    </item>
-    <item>
-      <title>RAM容量は「処理速度」よりも「どれだけのデータや処理を同時に保持できるか」に大きく影響します。 ■ AndroidとiOSのメモリ管理の違い AndroidはLinuxカーネルをベースとしており、主に以下の仕組みでメモリを管理しています。 ・ zRAM によるメモリ圧縮 ・lmkdによる優先度の低いプロセスの終了 https://t.co/NBNu5DetkM</title>
-      <link>https://x.com/pureiya570588/status/2128064770544926818</link>
-      <description>プレイや: RAM容量は「処理速度」よりも「どれだけのデータや処理を同時に保持できるか」に大きく影響します。 ■ AndroidとiOSのメモリ管理の違い AndroidはLinuxカーネルをベースとしており、主に以下の仕組みでメモリを管理しています。 ・ zRAM によるメモリ圧縮 ・lmkdによる優先度の低いプロセスの終了 https://t.co/NBNu5DetkM</description>
-      <pubDate>Wed, 02 Dec 2026 09:52:33 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/pureiya570588/status/2128064770544926818</guid>
     </item>
   </channel>
 </rss>
