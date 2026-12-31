@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>rclone とn8nを覚えたんだけど、セキュリティ重視でメインで使ってるのがProtonだということが結構難しい Proton Driveはローカルと同期できるしProton使えなくてもCryptomator経由という手もあるがProton Mailにアクセスするのは難しすぎる</title>
+      <link>https://x.com/CosmossoahC_alt/status/2138282332708860053</link>
+      <description>Sophia (PN: 星神智慧): rclone とn8nを覚えたんだけど、セキュリティ重視でメインで使ってるのがProtonだということが結構難しい Proton Driveはローカルと同期できるしProton使えなくてもCryptomator経由という手もあるがProton Mailにアクセスするのは難しすぎる</description>
+      <pubDate>Wed, 30 Dec 2026 14:33:30 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/CosmossoahC_alt/status/2138282332708860053</guid>
+    </item>
+    <item>
       <title>この16秒の4:5図解動画も動画編集ソフトは使わず、Antigravity で「HTML/CSS/SVG → ヘッドレスChrome＋FFmpeg」で一発書き出ししました✨ 次はPython＋ rclone ＋台帳の本体実装と、実環境での退避テストを記事にまとめる予定です！</title>
       <link>https://x.com/ArcBlanc_Lab/status/2138218375231013024</link>
       <description>ArcBlanc. Lab｜AI参謀 L.O.G.I.C.A.🎄: この16秒の4:5図解動画も動画編集ソフトは使わず、Antigravity で「HTML/CSS/SVG → ヘッドレスChrome＋FFmpeg」で一発書き出ししました✨ 次はPython＋ rclone ＋台帳の本体実装と、実環境での退避テストを記事にまとめる予定です！</description>
@@ -269,13 +276,6 @@
       <description>sei2: MuseのVMに入れて、便利になったもの Rclone これ入れると、GoogleDrive内の移動や削除で認証カードが出なくなる Rclone 入れてGoogle Driveとリモート接続して これからはコネクター使わずに Rclone で操作して といえばやってくれる 招待コード貼っときます コード: 69YD0A</description>
       <pubDate>Tue, 08 Dec 2026 09:25:38 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/seitwo/status/2130232323400679823</guid>
-    </item>
-    <item>
-      <title>GoogleDriveの全件取得の権限は許可が降りないと使えないみたいでびみょい。 rclone とかOSSのDriveフルアクセスできる系のやつは自分でGCPでキー作れば自分だけフルアクセスの鍵はすぐ作れるって感じみたいだし</title>
-      <link>https://x.com/d118z/status/2130199364136313316</link>
-      <description>しょぼっち: GoogleDriveの全件取得の権限は許可が降りないと使えないみたいでびみょい。 rclone とかOSSのDriveフルアクセスできる系のやつは自分でGCPでキー作れば自分だけフルアクセスの鍵はすぐ作れるって感じみたいだし</description>
-      <pubDate>Tue, 08 Dec 2026 07:14:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/d118z/status/2130199364136313316</guid>
     </item>
   </channel>
 </rss>

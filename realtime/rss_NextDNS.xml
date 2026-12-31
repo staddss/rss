@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22NextDNS%22</link>
     <description>Latest search results for '"NextDNS"' on Yahoo! Realtime Search</description>
     <item>
+      <title>初回はDNSフィルタリング。 ・Cisco Umbrella / OpenDNS ・ NextDNS ・Quad9 悪意のあるドメインへのアクセスをブロックする対策で、導入が比較的簡単で費用対効果も高いとのこと。 https://t.co/VD74OlG1E8</title>
+      <link>https://x.com/YukoWatanabe_US/status/2138281411207700785</link>
+      <description>Yuko Watanabe｜サイバーセキュリティ: 初回はDNSフィルタリング。 ・Cisco Umbrella / OpenDNS ・ NextDNS ・Quad9 悪意のあるドメインへのアクセスをブロックする対策で、導入が比較的簡単で費用対効果も高いとのこと。 https://t.co/VD74OlG1E8</description>
+      <pubDate>Wed, 30 Dec 2026 14:29:50 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/YukoWatanabe_US/status/2138281411207700785</guid>
+    </item>
+    <item>
       <title>来年何がどうなるかわからないので、父母が住んでる実家のネットワークセキュリティを向上しておいた。 1: NextDNS + DoT (DNS over https) 2: router firmware update (automated) 3: IoT機器とそれ以外でネットワークを分離 4: 詐欺電話ブロッカー (https://t.co/vx6GuWs23w)</title>
       <link>https://x.com/kzk_mover/status/2138224632012419379</link>
       <description>Kazuki Ohta: 来年何がどうなるかわからないので、父母が住んでる実家のネットワークセキュリティを向上しておいた。 1: NextDNS + DoT (DNS over https) 2: router firmware update (automated) 3: IoT機器とそれ以外でネットワークを分離 4: 詐欺電話ブロッカー (https://t.co/vx6GuWs23w)</description>
@@ -269,13 +276,6 @@
       <description>Kdroidwin: uB-filter-by-kdroidwinも同程度かやや少ない これの意味誤解しかねないので再度説明 Bitdefender TrafficLightと同程度かやや少ないという意味で NextDNS のものと同程度かやや少ないという意味ではありません。</description>
       <pubDate>Wed, 16 Dec 2026 06:31:43 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Kdroidwin1/status/2133087659266637956</guid>
-    </item>
-    <item>
-      <title>NextDNS のこれかなり良いと思う。 特にIT知識ない人ほど 一晩で消えるような使い捨ての詐欺サイトでもかなりの割合でブロックしてくれる。 ちなみにBitdefender TrafficLightは NextDNS 脅威情報フィードがブロックするサイトの数割程度、uB-filter-by-kdroidwinも同程度かやや少ないという評価 https://t.co/CNJIWL7TYl</title>
-      <link>https://x.com/Kdroidwin1/status/2133086273288155400</link>
-      <description>Kdroidwin: NextDNS のこれかなり良いと思う。 特にIT知識ない人ほど 一晩で消えるような使い捨ての詐欺サイトでもかなりの割合でブロックしてくれる。 ちなみにBitdefender TrafficLightは NextDNS 脅威情報フィードがブロックするサイトの数割程度、uB-filter-by-kdroidwinも同程度かやや少ないという評価 https://t.co/CNJIWL7TYl</description>
-      <pubDate>Wed, 16 Dec 2026 06:26:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Kdroidwin1/status/2133086273288155400</guid>
     </item>
   </channel>
 </rss>
