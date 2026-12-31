@@ -5,11 +5,11 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Pipewire%22</link>
     <description>Latest search results for '"Pipewire"' on Yahoo! Realtime Search</description>
     <item>
-      <title>自宅ラボにUSBスピーカー繋げてSpotifyとradiko聴けるようにした。 Spotifyは公式リモート再生のSpotify Soloist。 radiko は Linux PC の出力先にネットワーク経由で自宅オーディオ LXC（ PipeWire ）を並べる。 ブラウザの音だけ飛ばせるのが便利。 ネットワーク経由とか出来るんだと勉強になった。</title>
-      <link>https://x.com/mckosei/status/2138229108152951059</link>
-      <description>MC KOSEI: 自宅ラボにUSBスピーカー繋げてSpotifyとradiko聴けるようにした。 Spotifyは公式リモート再生のSpotify Soloist。 radiko は Linux PC の出力先にネットワーク経由で自宅オーディオ LXC（ PipeWire ）を並べる。 ブラウザの音だけ飛ばせるのが便利。 ネットワーク経由とか出来るんだと勉強になった。</description>
-      <pubDate>Wed, 30 Dec 2026 11:02:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/mckosei/status/2138229108152951059</guid>
+      <title>@JP_sansan なんだったんでしょうね。恐らく PipeWire かな。そもそもインストールされてなかったかPulseAudio互換が死んでたとかですかね。ドライバーが死んでた可能性もありますね。エージェント型AIって便利ですね</title>
+      <link>https://x.com/Furisan_org/status/2138135956524007547</link>
+      <description>GUI_Furisan: @JP_sansan なんだったんでしょうね。恐らく PipeWire かな。そもそもインストールされてなかったかPulseAudio互換が死んでたとかですかね。ドライバーが死んでた可能性もありますね。エージェント型AIって便利ですね</description>
+      <pubDate>Wed, 30 Dec 2026 04:51:51 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Furisan_org/status/2138135956524007547</guid>
     </item>
     <item>
       <title>切断してから接続すると pipewire がクラッシュするからダリオの虎の子に修正させた(pacmanに乗ってないだけですでに修正はされてたっぽいけど)</title>

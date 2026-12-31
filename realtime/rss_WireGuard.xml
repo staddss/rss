@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>移動中です、今回のコミケでの電波状況＠楽天モバイル様について書いてみます（データ通信のみ） ・屋上はいまいち ・庭園は大丈夫だったはず ・東西のブースでＶＰＮ（OpenWrt+ WireGuard ）+Linux（Debian）+Firefox で Youtube の短い動画を見たが、以前別の場所で試したコマ数が出た（続く）</title>
+      <link>https://x.com/asatuki_world/status/2138541379101843703</link>
+      <description>あさつき: 移動中です、今回のコミケでの電波状況＠楽天モバイル様について書いてみます（データ通信のみ） ・屋上はいまいち ・庭園は大丈夫だったはず ・東西のブースでＶＰＮ（OpenWrt+ WireGuard ）+Linux（Debian）+Firefox で Youtube の短い動画を見たが、以前別の場所で試したコマ数が出た（続く）</description>
+      <pubDate>Thu, 31 Dec 2026 07:42:51 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/asatuki_world/status/2138541379101843703</guid>
+    </item>
+    <item>
+      <title>OpenWrt + WIreGuard で、peer から peer へのルーティングも設定して、どこでも LAN を強化した。</title>
+      <link>https://x.com/sakisan_28/status/2138528547841142924</link>
+      <description>Takayuki Iwasaki: OpenWrt + WIreGuard で、peer から peer へのルーティングも設定して、どこでも LAN を強化した。</description>
+      <pubDate>Thu, 31 Dec 2026 06:51:52 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sakisan_28/status/2138528547841142924</guid>
+    </item>
+    <item>
       <title>Questに WireGuard クライアントのアプリを入れてVPN接続を試してみたけど、ただでさえ貧弱なWiFi環境なのにそこから先もリモート接続とか使い物になるわけがなかった</title>
       <link>https://x.com/mega2501/status/2138322780987011257</link>
       <description>めが🚮🚾: Questに WireGuard クライアントのアプリを入れてVPN接続を試してみたけど、ただでさえ貧弱なWiFi環境なのにそこから先もリモート接続とか使い物になるわけがなかった</description>
@@ -262,20 +276,6 @@
       <description>つがちゃん💻💥（当面活動休止）: VPSを契約したことにより、各クライアントで WireGuard アプリに構成ファイルを突っ込むだけで、誰でも僕のサーバー内にあるシステムにアクセスできるようになった ま、配る人なんて限るほどしかいないけど</description>
       <pubDate>Sat, 26 Dec 2026 03:45:31 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/TSUGACHAN_JTC/status/2136669710683132272</guid>
-    </item>
-    <item>
-      <title>@qash_NFT WireGuard 内の仮想Lanに割り当てられてた内部番号だったみたいで問題なかったみたいでしたが、AI執筆部分を流し見しただけだったので普通に見逃してたので報告助かります...！</title>
-      <link>https://x.com/kasousekai2/status/2136666101094453571</link>
-      <description>せっか: @qash_NFT WireGuard 内の仮想Lanに割り当てられてた内部番号だったみたいで問題なかったみたいでしたが、AI執筆部分を流し見しただけだったので普通に見逃してたので報告助かります...！</description>
-      <pubDate>Sat, 26 Dec 2026 03:31:10 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/kasousekai2/status/2136666101094453571</guid>
-    </item>
-    <item>
-      <title>素の Wireguard ならデーモンは要らないけども、tailscaledは最近も耐量子計算機暗号を追加したりしてて攻撃対象領域の増加に余念がない</title>
-      <link>https://x.com/s3_odara/status/2136661408289092030</link>
-      <description>odara: 素の Wireguard ならデーモンは要らないけども、tailscaledは最近も耐量子計算機暗号を追加したりしてて攻撃対象領域の増加に余念がない</description>
-      <pubDate>Sat, 26 Dec 2026 03:12:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/s3_odara/status/2136661408289092030</guid>
     </item>
   </channel>
 </rss>

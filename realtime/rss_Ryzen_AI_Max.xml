@@ -5,18 +5,18 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Ryzen%20AI%20Max%22</link>
     <description>Latest search results for '"Ryzen AI Max"' on Yahoo! Realtime Search</description>
     <item>
+      <title>17日で16回更新したStrataはプロンプト処理が390から2,047 tok/sになった Ryzen AI Max + 395でQwen4-35B-A3Bを測り直したQiitaの比較 生成速度はGufo 0.45.0が98.5 tok/sでStrata 0.2.46は67.1 tok/s 入力処理の差は前回の4倍以上から1.7〜1.8倍まで縮んだ</title>
+      <link>https://x.com/_TK_YM_/status/2138507997286457705</link>
+      <description>TKYM: 17日で16回更新したStrataはプロンプト処理が390から2,047 tok/sになった Ryzen AI Max + 395でQwen4-35B-A3Bを測り直したQiitaの比較 生成速度はGufo 0.45.0が98.5 tok/sでStrata 0.2.46は67.1 tok/s 入力処理の差は前回の4倍以上から1.7〜1.8倍まで縮んだ</description>
+      <pubDate>Thu, 31 Dec 2026 05:30:12 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/_TK_YM_/status/2138507997286457705</guid>
+    </item>
+    <item>
       <title>Qwen4-35B-A3Bの新しく出たUD3.5版のUD-Q4_K_XL、かなり結果が良かったのでGeminiさんにレポートまとめてもらったw 興味ある人だけ。 Unsloth Dynamic v3.5 の **Qwen4-35B-A3B `UD-Q4_K_XL`**（＋BF16 PLE）を **EVO-X2（ Ryzen AI MAX + 395）× Strata `0.1.98`** で 100 問ベンチ（8 https://t.co/g2SX7bCTkQ</title>
       <link>https://x.com/TaroKichijo/status/2138285686784659954</link>
       <description>Kichitaro (Kichi Shotaro): Qwen4-35B-A3Bの新しく出たUD3.5版のUD-Q4_K_XL、かなり結果が良かったのでGeminiさんにレポートまとめてもらったw 興味ある人だけ。 Unsloth Dynamic v3.5 の **Qwen4-35B-A3B `UD-Q4_K_XL`**（＋BF16 PLE）を **EVO-X2（ Ryzen AI MAX + 395）× Strata `0.1.98`** で 100 問ベンチ（8 https://t.co/g2SX7bCTkQ</description>
       <pubDate>Wed, 30 Dec 2026 14:46:49 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/TaroKichijo/status/2138285686784659954</guid>
-    </item>
-    <item>
-      <title>@investorRIS 4月にAMD Ryzen AI Max + 395 128GBのノートを買ってローカルLLMを動かしてますよ…でも遅い😂 しかもノートPCのくせにドライヤーみたいな熱風が出て怖い だからミニPCを買おうかと検討中です（70万円） この年末年始はネットワーク設計の自動化にチャレンジ中です🤗</title>
-      <link>https://x.com/UvA3NFjLzkDpiS5/status/2138271644229804039</link>
-      <description>うばさん: @investorRIS 4月にAMD Ryzen AI Max + 395 128GBのノートを買ってローカルLLMを動かしてますよ…でも遅い😂 しかもノートPCのくせにドライヤーみたいな熱風が出て怖い だからミニPCを買おうかと検討中です（70万円） この年末年始はネットワーク設計の自動化にチャレンジ中です🤗</description>
-      <pubDate>Wed, 30 Dec 2026 13:51:01 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/UvA3NFjLzkDpiS5/status/2138271644229804039</guid>
     </item>
     <item>
       <title>@investorRIS 個人的にはAMD Ryzen AI Max + 500シリーズを期待したいですね 流石に今のGPUは高すぎて手が出ません😂</title>
@@ -136,6 +136,13 @@
       <description>OdaKaichi: 中華でもAsRockでも良いから RYZEN AI Max で通常のdimmスロットでメモリ載せられるマザー作ってくれないかな〜？</description>
       <pubDate>Tue, 29 Dec 2026 03:49:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/pkaichi/status/2137757753468911654</guid>
+    </item>
+    <item>
+      <title>anima-cpu、さらなる最適化を加えて生成速度を2倍以上高速化することに成功しました！ 最適化前と比べて1画素も変化しないことを検証済で、おそらく Muse でも高速化できていると思います。最近のCPUなら対応しているものが多いと思うのでぜひお試しください ※下の画像は EVO-X2 ( Ryzen AI Max + https://t.co/ETnToLUDu6 https://t.co/trpU2wLoKL</title>
+      <link>https://x.com/gosrum/status/2137757266959118399</link>
+      <description>金のニワトリ: anima-cpu、さらなる最適化を加えて生成速度を2倍以上高速化することに成功しました！ 最適化前と比べて1画素も変化しないことを検証済で、おそらく Muse でも高速化できていると思います。最近のCPUなら対応しているものが多いと思うのでぜひお試しください ※下の画像は EVO-X2 ( Ryzen AI Max + https://t.co/ETnToLUDu6 https://t.co/trpU2wLoKL</description>
+      <pubDate>Tue, 29 Dec 2026 03:47:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gosrum/status/2137757266959118399</guid>
     </item>
     <item>
       <title>【AI News JP 業界ニュース】 PALIT、Ryzen搭載ミニPCを3機種発表 - Ryzen AI Max + 395と128GBメモリを搭載するモデルも AI News JPでAI業界の情報をまとめて確認できます。 https://t.co/1sD7wyXAuT https://t.co/yFXsiyhsYI</title>
@@ -269,13 +276,6 @@
       <description>AI PCウォッチ: 【7,630億。動かしたのは、PCたった1台！】 DeepSeek V4.1 Flash × AMD Ryzen AI Max PRO 400 この規模で、ローカル推論。 で、1秒間にどれだけ書けたと思う？ 実測値と仕組みは返信の記事へ👇</description>
       <pubDate>Fri, 25 Dec 2026 18:20:20 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ai_pc_watch/status/2136527478692958372</guid>
-    </item>
-    <item>
-      <title>Muse Glimmer 1.5 の生成速度を 37.5 → 47.2 tok/s、26% 速くしました。AMD Ryzen AI Max + 395 を積んだ EVO-X2 でツリー型の投機的デコーディングを独自に GPU カーネルに組み込み、出力はビット単位で一致。 推論エンジン Gufo の拡張に当てるパッチも、GitHub で公開しています。</title>
-      <link>https://x.com/nabe2030/status/2136460554655166543</link>
-      <description>なべ: Muse Glimmer 1.5 の生成速度を 37.5 → 47.2 tok/s、26% 速くしました。AMD Ryzen AI Max + 395 を積んだ EVO-X2 でツリー型の投機的デコーディングを独自に GPU カーネルに組み込み、出力はビット単位で一致。 推論エンジン Gufo の拡張に当てるパッチも、GitHub で公開しています。</description>
-      <pubDate>Fri, 25 Dec 2026 13:54:24 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/nabe2030/status/2136460554655166543</guid>
     </item>
   </channel>
 </rss>

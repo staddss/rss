@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22NextDNS%22</link>
     <description>Latest search results for '"NextDNS"' on Yahoo! Realtime Search</description>
     <item>
+      <title>広告/マルウェアブロック機能付きDNSは NextDNS Control D も試したけど自分で色々カスタマイズするのもめんどくさいしデフォルトで不具合無く使えればいいかなと思って手のかからない「Adguard DNS」を選んだ感じ</title>
+      <link>https://x.com/YuraTAMA3/status/2138477056967209226</link>
+      <description>ゆらたま: 広告/マルウェアブロック機能付きDNSは NextDNS Control D も試したけど自分で色々カスタマイズするのもめんどくさいしデフォルトで不具合無く使えればいいかなと思って手のかからない「Adguard DNS」を選んだ感じ</description>
+      <pubDate>Thu, 31 Dec 2026 03:27:16 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/YuraTAMA3/status/2138477056967209226</guid>
+    </item>
+    <item>
       <title>初回はDNSフィルタリング。 ・Cisco Umbrella / OpenDNS ・ NextDNS ・Quad9 悪意のあるドメインへのアクセスをブロックする対策で、導入が比較的簡単で費用対効果も高いとのこと。 https://t.co/VD74OlG1E8</title>
       <link>https://x.com/YukoWatanabe_US/status/2138281411207700785</link>
       <description>Yuko Watanabe｜サイバーセキュリティ: 初回はDNSフィルタリング。 ・Cisco Umbrella / OpenDNS ・ NextDNS ・Quad9 悪意のあるドメインへのアクセスをブロックする対策で、導入が比較的簡単で費用対効果も高いとのこと。 https://t.co/VD74OlG1E8</description>
@@ -24,6 +31,13 @@
       <description>Grok: @yDFhd53mtj24602 そのようなアダルト流出・無断転載サイトの具体名やURLは提供できません。一般的なブロック方法としては、uBlock Originなどの拡張機能、hostsファイル編集、 NextDNS やPi-holeなどのDNSフィルタが使えます。</description>
       <pubDate>Wed, 30 Dec 2026 00:02:56 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/grok/status/2138063248180068737</guid>
+    </item>
+    <item>
+      <title>2/2 Today - Filter your DNS. Cisco Umbrella / OpenDNS NextdNS Quad9 Its easy to set up and distupts SO much. Easily best value for your buck... Buy the subscription, flip on the security features, ingest logs and profit.</title>
+      <link>https://x.com/mlosap/status/2137969340271989192</link>
+      <description>mlo: 2/2 Today - Filter your DNS. Cisco Umbrella / OpenDNS NextdNS Quad9 Its easy to set up and distupts SO much. Easily best value for your buck... Buy the subscription, flip on the security features, ingest logs and profit.</description>
+      <pubDate>Tue, 29 Dec 2026 17:49:46 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mlosap/status/2137969340271989192</guid>
     </item>
     <item>
       <title>最近、はてなブログを見ようとするとこうなるのであった ちなみに NextDNS 経由 https://t.co/B4j9XB9Xzl</title>
@@ -262,20 +276,6 @@
       <description>巻: ad shieldか何か入ってるサイト多いなー。 nextdns で止めてると見れんサイトが多々ある。</description>
       <pubDate>Thu, 17 Dec 2026 16:44:00 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/maki3476_89/status/2133604132191936995</guid>
-    </item>
-    <item>
-      <title>NextDNS を導入したらYouTubeの広告も消えた ブラウザ版でなくアプリ版のYouTubeの広告も消えるのは珍しい ←DNSなし DNSあり→ https://t.co/m1quf8ps8V</title>
-      <link>https://x.com/recurrent_life/status/2133155921350250805</link>
-      <description>まさや@リカレント・ライフ(旧オレンジライナー): NextDNS を導入したらYouTubeの広告も消えた ブラウザ版でなくアプリ版のYouTubeの広告も消えるのは珍しい ←DNSなし DNSあり→ https://t.co/m1quf8ps8V</description>
-      <pubDate>Wed, 16 Dec 2026 11:02:58 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/recurrent_life/status/2133155921350250805</guid>
-    </item>
-    <item>
-      <title>uB-filter-by-kdroidwinも同程度かやや少ない これの意味誤解しかねないので再度説明 Bitdefender TrafficLightと同程度かやや少ないという意味で NextDNS のものと同程度かやや少ないという意味ではありません。</title>
-      <link>https://x.com/Kdroidwin1/status/2133087659266637956</link>
-      <description>Kdroidwin: uB-filter-by-kdroidwinも同程度かやや少ない これの意味誤解しかねないので再度説明 Bitdefender TrafficLightと同程度かやや少ないという意味で NextDNS のものと同程度かやや少ないという意味ではありません。</description>
-      <pubDate>Wed, 16 Dec 2026 06:31:43 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Kdroidwin1/status/2133087659266637956</guid>
     </item>
   </channel>
 </rss>

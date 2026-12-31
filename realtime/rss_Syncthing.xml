@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>SyncThing のAndroid側～PCまで一気に同期するの、どう設定するんだっけな。</title>
+      <link>https://x.com/K_akiya/status/2138552772471701857</link>
+      <description>K_akiya: SyncThing のAndroid側～PCまで一気に同期するの、どう設定するんだっけな。</description>
+      <pubDate>Thu, 31 Dec 2026 08:28:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/K_akiya/status/2138552772471701857</guid>
+    </item>
+    <item>
       <title>古いPCをサーバー化する人、これ知らないとメモリ溶ける 8GBミニPCでDocker組むとき、同期目的ならNextcloudは重すぎ Syncthing に替えるだけでだいぶ軽い 追加前に free -h で2GB前後の余白も見ておきたい！ https://t.co/bFTageS9Y3</title>
       <link>https://x.com/ranespire/status/2137852425532834096</link>
       <description>レイン | SaaS作るエンジニア: 古いPCをサーバー化する人、これ知らないとメモリ溶ける 8GBミニPCでDocker組むとき、同期目的ならNextcloudは重すぎ Syncthing に替えるだけでだいぶ軽い 追加前に free -h で2GB前後の余白も見ておきたい！ https://t.co/bFTageS9Y3</description>
@@ -276,13 +283,6 @@
       <description>ぺったん@XRPArmy: Syncthing がすこぶる便利！</description>
       <pubDate>Tue, 08 Dec 2026 03:55:48 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/NagWeb/status/2130149319101845792</guid>
-    </item>
-    <item>
-      <title>ほへー、なんと自宅サーバーをOneDriveみたいにローカルフォルダと同期させる Syncthing なるツールがあって、確かにできた。こやつをtailscaleを使うとSMBの接続が途切れても引き続き同期が進行するのでまぁまぁ外からでも同期はやってくれると。メンテナンスどのくらい手がかかるのかわからんが便利</title>
-      <link>https://x.com/mtkw_t/status/2129557795439825342</link>
-      <description>mtkw: ほへー、なんと自宅サーバーをOneDriveみたいにローカルフォルダと同期させる Syncthing なるツールがあって、確かにできた。こやつをtailscaleを使うとSMBの接続が途切れても引き続き同期が進行するのでまぁまぁ外からでも同期はやってくれると。メンテナンスどのくらい手がかかるのかわからんが便利</description>
-      <pubDate>Sun, 06 Dec 2026 12:45:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/mtkw_t/status/2129557795439825342</guid>
     </item>
   </channel>
 </rss>

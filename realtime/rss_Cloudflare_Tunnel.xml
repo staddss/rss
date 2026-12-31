@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Rails のランタイムが AWS も高すぎて辟易してたので、もう Proxmox VE の環境で運用すると決めたのだが、果たしてどうだろうか？ Cloudflare Tunnel で K8s の上で運用するつもりなんだが。</title>
+      <link>https://x.com/SeahalJa/status/2138513074160357584</link>
+      <description>SEAHAL(Ja): Rails のランタイムが AWS も高すぎて辟易してたので、もう Proxmox VE の環境で運用すると決めたのだが、果たしてどうだろうか？ Cloudflare Tunnel で K8s の上で運用するつもりなんだが。</description>
+      <pubDate>Thu, 31 Dec 2026 05:50:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/SeahalJa/status/2138513074160357584</guid>
+    </item>
+    <item>
       <title>@Nubia_ZUltra ドメインあるなら Cloudflare Tunnel が一番楽だと思う、開放いらないし Web鯖はApacheでもnginxでも適当に選んでもろて(</title>
       <link>https://x.com/Link_2011A/status/2138115253200359714</link>
       <description>Link.2011: @Nubia_ZUltra ドメインあるなら Cloudflare Tunnel が一番楽だと思う、開放いらないし Web鯖はApacheでもnginxでも適当に選んでもろて(</description>
@@ -269,13 +276,6 @@
       <description>🍣大河内健太郎🕊🩸: @dskdsk_ana @kanaxpon @96ssbike 共有レンタルサーバーで Cloudflare WAF を使用する場合の注意点として、 オリジンのIPを直接指定すれば Cloudflare を迂回できてしまう認識ですがあってますかね？ (VPSやクラウドなら Cloudflare Tunnel を使えば安全)</description>
       <pubDate>Fri, 18 Dec 2026 00:04:08 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/nanasess/status/2133714894541468101</guid>
-    </item>
-    <item>
-      <title>apacheのmod_php経由の脆弱性あるやん 家のノーガードラズパイ大丈夫かな あっちも Cloudflare Tunnel 経由だけにしようかな</title>
-      <link>https://x.com/hakase329/status/2133708375523574186</link>
-      <description>hakase329: apacheのmod_php経由の脆弱性あるやん 家のノーガードラズパイ大丈夫かな あっちも Cloudflare Tunnel 経由だけにしようかな</description>
-      <pubDate>Thu, 17 Dec 2026 23:38:13 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hakase329/status/2133708375523574186</guid>
     </item>
   </channel>
 </rss>
