@@ -5,6 +5,20 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Webシステムのセキュリティ 固定IPなしで WireGuard のみってあり？</title>
+      <link>https://x.com/oyomechan_fight/status/2138906686564036955</link>
+      <description>みどりのよめこ: Webシステムのセキュリティ 固定IPなしで WireGuard のみってあり？</description>
+      <pubDate>Fri, 01 Jan 2027 07:54:27 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/oyomechan_fight/status/2138906686564036955</guid>
+    </item>
+    <item>
+      <title>スマートフォンでchatgptから指示を出して、社内サーバーのcodex app serverにmcpで接続させて、同じく社内リポジトリにもmcp接続して開発させる。 電車の中でも開発できてしまって便利な時代になったと思う。 sshで社内テストサーバーへdeployさせて、 wireguard 経由でスマートフォンからチェック。</title>
+      <link>https://x.com/yukik_1219/status/2138839013498962032</link>
+      <description>Yuki: スマートフォンでchatgptから指示を出して、社内サーバーのcodex app serverにmcpで接続させて、同じく社内リポジトリにもmcp接続して開発させる。 電車の中でも開発できてしまって便利な時代になったと思う。 sshで社内テストサーバーへdeployさせて、 wireguard 経由でスマートフォンからチェック。</description>
+      <pubDate>Fri, 01 Jan 2027 03:25:33 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/yukik_1219/status/2138839013498962032</guid>
+    </item>
+    <item>
       <title>wireguard がち？</title>
       <link>https://x.com/tactilium/status/2138654338830705127</link>
       <description>cely chan: wireguard がち？</description>
@@ -262,20 +276,6 @@
       <description>siba: CF Zero Trust便利だニャン♥してたけど無駄に折り返し通信したい（どこで使うんだ？）から WireGuard でもこさえるか</description>
       <pubDate>Mon, 28 Dec 2026 06:19:32 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/siba018/status/2137433247856648210</guid>
-    </item>
-    <item>
-      <title>wireguard で接続しようと思ったけどめんどくさかったんでとりあえずIPv6で接続した IPv6最高</title>
-      <link>https://x.com/b3lyp_6/status/2137406614542192702</link>
-      <description>新人Vtuber B3LYP: wireguard で接続しようと思ったけどめんどくさかったんでとりあえずIPv6で接続した IPv6最高</description>
-      <pubDate>Mon, 28 Dec 2026 04:33:42 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/b3lyp_6/status/2137406614542192702</guid>
-    </item>
-    <item>
-      <title>家の外からアクセスする用の wireguard に繋げばいいけど釈然としないな</title>
-      <link>https://x.com/b3lyp_6/status/2137404408124371079</link>
-      <description>新人Vtuber B3LYP: 家の外からアクセスする用の wireguard に繋げばいいけど釈然としないな</description>
-      <pubDate>Mon, 28 Dec 2026 04:24:56 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/b3lyp_6/status/2137404408124371079</guid>
     </item>
   </channel>
 </rss>
