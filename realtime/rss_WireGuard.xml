@@ -12,6 +12,13 @@
       <guid isPermaLink="true">https://x.com/tactilium/status/2138654338830705127</guid>
     </item>
     <item>
+      <title>WireGuard VPNの向こう側のホストの名前解決、ローカルDNS(dnsmasq)に登録するかどうかと少し考えたけど、VPNが切れたらどのみちタイムアウトするんだから、いいやと登録。 /host01.lan/192.168.10.10 みたいに書くだけ。簡単。 DNS同士で何かするのはハマりそうだから、反対側の必要分のみ。</title>
+      <link>https://x.com/sakisan_28/status/2138643599848059275</link>
+      <description>Takayuki Iwasaki: WireGuard VPNの向こう側のホストの名前解決、ローカルDNS(dnsmasq)に登録するかどうかと少し考えたけど、VPNが切れたらどのみちタイムアウトするんだから、いいやと登録。 /host01.lan/192.168.10.10 みたいに書くだけ。簡単。 DNS同士で何かするのはハマりそうだから、反対側の必要分のみ。</description>
+      <pubDate>Thu, 31 Dec 2026 14:29:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sakisan_28/status/2138643599848059275</guid>
+    </item>
+    <item>
       <title>【本命②】すぐには止まらないが開発現場で一番多いのはここ👇 ・サーバーSSH鍵(Ed25519/P-256)・Git鍵 ・VPN( WireGuard 等)・JWT/API署名(ES256等) 最近本当にセキュリティニュース多いですね…、対象の見極め頑張りましょう😇</title>
       <link>https://x.com/miharu_quest/status/2138599412293111831</link>
       <description>ミハルクエスト: 【本命②】すぐには止まらないが開発現場で一番多いのはここ👇 ・サーバーSSH鍵(Ed25519/P-256)・Git鍵 ・VPN( WireGuard 等)・JWT/API署名(ES256等) 最近本当にセキュリティニュース多いですね…、対象の見極め頑張りましょう😇</description>
@@ -269,13 +276,6 @@
       <description>新人Vtuber B3LYP: 家の外からアクセスする用の wireguard に繋げばいいけど釈然としないな</description>
       <pubDate>Mon, 28 Dec 2026 04:24:56 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/b3lyp_6/status/2137404408124371079</guid>
-    </item>
-    <item>
-      <title>WireGuard とNASめっちゃ便利… 仕事用のデータ忘れたけどなんとかなったー！</title>
-      <link>https://x.com/3upHiro/status/2137140131362713636</link>
-      <description>みかみ🐕: WireGuard とNASめっちゃ便利… 仕事用のデータ忘れたけどなんとかなったー！</description>
-      <pubDate>Sun, 27 Dec 2026 10:54:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/3upHiro/status/2137140131362713636</guid>
     </item>
   </channel>
 </rss>

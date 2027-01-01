@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>一旦これでやってみて操作感を確認しよう💪 スケジュール管理: dots(ChatGPT)→Notion→Googleカレンダー 成果物管理: スマホ ↑ Syncthing (同期) ↓ PC→obsidian(プロット執筆用)→ローカルgit(バージョン管理)</title>
+      <link>https://x.com/crossquartet/status/2138664453965246486</link>
+      <description>千歳あめ@創作男女: 一旦これでやってみて操作感を確認しよう💪 スケジュール管理: dots(ChatGPT)→Notion→Googleカレンダー 成果物管理: スマホ ↑ Syncthing (同期) ↓ PC→obsidian(プロット執筆用)→ローカルgit(バージョン管理)</description>
+      <pubDate>Thu, 31 Dec 2026 15:51:54 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/crossquartet/status/2138664453965246486</guid>
+    </item>
+    <item>
       <title>共有ディレクトリを用意して Syncthing でサーバーとメインPCとラップトップを繋いだら、どれか一つのPCからCodexに処理を依頼すれば勝手にタスクを各PCに分配してくれるようになって神</title>
       <link>https://x.com/_seaE/status/2138604146093883848</link>
       <description>Sea🌊: 共有ディレクトリを用意して Syncthing でサーバーとメインPCとラップトップを繋いだら、どれか一つのPCからCodexに処理を依頼すれば勝手にタスクを各PCに分配してくれるようになって神</description>
@@ -269,13 +276,6 @@
       <description>AI Dev Cat: Linuxも含めた共有知識の保管方法は Syncthing が良さそう。Obsidian界隈では聞いたことがあったけど、Google Driveでいいじゃんと思ってたので、今までスルーだった。ローカルLLMやるのにGoogle Driveはちょっとプライバシー設定がめんどさそうだったのでちょうど良い。 https://t.co/8E6qhFpdXY</description>
       <pubDate>Wed, 09 Dec 2026 11:34:25 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/AIDev25/status/2130627120443600936</guid>
-    </item>
-    <item>
-      <title>ObsidianのVaultを、Muse・パソコン・iPhoneで三角同期完了。 Museに指示を出せば、調べた内容をMarkdownファイルとしてVaultに保存できる。 メモはスマホで取って、調査と整理はAIに任せる。 これで「メモアプリ＋AI」として完璧になった。 同期は Syncthing 系アプリで無料。 オススメ！ #Obsidian</title>
-      <link>https://x.com/XM666FX/status/2130509315824058490</link>
-      <description>XM: ObsidianのVaultを、Muse・パソコン・iPhoneで三角同期完了。 Museに指示を出せば、調べた内容をMarkdownファイルとしてVaultに保存できる。 メモはスマホで取って、調査と整理はAIに任せる。 これで「メモアプリ＋AI」として完璧になった。 同期は Syncthing 系アプリで無料。 オススメ！ #Obsidian</description>
-      <pubDate>Wed, 09 Dec 2026 03:46:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/XM666FX/status/2130509315824058490</guid>
     </item>
   </channel>
 </rss>
