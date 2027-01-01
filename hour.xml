@@ -7,6 +7,14 @@
     <language>ja</language>
 
     <item>
+      <title>▼ 00</title>
+      <link>https://www.google.co.jp/search?q=270102000712</link>
+      <description></description>
+      <pubDate>Sat, 02 Jan 2027 00:07:12 +0900</pubDate>
+      <guid>270102000712</guid>
+    </item>
+
+    <item>
       <title>▼ 23</title>
       <link>https://www.google.co.jp/search?q=270101230711</link>
       <description></description>
@@ -76,14 +84,6 @@
       <description></description>
       <pubDate>Fri, 01 Jan 2027 15:07:22 +0900</pubDate>
       <guid>270101150722</guid>
-    </item>
-
-    <item>
-      <title>▼ 14</title>
-      <link>https://www.google.co.jp/search?q=270101140723</link>
-      <description></description>
-      <pubDate>Fri, 01 Jan 2027 14:07:23 +0900</pubDate>
-      <guid>270101140723</guid>
     </item>
 
   </channel>
