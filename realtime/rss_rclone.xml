@@ -68,6 +68,13 @@
       <guid isPermaLink="true">https://x.com/antiberial/status/2136820900507095241</guid>
     </item>
     <item>
+      <title>tmadoなる TUI ファイルマネージャー作ってます。 画像プレビュー、重複排除、sftp/ rclone /OneDriveのサポートが含まれています。 https://t.co/QmD9AXUEom https://t.co/sf19LAlgNL</title>
+      <link>https://x.com/okin_p/status/2136697503408169147</link>
+      <description>おきん@mi.okin-jp.net: tmadoなる TUI ファイルマネージャー作ってます。 画像プレビュー、重複排除、sftp/ rclone /OneDriveのサポートが含まれています。 https://t.co/QmD9AXUEom https://t.co/sf19LAlgNL</description>
+      <pubDate>Sat, 26 Dec 2026 05:35:57 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/okin_p/status/2136697503408169147</guid>
+    </item>
+    <item>
       <title>Rclone Cryptというものを知った</title>
       <link>https://x.com/_jeykey_/status/2136473490673004923</link>
       <description>ジェイけえ: Rclone Cryptというものを知った</description>
@@ -269,13 +276,6 @@
       <description>sei2: MuseのVMに入れて、便利になったもの Rclone これ入れると、GoogleDrive内の移動や削除で認証カードが出なくなる Rclone 入れてGoogle Driveとリモート接続して これからはコネクター使わずに Rclone で操作して といえばやってくれる 招待コード貼っときます コード: 69YD0A</description>
       <pubDate>Tue, 08 Dec 2026 09:25:38 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/seitwo/status/2130232323400679823</guid>
-    </item>
-    <item>
-      <title>GoogleDriveの全件取得の権限は許可が降りないと使えないみたいでびみょい。 rclone とかOSSのDriveフルアクセスできる系のやつは自分でGCPでキー作れば自分だけフルアクセスの鍵はすぐ作れるって感じみたいだし</title>
-      <link>https://x.com/d118z/status/2130199364136313316</link>
-      <description>しょぼっち: GoogleDriveの全件取得の権限は許可が降りないと使えないみたいでびみょい。 rclone とかOSSのDriveフルアクセスできる系のやつは自分でGCPでキー作れば自分だけフルアクセスの鍵はすぐ作れるって感じみたいだし</description>
-      <pubDate>Tue, 08 Dec 2026 07:14:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/d118z/status/2130199364136313316</guid>
     </item>
   </channel>
 </rss>

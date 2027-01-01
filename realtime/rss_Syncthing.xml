@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Syncthing%22</link>
     <description>Latest search results for '"Syncthing"' on Yahoo! Realtime Search</description>
     <item>
+      <title>@Kamobe_Mokabe お外で使う目的だったらObsidianかGoogle keepを使い続けた方が良いかもしれないですね 少し特殊ですが、 Syncthing でセーブデータの同期を行ったり、GitHubやGitLabに接続して同期させる方法が一部のノートアプリに標準で搭載されてます（課金しなくても使えるやつ/Obsidianは課金必要だったはず）</title>
+      <link>https://x.com/RE_DO/status/2138819927113175238</link>
+      <description>錆人形/RE_DO: @Kamobe_Mokabe お外で使う目的だったらObsidianかGoogle keepを使い続けた方が良いかもしれないですね 少し特殊ですが、 Syncthing でセーブデータの同期を行ったり、GitHubやGitLabに接続して同期させる方法が一部のノートアプリに標準で搭載されてます（課金しなくても使えるやつ/Obsidianは課金必要だったはず）</description>
+      <pubDate>Fri, 01 Jan 2027 02:09:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/RE_DO/status/2138819927113175238</guid>
+    </item>
+    <item>
       <title>一旦これでやってみて操作感を確認しよう💪 スケジュール管理: dots(ChatGPT)→Notion→Googleカレンダー 成果物管理: スマホ ↑ Syncthing (同期) ↓ PC→obsidian(プロット執筆用)→ローカルgit(バージョン管理)</title>
       <link>https://x.com/crossquartet/status/2138664453965246486</link>
       <description>千歳あめ@創作男女: 一旦これでやってみて操作感を確認しよう💪 スケジュール管理: dots(ChatGPT)→Notion→Googleカレンダー 成果物管理: スマホ ↑ Syncthing (同期) ↓ PC→obsidian(プロット執筆用)→ローカルgit(バージョン管理)</description>
@@ -269,13 +276,6 @@
       <description>情報の灯台: オープンソースのファイル同期ソフト Syncthing がv2.2.0を公開し、共有範囲外のデータが漏えいする恐れのある脆弱性CVE-2026-147690を修正した https://t.co/2HhVIOzTis 影響範囲は1.12.0以上2.2.0未満。 https://t.co/ns3ZXm66n5</description>
       <pubDate>Thu, 10 Dec 2026 06:00:01 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/joho_no_todai/status/2130905356452966873</guid>
-    </item>
-    <item>
-      <title>Linuxも含めた共有知識の保管方法は Syncthing が良さそう。Obsidian界隈では聞いたことがあったけど、Google Driveでいいじゃんと思ってたので、今までスルーだった。ローカルLLMやるのにGoogle Driveはちょっとプライバシー設定がめんどさそうだったのでちょうど良い。 https://t.co/8E6qhFpdXY</title>
-      <link>https://x.com/AIDev25/status/2130627120443600936</link>
-      <description>AI Dev Cat: Linuxも含めた共有知識の保管方法は Syncthing が良さそう。Obsidian界隈では聞いたことがあったけど、Google Driveでいいじゃんと思ってたので、今までスルーだった。ローカルLLMやるのにGoogle Driveはちょっとプライバシー設定がめんどさそうだったのでちょうど良い。 https://t.co/8E6qhFpdXY</description>
-      <pubDate>Wed, 09 Dec 2026 11:34:25 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/AIDev25/status/2130627120443600936</guid>
     </item>
   </channel>
 </rss>

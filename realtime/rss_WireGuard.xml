@@ -5,6 +5,27 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22WireGuard%22</link>
     <description>Latest search results for '"WireGuard"' on Yahoo! Realtime Search</description>
     <item>
+      <title>PS5やSwitchをVPN経由で遊ぶときにラグを抑えたいなら、足回りの3点を整えるだけで体感の応答速度が変わります。 ・東京や大阪など現在地に近い国内サーバーを選びます ・有線LANか5GHz帯Wi-Fiを使い、通信方式は WireGuard かUDPへ設定しますよ https://t.co/bE5hpwvXrI</title>
+      <link>https://x.com/gadgeshield/status/2138970821452251271</link>
+      <description>ガジェシールド｜外出先PC・スマホの安全防衛ナビ: PS5やSwitchをVPN経由で遊ぶときにラグを抑えたいなら、足回りの3点を整えるだけで体感の応答速度が変わります。 ・東京や大阪など現在地に近い国内サーバーを選びます ・有線LANか5GHz帯Wi-Fiを使い、通信方式は WireGuard かUDPへ設定しますよ https://t.co/bE5hpwvXrI</description>
+      <pubDate>Fri, 01 Jan 2027 12:09:18 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gadgeshield/status/2138970821452251271</guid>
+    </item>
+    <item>
+      <title>@qwerty__cs 草台班子这句扎心， Wireguard 套完只剩延迟露馅</title>
+      <link>https://x.com/chlovelyn/status/2138954829560947126</link>
+      <description>曹板神: @qwerty__cs 草台班子这句扎心， Wireguard 套完只剩延迟露馅</description>
+      <pubDate>Fri, 01 Jan 2027 11:05:45 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/chlovelyn/status/2138954829560947126</guid>
+    </item>
+    <item>
+      <title>自分も家VPNはTailscale使わないで生 Wireguard 自分で張ってるんだけど、思い返すと単純に逆張りしてこうしてただけなんだよな まあそもそも対向が自宅だけで拠点間みたいなものだし事前に鍵設定しておけば困らなかったから大丈夫だったのはある</title>
+      <link>https://x.com/laguryz/status/2138950448707223609</link>
+      <description>laguryz: 自分も家VPNはTailscale使わないで生 Wireguard 自分で張ってるんだけど、思い返すと単純に逆張りしてこうしてただけなんだよな まあそもそも対向が自宅だけで拠点間みたいなものだし事前に鍵設定しておけば困らなかったから大丈夫だったのはある</description>
+      <pubDate>Fri, 01 Jan 2027 10:48:21 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/laguryz/status/2138950448707223609</guid>
+    </item>
+    <item>
       <title>Webシステムのセキュリティ 固定IPなしで WireGuard のみってあり？</title>
       <link>https://x.com/oyomechan_fight/status/2138906686564036955</link>
       <description>みどりのよめこ: Webシステムのセキュリティ 固定IPなしで WireGuard のみってあり？</description>
@@ -255,27 +276,6 @@
       <description>Zatuyou_A: ローカルLLMも使ってるけどClaude含めクラウドLLMの利用料金が安すぎる wireguard 使ってVPSをVPNサーバ代わりに設定するの面倒くさいなとおもってたんだけど、claudeでほぼ作業完結してくれるんで30分もかからなかった。</description>
       <pubDate>Mon, 28 Dec 2026 14:21:39 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/Supernoob_Z/status/2137554576786288896</guid>
-    </item>
-    <item>
-      <title>安全なVPNネットワークを簡単に構築できる「Tailscale」の仕組みとは - GIGAZINE https://t.co/quhRRwud5f 公式ブログの和訳記事ぽい。 Tailscale自体は調整サーバのみ提供、端末同士は WireGuard を使ったP2P通信しているので高速ということで理解した。 https://t.co/OCGxi9GU3T</title>
-      <link>https://x.com/takahoyo/status/2137537266553893175</link>
-      <description>ほよたか: 安全なVPNネットワークを簡単に構築できる「Tailscale」の仕組みとは - GIGAZINE https://t.co/quhRRwud5f 公式ブログの和訳記事ぽい。 Tailscale自体は調整サーバのみ提供、端末同士は WireGuard を使ったP2P通信しているので高速ということで理解した。 https://t.co/OCGxi9GU3T</description>
-      <pubDate>Mon, 28 Dec 2026 13:12:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/takahoyo/status/2137537266553893175</guid>
-    </item>
-    <item>
-      <title>もう家のネットワークがぐちゃぐちゃでこんがらがった Wireguard が基本的に諸悪の根源</title>
-      <link>https://x.com/b4mboot/status/2137489564591927454</link>
-      <description>bamboo: もう家のネットワークがぐちゃぐちゃでこんがらがった Wireguard が基本的に諸悪の根源</description>
-      <pubDate>Mon, 28 Dec 2026 10:03:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/b4mboot/status/2137489564591927454</guid>
-    </item>
-    <item>
-      <title>CF Zero Trust便利だニャン♥してたけど無駄に折り返し通信したい（どこで使うんだ？）から WireGuard でもこさえるか</title>
-      <link>https://x.com/siba018/status/2137433247856648210</link>
-      <description>siba: CF Zero Trust便利だニャン♥してたけど無駄に折り返し通信したい（どこで使うんだ？）から WireGuard でもこさえるか</description>
-      <pubDate>Mon, 28 Dec 2026 06:19:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/siba018/status/2137433247856648210</guid>
     </item>
   </channel>
 </rss>

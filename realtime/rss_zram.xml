@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Android 18でバックグラウンドのメモリ管理が大幅強化。RAM不足時代を見据え、Pixel 11などでベータテスト進行中 | スマホダイジェスト https://t.co/BgVZ5H9uTf "強制終了（タスクキル）するのではなく、上限を超えた際に一定時間の猶予を経て、未使用のコードや画像データを退避・圧縮（ zRAM など）"</title>
+      <link>https://x.com/catnap707/status/2138744013956247970</link>
+      <description>ねこさん⚡(ΦωΦ): Android 18でバックグラウンドのメモリ管理が大幅強化。RAM不足時代を見据え、Pixel 11などでベータテスト進行中 | スマホダイジェスト https://t.co/BgVZ5H9uTf "強制終了（タスクキル）するのではなく、上限を超えた際に一定時間の猶予を経て、未使用のコードや画像データを退避・圧縮（ zRAM など）"</description>
+      <pubDate>Thu, 31 Dec 2026 21:08:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/catnap707/status/2138744013956247970</guid>
+    </item>
+    <item>
       <title>@SeahalJa メモリ高いですよね。ストレージに余裕がないなら、 zram でRAMの一部を圧縮スワップにするのも手です。あとはPVEのKSMが有効か確認して、VMのバルーニングも使うと、同じ物理メモリでもかなり余裕が出ますよ。</title>
       <link>https://x.com/kvmdrai/status/2138647922543652929</link>
       <description>KVMDR: @SeahalJa メモリ高いですよね。ストレージに余裕がないなら、 zram でRAMの一部を圧縮スワップにするのも手です。あとはPVEのKSMが有効か確認して、VMのバルーニングも使うと、同じ物理メモリでもかなり余裕が出ますよ。</description>
@@ -269,13 +276,6 @@
       <description>ほげ: 壊れていない物は本当にぶっ壊れるまで使い潰すというのが信条なので未だに現役だが、RAMが4GBで貧弱すぎる 普段はArch Linux with KDE Plasmaで ZRAM モリモリなのでWindows 11よりは全然マシだが……</description>
       <pubDate>Thu, 03 Dec 2026 13:20:56 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/hogehoge61/status/2128479599462081013</guid>
-    </item>
-    <item>
-      <title>今回のプロジェクト成功！ パソコン覚え初めて2ヶ月半にしては大きなプロジェクトでした😊 550円で購入したジャンクのASUS R512MA（R512MA-SX155H）、 440円のアダプタ、 550円のジャンクHDD、 Zorin liteOSインストール、 ブラウザはBrave、 zRAM を実行 スペックが低いのにWindows11使うより軽い軽い https://t.co/ZAgKYlGegm</title>
-      <link>https://x.com/Just_One_Finger/status/2128384604906332501</link>
-      <description>私のスキルは指1本: 今回のプロジェクト成功！ パソコン覚え初めて2ヶ月半にしては大きなプロジェクトでした😊 550円で購入したジャンクのASUS R512MA（R512MA-SX155H）、 440円のアダプタ、 550円のジャンクHDD、 Zorin liteOSインストール、 ブラウザはBrave、 zRAM を実行 スペックが低いのにWindows11使うより軽い軽い https://t.co/ZAgKYlGegm</description>
-      <pubDate>Thu, 03 Dec 2026 07:03:27 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Just_One_Finger/status/2128384604906332501</guid>
     </item>
   </channel>
 </rss>
