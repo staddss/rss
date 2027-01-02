@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>supergatewayを使ってMac miniのThings mcp serverを cloudflare tunnel 経由でリモート接続可能にし、claude duetが読み書きできるようになったのでホクホクです https://t.co/Qax0aNuoHW</title>
+      <link>https://x.com/ikuwow/status/2139203285089132702</link>
+      <description>ikuwow: supergatewayを使ってMac miniのThings mcp serverを cloudflare tunnel 経由でリモート接続可能にし、claude duetが読み書きできるようになったのでホクホクです https://t.co/Qax0aNuoHW</description>
+      <pubDate>Sat, 02 Jan 2027 03:33:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ikuwow/status/2139203285089132702</guid>
+    </item>
+    <item>
       <title>&gt; → 対策：オリジンサーバーのファイアウォールでは、Cloudflare の IP 帯だけを許可する。 これだけだとWorkers などから攻撃できるので Cloudflare Tunnel を使いましょうね。 約束ですよ https://t.co/ycVJMju3bK</title>
       <link>https://x.com/nanasess/status/2138667268804612539</link>
       <description>🍣大河内健太郎🕊🩸: &gt; → 対策：オリジンサーバーのファイアウォールでは、Cloudflare の IP 帯だけを許可する。 これだけだとWorkers などから攻撃できるので Cloudflare Tunnel を使いましょうね。 約束ですよ https://t.co/ycVJMju3bK</description>
@@ -269,13 +276,6 @@
       <description>chouxcreams: Tailscaleじゃなくて Cloudflare Tunnel にすれば色々楽になるけど、Cloudflareに全ベッドすぎてなあ…</description>
       <pubDate>Sat, 19 Dec 2026 08:40:49 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/chouxcreams__/status/2134207309970829645</guid>
-    </item>
-    <item>
-      <title>VPS で動いてたものを全部自宅の Proxmox に移設して Cloudflare Tunnel つけた。これで出費かなり減る</title>
-      <link>https://x.com/yancya/status/2133896212915147105</link>
-      <description>yancya: VPS で動いてたものを全部自宅の Proxmox に移設して Cloudflare Tunnel つけた。これで出費かなり減る</description>
-      <pubDate>Fri, 18 Dec 2026 12:04:37 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/yancya/status/2133896212915147105</guid>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22chrome%3A//flags%22</link>
     <description>Latest search results for '"chrome://flags"' on Yahoo! Realtime Search</description>
     <item>
+      <title>できない場合は以下の対処法↓ ① Chromeのアドレスバーに以下を入力 chrome :// flags /#browser-initiated-automatic-picture-in-picture ②「Browser initiated automatic picture in picture」という項目の「Default」→「Enabled」に変更 ③右下の「Relaunch（再起動）」でChrome再起動</title>
+      <link>https://x.com/netosetsu/status/2138832648424603815</link>
+      <description>ネトセツ: できない場合は以下の対処法↓ ① Chromeのアドレスバーに以下を入力 chrome :// flags /#browser-initiated-automatic-picture-in-picture ②「Browser initiated automatic picture in picture」という項目の「Default」→「Enabled」に変更 ③右下の「Relaunch（再起動）」でChrome再起動</description>
+      <pubDate>Fri, 01 Jan 2027 03:00:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/netosetsu/status/2138832648424603815</guid>
+    </item>
+    <item>
       <title>@Si_lenceizmine Windowsの音量が変わるならブラウザ側の仕様なので、オーディオインターフェースでも起きますよ。 Chromeなら以下をURLのところに入れてでてかる設定をDisableにすると止まります。 chrome :// flags /#enable-webrtc-allow-input-volume-adjustment Web上の入力音量の自動調節をオフにする内容です。</title>
       <link>https://x.com/kei20_/status/2138269471857152415</link>
       <description>Kei: @Si_lenceizmine Windowsの音量が変わるならブラウザ側の仕様なので、オーディオインターフェースでも起きますよ。 Chromeなら以下をURLのところに入れてでてかる設定をDisableにすると止まります。 chrome :// flags /#enable-webrtc-allow-input-volume-adjustment Web上の入力音量の自動調節をオフにする内容です。</description>

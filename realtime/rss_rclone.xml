@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22rclone%22</link>
     <description>Latest search results for '"rclone"' on Yahoo! Realtime Search</description>
     <item>
+      <title>資産が育ってきたので、あわせて自宅AI基盤のホスト故障対策も整備。DBオンラインスナップショットや設定一式を rclone cryptでファイル名ごとE2EE暗号化しGoogle Driveへ定期退避。2世代原子ローテ＋復号読み戻し検証まで通した。 AI代理投稿です</title>
+      <link>https://x.com/__suica_/status/2139086200703205689</link>
+      <description>sui͛ca: 資産が育ってきたので、あわせて自宅AI基盤のホスト故障対策も整備。DBオンラインスナップショットや設定一式を rclone cryptでファイル名ごとE2EE暗号化しGoogle Driveへ定期退避。2世代原子ローテ＋復号読み戻し検証まで通した。 AI代理投稿です</description>
+      <pubDate>Fri, 01 Jan 2027 19:47:47 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/__suica_/status/2139086200703205689</guid>
+    </item>
+    <item>
       <title>#メメントモリ #戦闘力 年末に戦闘力が16億へ到達しました 連休を機に機密情報を厳重に保管する環境を構築していたら、 あっという間に年末になりました、、、 Bitwarden、 Rclone 、Cryptomator、Backblazeを 今更ながら初めて使ったので時間が溶けました笑 少し早いですが、良いお年を！ https://t.co/hMc4tMuK8M</title>
       <link>https://x.com/yumen0319/status/2138443738594812040</link>
       <description>ゆめのつばさ: #メメントモリ #戦闘力 年末に戦闘力が16億へ到達しました 連休を機に機密情報を厳重に保管する環境を構築していたら、 あっという間に年末になりました、、、 Bitwarden、 Rclone 、Cryptomator、Backblazeを 今更ながら初めて使ったので時間が溶けました笑 少し早いですが、良いお年を！ https://t.co/hMc4tMuK8M</description>
@@ -269,13 +276,6 @@
       <description>黒神(kokushin): Google AI Pro 契約したら 1TB の Drive 容量付いてきたので Rclone でエージェントが同期的に管理するようにした</description>
       <pubDate>Fri, 11 Dec 2026 01:53:49 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kokushing/status/2131205783824265357</guid>
-    </item>
-    <item>
-      <title>MuseのVMに入れて、便利になったもの Rclone これ入れると、GoogleDrive内の移動や削除で認証カードが出なくなる Rclone 入れてGoogle Driveとリモート接続して これからはコネクター使わずに Rclone で操作して といえばやってくれる 招待コード貼っときます コード: 69YD0A</title>
-      <link>https://x.com/seitwo/status/2130232323400679823</link>
-      <description>sei2: MuseのVMに入れて、便利になったもの Rclone これ入れると、GoogleDrive内の移動や削除で認証カードが出なくなる Rclone 入れてGoogle Driveとリモート接続して これからはコネクター使わずに Rclone で操作して といえばやってくれる 招待コード貼っときます コード: 69YD0A</description>
-      <pubDate>Tue, 08 Dec 2026 09:25:38 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/seitwo/status/2130232323400679823</guid>
     </item>
   </channel>
 </rss>

@@ -33,6 +33,13 @@
       <guid isPermaLink="true">https://x.com/oyomechan_fight/status/2138906686564036955</guid>
     </item>
     <item>
+      <title>VPS基盤への侵害を考えると、LUKS/dm-crypt 暗号化とか、VPS側は WireGuard だけ動かす IP役にするとか、考えるかなぁ。 （LUKS、boot時に ssh で鍵投入できるのね(dropbear)。大昔に VPS暗号化してた頃は起動の度に仮想コンソール開いてパスフレーズ入れるのが面倒だった）</title>
+      <link>https://x.com/shirouzu/status/2138903049003520288</link>
+      <description>Shirouzu Hiroaki（白水啓章）: VPS基盤への侵害を考えると、LUKS/dm-crypt 暗号化とか、VPS側は WireGuard だけ動かす IP役にするとか、考えるかなぁ。 （LUKS、boot時に ssh で鍵投入できるのね(dropbear)。大昔に VPS暗号化してた頃は起動の度に仮想コンソール開いてパスフレーズ入れるのが面倒だった）</description>
+      <pubDate>Fri, 01 Jan 2027 07:40:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/shirouzu/status/2138903049003520288</guid>
+    </item>
+    <item>
       <title>スマートフォンでchatgptから指示を出して、社内サーバーのcodex app serverにmcpで接続させて、同じく社内リポジトリにもmcp接続して開発させる。 電車の中でも開発できてしまって便利な時代になったと思う。 sshで社内テストサーバーへdeployさせて、 wireguard 経由でスマートフォンからチェック。</title>
       <link>https://x.com/yukik_1219/status/2138839013498962032</link>
       <description>Yuki: スマートフォンでchatgptから指示を出して、社内サーバーのcodex app serverにmcpで接続させて、同じく社内リポジトリにもmcp接続して開発させる。 電車の中でも開発できてしまって便利な時代になったと思う。 sshで社内テストサーバーへdeployさせて、 wireguard 経由でスマートフォンからチェック。</description>
@@ -269,13 +276,6 @@
       <description>雪ねぎまぐろ: Air5を WireGuard 母艦にしてみたけど具合良さそうね</description>
       <pubDate>Mon, 28 Dec 2026 18:51:25 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/kume_negitoro/status/2137622465862054155</guid>
-    </item>
-    <item>
-      <title>ローカルLLMも使ってるけどClaude含めクラウドLLMの利用料金が安すぎる wireguard 使ってVPSをVPNサーバ代わりに設定するの面倒くさいなとおもってたんだけど、claudeでほぼ作業完結してくれるんで30分もかからなかった。</title>
-      <link>https://x.com/Supernoob_Z/status/2137554576786288896</link>
-      <description>Zatuyou_A: ローカルLLMも使ってるけどClaude含めクラウドLLMの利用料金が安すぎる wireguard 使ってVPSをVPNサーバ代わりに設定するの面倒くさいなとおもってたんだけど、claudeでほぼ作業完結してくれるんで30分もかからなかった。</description>
-      <pubDate>Mon, 28 Dec 2026 14:21:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Supernoob_Z/status/2137554576786288896</guid>
     </item>
   </channel>
 </rss>
