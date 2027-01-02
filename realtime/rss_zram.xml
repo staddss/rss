@@ -5,6 +5,13 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22zram%22</link>
     <description>Latest search results for '"zram"' on Yahoo! Realtime Search</description>
     <item>
+      <title>Android18ではメモリ管理にソフトメモリ制限にするらしいな。 zRAM を適用するのかな。 なかなか良い傾向だな。 更にローカルLLMの使い方が広がる可能性が高まるか？ Pixelのメモリ帯域幅は貧弱らしいが、少しは役立つと良いがな。</title>
+      <link>https://x.com/datsu00111/status/2139102063007256583</link>
+      <description>datsuryoku: Android18ではメモリ管理にソフトメモリ制限にするらしいな。 zRAM を適用するのかな。 なかなか良い傾向だな。 更にローカルLLMの使い方が広がる可能性が高まるか？ Pixelのメモリ帯域幅は貧弱らしいが、少しは役立つと良いがな。</description>
+      <pubDate>Fri, 01 Jan 2027 20:50:49 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/datsu00111/status/2139102063007256583</guid>
+    </item>
+    <item>
       <title>Android 18でバックグラウンドのメモリ管理が大幅強化。RAM不足時代を見据え、Pixel 11などでベータテスト進行中 | スマホダイジェスト https://t.co/BgVZ5H9uTf "強制終了（タスクキル）するのではなく、上限を超えた際に一定時間の猶予を経て、未使用のコードや画像データを退避・圧縮（ zRAM など）"</title>
       <link>https://x.com/catnap707/status/2138744013956247970</link>
       <description>ねこさん⚡(ΦωΦ): Android 18でバックグラウンドのメモリ管理が大幅強化。RAM不足時代を見据え、Pixel 11などでベータテスト進行中 | スマホダイジェスト https://t.co/BgVZ5H9uTf "強制終了（タスクキル）するのではなく、上限を超えた際に一定時間の猶予を経て、未使用のコードや画像データを退避・圧縮（ zRAM など）"</description>
@@ -269,13 +276,6 @@
       <description>みつきん: はてなブログに投稿しました Yocto Project wrynoseで zram を有効化する - みつきんのメモ https://t.co/3tnXOuOODm #はてなブログ #YoctoProject</description>
       <pubDate>Sat, 05 Dec 2026 08:00:09 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/yusuke_mitsuki/status/2129123649060057397</guid>
-    </item>
-    <item>
-      <title>壊れていない物は本当にぶっ壊れるまで使い潰すというのが信条なので未だに現役だが、RAMが4GBで貧弱すぎる 普段はArch Linux with KDE Plasmaで ZRAM モリモリなのでWindows 11よりは全然マシだが……</title>
-      <link>https://x.com/hogehoge61/status/2128479599462081013</link>
-      <description>ほげ: 壊れていない物は本当にぶっ壊れるまで使い潰すというのが信条なので未だに現役だが、RAMが4GBで貧弱すぎる 普段はArch Linux with KDE Plasmaで ZRAM モリモリなのでWindows 11よりは全然マシだが……</description>
-      <pubDate>Thu, 03 Dec 2026 13:20:56 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/hogehoge61/status/2128479599462081013</guid>
     </item>
   </channel>
 </rss>

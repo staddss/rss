@@ -5,11 +5,25 @@
     <link>https://search.yahoo.co.jp/realtime/search?p=%22Cloudflare%20Tunnel%22</link>
     <description>Latest search results for '"Cloudflare Tunnel"' on Yahoo! Realtime Search</description>
     <item>
+      <title>月770円のVPSでn8n自前運用するのコスパ最強なんだけど、 古いコピペ記事のまま「ポート5678直公開」すると普通に危ない 未認証RCEのCVE-2026-21858（CVSS 10.0）とか出たばっかだしね Dockerのports空にして Cloudflare Tunnel 経由（開放ポート0）にするだけでだいぶ安心になるわ</title>
+      <link>https://x.com/tikuwa_xxx/status/2139293122387394930</link>
+      <description>ちくわワルツ: 月770円のVPSでn8n自前運用するのコスパ最強なんだけど、 古いコピペ記事のまま「ポート5678直公開」すると普通に危ない 未認証RCEのCVE-2026-21858（CVSS 10.0）とか出たばっかだしね Dockerのports空にして Cloudflare Tunnel 経由（開放ポート0）にするだけでだいぶ安心になるわ</description>
+      <pubDate>Sat, 02 Jan 2027 09:30:01 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/tikuwa_xxx/status/2139293122387394930</guid>
+    </item>
+    <item>
       <title>supergatewayを使ってMac miniのThings mcp serverを cloudflare tunnel 経由でリモート接続可能にし、claude duetが読み書きできるようになったのでホクホクです https://t.co/Qax0aNuoHW</title>
       <link>https://x.com/ikuwow/status/2139203285089132702</link>
       <description>ikuwow: supergatewayを使ってMac miniのThings mcp serverを cloudflare tunnel 経由でリモート接続可能にし、claude duetが読み書きできるようになったのでホクホクです https://t.co/Qax0aNuoHW</description>
       <pubDate>Sat, 02 Jan 2027 03:33:02 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ikuwow/status/2139203285089132702</guid>
+    </item>
+    <item>
+      <title>これ叩かれてるけど他人の共有スペースで管理するから問題なだけで自分用で設置すればいいのに。 これは自作の自分用だけどパスワード管理システム。 サーバーは Cloudflare Tunnel +Caddyで自分のPC、Chromeのエクステンション対応。 Chappy Form（自分用） https://t.co/AlCF7vy6cb https://t.co/LBKN3tXmnI</title>
+      <link>https://x.com/MF235XBR/status/2139056597221757388</link>
+      <description>MF235: これ叩かれてるけど他人の共有スペースで管理するから問題なだけで自分用で設置すればいいのに。 これは自作の自分用だけどパスワード管理システム。 サーバーは Cloudflare Tunnel +Caddyで自分のPC、Chromeのエクステンション対応。 Chappy Form（自分用） https://t.co/AlCF7vy6cb https://t.co/LBKN3tXmnI</description>
+      <pubDate>Fri, 01 Jan 2027 17:50:09 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/MF235XBR/status/2139056597221757388</guid>
     </item>
     <item>
       <title>&gt; → 対策：オリジンサーバーのファイアウォールでは、Cloudflare の IP 帯だけを許可する。 これだけだとWorkers などから攻撃できるので Cloudflare Tunnel を使いましょうね。 約束ですよ https://t.co/ycVJMju3bK</title>
@@ -236,13 +250,6 @@
       <guid isPermaLink="true">https://x.com/kumo3_lab/status/2135050072803176902</guid>
     </item>
     <item>
-      <title>Cloudflare Tunnel 使った自宅サーバーとそれらしいドメインは無駄に所持してるんですけど、ここで公開しちゃうと隠し通してた別垢がバレるんであんま使えないんすよね 淫夢ゲームとか公開したいけどなー俺もなー</title>
-      <link>https://x.com/ymdtru_kmi/status/2135014364981957099</link>
-      <description>山田太郎（仮名）: Cloudflare Tunnel 使った自宅サーバーとそれらしいドメインは無駄に所持してるんですけど、ここで公開しちゃうと隠し通してた別垢がバレるんであんま使えないんすよね 淫夢ゲームとか公開したいけどなー俺もなー</description>
-      <pubDate>Mon, 21 Dec 2026 14:07:45 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ymdtru_kmi/status/2135014364981957099</guid>
-    </item>
-    <item>
       <title>アドカレ書きました。（なんとか、間に合った） Cloudflare Tunnel を試してみた https://t.co/xTpaDpakLJ</title>
       <link>https://x.com/shimabox/status/2135008900089000231</link>
       <description>しまぶ: アドカレ書きました。（なんとか、間に合った） Cloudflare Tunnel を試してみた https://t.co/xTpaDpakLJ</description>
@@ -269,13 +276,6 @@
       <description>yoshi taka: もしかして、VPSよりミニPCの方が優秀なのでは？ 自社で使用しているサーバー3台を比較してみたら、なかなか面白い結果に。 しかも Cloudflare Tunnel を使えば固定IPも不要。 クラウド全盛の時代に、あえてオンプレミスを再検討しています。 #ミニPC #VPS #Linux https://t.co/fYUw5EYvv8</description>
       <pubDate>Sat, 19 Dec 2026 23:54:19 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/taka_1960/status/2134437202323243014</guid>
-    </item>
-    <item>
-      <title>Tailscaleじゃなくて Cloudflare Tunnel にすれば色々楽になるけど、Cloudflareに全ベッドすぎてなあ…</title>
-      <link>https://x.com/chouxcreams__/status/2134207309970829645</link>
-      <description>chouxcreams: Tailscaleじゃなくて Cloudflare Tunnel にすれば色々楽になるけど、Cloudflareに全ベッドすぎてなあ…</description>
-      <pubDate>Sat, 19 Dec 2026 08:40:49 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/chouxcreams__/status/2134207309970829645</guid>
     </item>
   </channel>
 </rss>
